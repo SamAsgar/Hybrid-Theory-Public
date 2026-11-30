@@ -43,7 +43,7 @@ De vijf missies bestrijken de onderliggende systemen, herstel na uitval, identit
 
 Het [publieke Labs](Labs/README.md) koppelt tests aan gesaneerd bewijsmateriaal. De [M01-bewijsindex](Labs/M01-Hypervisor-Fortress/EVIDENCE-INDEX.md) bevat 82 screenshots. De [M04-galerij](Labs/M04-Network-Citadel/M04-GALERIJ.md) bevat 354 gepubliceerde beelden verdeeld over 22 fasen.
 
-[Projectlogboeken](Projectlogboeken/README.md) · [Roadmap](Projectlogboeken/ROADMAP.md) · [Statuslegenda](Governance/STATUSLEGENDA.md)
+[Projectoverzicht 28–30 november](Projectlogboeken/2026-11-30-projectoverzicht-48uur.md) · [Alle projectlogboeken](Projectlogboeken/README.md) · [Roadmap](Projectlogboeken/ROADMAP.md) · [Statuslegenda](Governance/STATUSLEGENDA.md)
 
 
 ## Portfolio
