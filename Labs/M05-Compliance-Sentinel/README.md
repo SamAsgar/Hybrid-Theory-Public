@@ -18,6 +18,8 @@
 
 ---
 
+**Ontwikkeling op 28–30 november.** De segmentatiecasus koppelt bestaande netwerkproeven aan controls en bewijs. Het dashboard maakt zichtbaar welke proeven opnieuw moeten worden uitgevoerd. De formele casusbeoordeling en eigenaarreview blijven open. [Projectoverzicht](../../Projectlogboeken/2026-11-30-projectoverzicht-48uur.md).
+
 ## 1. Mission overview
 
 M05 Compliance Sentinel onderzoekt **hoe technische beveiligingsbevindingen, risico's, organisatorische verantwoordelijkheden, toepasselijke frameworks en controleerbaar bewijs worden vertaald naar betrouwbare assurance-uitspraken** — en waar die vertaling faalt.
