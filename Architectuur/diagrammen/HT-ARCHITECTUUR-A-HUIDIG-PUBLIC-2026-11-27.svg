@@ -10,7 +10,7 @@
 <rect x="0" y="0" width="1600" height="2247" rx="0" fill="#0d1117" stroke="none" stroke-width="0"/>
 <g id="kop">
 <text x="40" y="50" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="27" font-weight="700" fill="#e6edf3" text-anchor="start">Hybrid-Theory  |  Huidige geïmplementeerde architectuur</text>
-<text x="40" y="78" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#9da7b4" text-anchor="start">Diagram A · stand 27 november 2026 (M04-CORE C2–C3, AC05 P1–P4) · publieke weergave met officiële aliassen in plaats van adressen · illustratie, geen testbewijs</text>
+<text x="40" y="78" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#9da7b4" text-anchor="start">Diagram A · stand 27 november 2026 (M04-CORE C2–C3, AC05 P1–P4) · bronpeildatum 30 november · publieke weergave met officiële aliassen in plaats van adressen · illustratie, geen testbewijs</text>
 <rect x="1412.53" y="32" width="157.46999999999994" height="20" rx="10" fill="#0d1117" stroke="#d29922" stroke-width="1"/>
 <text x="1491.3" y="46.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#d29922" text-anchor="middle">AC04 / AC07 PENDING</text>
 <rect x="1234.64" y="32" width="169.88999999999996" height="20" rx="10" fill="#0d1117" stroke="#d29922" stroke-width="1"/>
@@ -262,7 +262,7 @@
 <path d="M854 1000 L880 1000 L880 936 L1400 936 L1400 922" fill="none" stroke="#3fb950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-g)"/>
 <text x="888" y="994" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="700" fill="#3fb950" text-anchor="start">TCP/1514 → SIEM via pfSense OT</text>
 <rect x="514" y="1122" width="1010" height="75" rx="7" fill="#0d1117" stroke="#f85149" stroke-width="1"/>
-<text x="524" y="1142" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#e6edf3" text-anchor="start">Zonegrens OT (gescopeerd getest, 20–27 nov.)</text>
+<text x="524" y="1142" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#e6edf3" text-anchor="start">Zonegrens OT (gescopeerd getest, 20–27 nov.; F16–F21 regressie OPEN na P2)</text>
 <text x="524" y="1162" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#9da7b4" text-anchor="start">In: LAB → OT geblokkeerd (F09–F12) · beheer-VM → OT geblokkeerd (F13–F15) · alleen beheer-webforwards toegestaan · WAN → OT: geen forwards (F24 scoped PASS · 502/8080)</text>
 <text x="524" y="1177" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#9da7b4" text-anchor="start">Uit: OT → beheer / pfSense / HTTP geblokkeerd (F16–F19) · DNS/NTP geblokkeerd, ontwerp open (F20–F21) · IPv6 alleen link-local (F22–F23)</text>
 <text x="524" y="1192" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#3fb950" text-anchor="start">OT → LAB: alleen HMI → SIEM TCP/1514 (gelogde PASS, scoped PASS 27 nov.) · TCP/1515, 443 en 55000 geblokkeerd · agentverbinding, events en FIM open</text>
@@ -306,7 +306,7 @@
 <text x="818.0" y="1430" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#8b949e" text-anchor="start">AC06 PLANNED</text>
 <rect x="1179.0" y="1377" width="359.0" height="62" rx="7" fill="#0d1117" stroke="#8b949e" stroke-width="1" stroke-dasharray="5 4"/>
 <text x="1189.0" y="1396" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#e6edf3" text-anchor="start">Recovery en Azure</text>
-<text x="1189.0" y="1413" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#9da7b4" text-anchor="start">M02-recoveryserver, Azure: zie diagram B</text>
+<text x="1189.0" y="1413" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#9da7b4" text-anchor="start">M02-herstelontwerp in herziening; Azure: diagram B</text>
 <text x="1189.0" y="1430" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#8b949e" text-anchor="start">PLANNED</text>
 </g>
 <g id="stromen">
@@ -350,18 +350,18 @@
 <text x="520" y="1713" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#9da7b4" text-anchor="start">OT → pfSense OT-interface</text>
 <path d="M900 1709 L938 1709" fill="none" stroke="#f85149" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M942 1704 L952 1714 M952 1704 L942 1714" fill="none" stroke="#f85149" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="980" y="1713" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#f85149" text-anchor="start">GEBLOKKEERD · TESTED / scoped PASS (default deny)</text>
+<text x="980" y="1713" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#f85149" text-anchor="start">GEBLOKKEERD · TESTED / scoped PASS (default deny)<tspan fill="#d29922"> · regr. OPEN</tspan></text>
 <text x="48" y="1737" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#e6edf3" text-anchor="start">F19</text>
 <text x="130" y="1737" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#e6edf3" text-anchor="start">OT → externe HTTP · TCP/80</text>
 <text x="520" y="1737" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#9da7b4" text-anchor="start">OT → pfSense → WAN</text>
 <path d="M900 1733 L938 1733" fill="none" stroke="#f85149" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M942 1728 L952 1738 M952 1728 L942 1738" fill="none" stroke="#f85149" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="980" y="1737" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#f85149" text-anchor="start">GEBLOKKEERD · TESTED / scoped PASS</text>
+<text x="980" y="1737" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#f85149" text-anchor="start">GEBLOKKEERD · TESTED / scoped PASS<tspan fill="#d29922"> · regr. OPEN</tspan></text>
 <text x="48" y="1761" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#e6edf3" text-anchor="start">F20–F21</text>
 <text x="130" y="1761" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#e6edf3" text-anchor="start">OT → externe DNS UDP/53 · NTP UDP/123</text>
 <text x="520" y="1761" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#9da7b4" text-anchor="start">OT → pfSense → WAN</text>
 <path d="M900 1757 L952 1757" fill="none" stroke="#d29922" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#ah-a)"/>
-<text x="980" y="1761" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#d29922" text-anchor="start">BLOCK waargenomen · DESIGN-CONFIRM (bronnen open)</text>
+<text x="980" y="1761" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#d29922" text-anchor="start">BLOCK waargenomen · DESIGN-CONFIRM (bronnen open)<tspan fill="#d29922"> · regr. OPEN</tspan></text>
 <text x="48" y="1785" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#e6edf3" text-anchor="start">F22–F23</text>
 <text x="130" y="1785" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#e6edf3" text-anchor="start">IPv6 · LAB / beheer → OT</text>
 <text x="520" y="1785" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#9da7b4" text-anchor="start">alleen link-local; geen IPv6-default-route</text>

@@ -10,7 +10,7 @@
 <rect x="0" y="0" width="1000" height="1356" rx="0" fill="#0d1117" stroke="none" stroke-width="0"/>
 <g id="kop">
 <text x="24" y="44" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#e6edf3" text-anchor="start">Hybrid-Theory  |  Diagram A3 — Teststatus, acceptatie en legenda</text>
-<text x="24" y="70" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#9da7b4" text-anchor="start">Stand 27 november 2026 · officiële aliassen in plaats van adressen · illustratie, geen testbewijs</text>
+<text x="24" y="70" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#9da7b4" text-anchor="start">Stand 27 november 2026 · bronpeildatum 30 november · officiële aliassen in plaats van adressen · illustratie, geen testbewijs</text>
 <rect x="24" y="84" width="184.74999999999994" height="22" rx="11" fill="#0d1117" stroke="#d29922" stroke-width="1"/>
 <text x="116.4" y="99.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#d29922" text-anchor="middle">M04-CORE IN PROGRESS</text>
 <rect x="216.74999999999994" y="84" width="171.24999999999994" height="22" rx="11" fill="#0d1117" stroke="#d29922" stroke-width="1"/>
@@ -58,19 +58,19 @@
 <text x="38" y="480" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3" text-anchor="start">F16–F18</text>
 <text x="132" y="480" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3" text-anchor="start">OT → beheerhost / pfSense</text>
 <text x="132" y="499" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#9da7b4" text-anchor="start">beheer TCP/443 · SSH TCP/22 · TCP/8080</text>
-<text x="590" y="480" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#f85149" text-anchor="start">GEBLOKKEERD · scoped PASS</text>
+<text x="590" y="480" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#f85149" text-anchor="start">GEBLOKKEERD · scoped PASS<tspan fill="#d29922"> · regr. OPEN</tspan></text>
 <text x="590" y="499" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#9da7b4" text-anchor="start">default deny op OT-ingress</text>
 <path d="M34 506 L966 506" fill="none" stroke="#21262d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="38" y="530" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3" text-anchor="start">F19</text>
 <text x="132" y="530" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3" text-anchor="start">OT → externe HTTP</text>
 <text x="132" y="549" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#9da7b4" text-anchor="start">TCP/80 naar getoonde bestemming</text>
-<text x="590" y="530" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#f85149" text-anchor="start">GEBLOKKEERD · scoped PASS</text>
+<text x="590" y="530" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#f85149" text-anchor="start">GEBLOKKEERD · scoped PASS<tspan fill="#d29922"> · regr. OPEN</tspan></text>
 <text x="590" y="549" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#9da7b4" text-anchor="start">geen garantie voor andere bestemmingen</text>
 <path d="M34 556 L966 556" fill="none" stroke="#21262d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="38" y="580" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3" text-anchor="start">F20–F21</text>
 <text x="132" y="580" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3" text-anchor="start">OT → externe DNS / NTP</text>
 <text x="132" y="599" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#9da7b4" text-anchor="start">UDP/53 · UDP/123</text>
-<text x="590" y="580" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#d29922" text-anchor="start">DESIGN-CONFIRM</text>
+<text x="590" y="580" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#d29922" text-anchor="start">DESIGN-CONFIRM<tspan fill="#d29922"> · regr. OPEN</tspan></text>
 <text x="590" y="599" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#9da7b4" text-anchor="start">BLOCK waargenomen; bronnen nog niet besloten</text>
 <path d="M34 606 L966 606" fill="none" stroke="#21262d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="38" y="630" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3" text-anchor="start">F22–F23</text>
@@ -114,7 +114,7 @@
 <text x="132" y="949" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#9da7b4" text-anchor="start">geen koppeling</text>
 <text x="590" y="930" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#9da7b4" text-anchor="start">losstaand</text>
 <text x="590" y="949" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#9da7b4" text-anchor="start">ARP/ICMP PASS binnen testnet</text>
-<text x="38" y="974" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#9da7b4" text-anchor="start">Gerichte deeltests binnen de getoonde scope; geen universele zone- of protocolgarantie.</text>
+<text x="38" y="974" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#9da7b4" text-anchor="start">Gerichte deeltests binnen de getoonde scope; geen universele zone- of protocolgarantie. regr. OPEN: herbeoordeling na P2.</text>
 </g>
 <g id="acceptatie">
 <rect x="20" y="1006" width="330" height="290" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
