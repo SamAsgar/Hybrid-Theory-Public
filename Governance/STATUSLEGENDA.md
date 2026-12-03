@@ -3,6 +3,7 @@
 **Documentstatus:** **APPROVED — Sam, 02-11-2026**  
 **Redactionele onderzoeksupdate:** 03-11-2026, CAT/ACE v0.4-duiding; oorspronkelijke engineeringverdicts niet gewijzigd.  
 **Aanvulling:** 20-11-2026, §3a missie-, milestone- en mini-oefeningstatus (ter review in een publieke draft-PR); bestaande definities ongewijzigd.  
+**Aanvulling:** 03-12-2026, `NOT BASELINED` in §3a voor missies zonder vastgestelde baseline; bestaande definities ongewijzigd.  
 **Toepassing:** actuele README's, beleidsdocumenten, roadmap, labrapporten en duiding van historische logs. Een status mag alleen worden toegekend voor zover de vermelde scope en het bestaande bewijs dat ondersteunen.
 
 ## 1. Componentstatus
@@ -41,6 +42,8 @@ Toegevoegd na het besluit van Sam van 20-11-2026 over het permanente missionmode
 | **Milestone** (bijv. M05-MS01) | **NOT ACHIEVED** (standaard) of **ACHIEVED**; de exitcriteria hebben een documentstatus (§4: DRAFT → PENDING OWNER APPROVAL → APPROVED; een voorstel is DRAFT) | **ACHIEVED** uitsluitend na expliciete acceptatie door Sam op vooraf vastgestelde exitcriteria |
 | **Mini-oefening** (bijv. M05-MINI-01) | Werkstatus volgens §3, plus **PLANNED** vóór de start; de uitkomst is een scoped verdict (§2 of §5) | Sluit alleen de oefening zelf af; geen milestone- of missieafsluiting |
 | **Afgebakende zelfstandige missie** | Nog niet gedefinieerd (latere categorie na M01–M05) | Eigen begin- en eindcriteria, na afzonderlijk besluit |
+
+**Missielevenscyclus (aanvulling 03-12-2026):** PLANNED → BASELINED → IN PROGRESS → PENDING REVIEW → ACCEPTED voor de doelversie. **NOT BASELINED** betekent dat er voor de missie nog geen vastgestelde revisie (baseline) bestaat. Het [Mission Dashboard](../Labs/README.md) toont voor alle missies M01–M11 de combinatie **PLANNED · NOT BASELINED**. Bestaande scoped testverdicts binnen een missie veranderen daardoor niet.
 
 Een milestone vraagt een expliciete scope, vooraf vastgestelde acceptatiecriteria, bewijs, een beoordeling en acceptatie door Sam.
 

@@ -1,4 +1,4 @@
-# 05.7 — Systemic Risk | M05 Compliance Sentinel
+# 05.7 — Systemic Risk | M11 Compliance Sentinel
 
 **Hoofdstukstatus:** structuur **APPROVED**; inhoudelijk werk **PENDING** · [Terug naar M05](../../README.md)
 

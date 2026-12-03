@@ -1,4 +1,4 @@
-# 05.5 — Assurance & Independence | M05 Compliance Sentinel
+# 05.5 — Assurance & Independence | M11 Compliance Sentinel
 
 **Hoofdstukstatus:** structuur **APPROVED**; inhoudelijk werk **PENDING** · [Terug naar M05](../../README.md)
 

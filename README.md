@@ -19,7 +19,7 @@ Een bedieningsscherm (FUXA) stuurt een industriële controller (OpenPLC) aan die
 
 ## SIEM-koppeling vanuit OT: alleen wat nodig is
 
-Na de vaste adresreservering voor de Wazuh-SIEM heb ik in pfSense één gerichte OT→SIEM-regel ingesteld voor agentcommunicatie op TCP/1514. De HMI kon deze verbinding opzetten; drie aanvullende verbindingen naar beheer- en registratiepoorten mislukten en zijn in pfSense als **BLOCK** teruggevonden. Dit is een **gescopeerde P2-PASS**, geen bewijs dat de SIEM al events verwerkt. De HMI-agent is inmiddels handmatig geregistreerd en offline geïnstalleerd (**P3/P4 scoped PASS**), maar nog niet gestart. Sleutelimport, agentverbinding en File Integrity Monitoring-test volgen. [P3/P4-uitvoeringslog](Projectlogboeken/2026-11-27-m04-ac05-p3-p4-offline-agentinstallatie.md). [Lees de gesaneerde P2-testregistratie](Projectlogboeken/2026-11-27-m04-ac05-p2-ot-siem-firewallvalidatie.md).
+Na de vaste adresreservering voor de Wazuh-SIEM heb ik in pfSense één gerichte OT→SIEM-regel ingesteld voor agentcommunicatie op TCP/1514. De HMI kon deze verbinding opzetten; drie aanvullende verbindingen naar beheer- en registratiepoorten mislukten en zijn in pfSense als **BLOCK** teruggevonden. Dit is een **gescopeerde P2-PASS**, geen bewijs dat de SIEM al events verwerkt. De HMI-agent is handmatig geregistreerd en offline geïnstalleerd (**P3/P4 scoped PASS**). Volgens het log van 1 december is de agent na sleutelrotatie en het herstellen van een sleutelmismatch geauthenticeerd verbonden; de formele registratie van die stap staat nog op PENDING. De File Integrity Monitoring-test (P6) volgt. [P5-log](Projectlogboeken/2026-12-01-m04-ac05-p5-agentverbinding-en-gezondheid.md). [P3/P4-uitvoeringslog](Projectlogboeken/2026-11-27-m04-ac05-p3-p4-offline-agentinstallatie.md). [Lees de gesaneerde P2-testregistratie](Projectlogboeken/2026-11-27-m04-ac05-p2-ot-siem-firewallvalidatie.md).
 
 ## Identiteit en bedrijfscontinuïteit
 
@@ -29,15 +29,53 @@ Na de vaste adresreservering voor de Wazuh-SIEM heb ik in pfSense één gerichte
 
 ## Missies
 
-De vijf missies bestrijken de onderliggende systemen, herstel na uitval, identiteit, netwerkbeveiliging en de beoordeling van maatregelen. De stand hieronder is van 27 november 2026. Voor alle vijf staat de eerste milestone nog open.
+Elf missies bestrijken de onderliggende systemen, herstel, identiteit, netwerkbeveiliging, AI-samenwerking, defensieve validatie, cloud, de menselijke factor, processen, crisisbeheersing en de beoordeling van maatregelen. Elke technische missie heeft een Foundation V1.0 met acceptatiecriteria; alle staan op **PLANNED · NOT BASELINED**. Eerder werk behoudt zijn eigen, beperkte bewijsgrenzen. Stand: 3 december 2026.
 
-| Missie | Voortgang |
+| Missie | Stand |
 |---|---|
 | [M01 · Hypervisor Fortress](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/42) | Een deel van de controles op host en hypervisor is uitgevoerd. Voor klembord en slepen tussen host en gast geldt een uitzondering op geselecteerde Windows-VM’s. |
 | [M02 · Phoenix Recovery](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/43) | Het herstelontwerp ligt er. Een restore op een afzonderlijke host moet nog worden aangetoond. |
-| [M03 · Identity Dominion](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/44) | Centraal gebruikersbeheer met Active Directory, naamomzetting (DNS), aanmelden op het domein en één groepsbeleid zijn getest. De uitbreiding met Entra ID is gepland. |
-| [M04 · Network Citadel](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/45) | PLC/HMI-functionaliteit en gerichte firewallblokkeringen zijn getest; F13–F15 hebben scoped PASS vanaf de beheer-VM en F24 voor WAN→OT op TCP/502 en TCP/8080. **AC05 P1–P4 TESTED / scoped PASS:** de SIEM heeft een vaste adresreservering en een nauw begrensde HMI→SIEM TCP/1514-verbinding werkt; drie andere poorten zijn met pfSense-default-deny-logs als geblokkeerd aangetoond. De HMI-agent is geregistreerd en offline geïnstalleerd; service nog inactive. Sleutelimport, agentverbinding, FIM-detectie, bewijsreview en integrale AC05/AC04/AC07 blijven open. [P3/P4-log](Projectlogboeken/2026-11-27-m04-ac05-p3-p4-offline-agentinstallatie.md). [P2-testlog](Projectlogboeken/2026-11-27-m04-ac05-p2-ot-siem-firewallvalidatie.md) · [Publieke testmatrix](Labs/M04-Network-Citadel/M04-AC04-AC07-TESTMATRIX.csv) |
-| [M05 · Compliance Sentinel](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/46) | De onderzoeksopzet is goedgekeurd. De eerste casus is IN PROGRESS: vijfdelige kennistraining afgerond; assessment en eigenaarreview open. [Educatief dossier](Labs/M05-Compliance-Sentinel/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/README.md). |
+| [M03 · Identity Dominion](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/44) | Active Directory, DNS, aanmelden op het domein en één groepsbeleid zijn getest. RBAC- en identity-eventtests volgen. |
+| [M04 · Network Citadel](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/45) | PLC/HMI-bediening en gerichte firewallblokkeringen zijn getest (scoped PASS). Voor de SIEM-koppeling zijn P1–P4 scoped PASS; de agentverbinding (P5) is volgens het log tot stand gebracht, de registratie staat nog open. FIM-detectie, herstel en integrale acceptatie volgen. |
+| [M05 · AI Cadence](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/88) | Gepland: lokale, read-only loganalyse met een klein model op beperkte hardware. |
+| [M06 · Adversarial Ops](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/89) | Gepland: één geautoriseerde, omkeerbare test van detectie en eerste triage. |
+| [M07 · Cloud Surface](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/90) | Gepland: een kleine hybride cloud met vast budget. Een voorbeeldtopologie is uitgewerkt. |
+| [M08 · Socially Awkward Engineering](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/91) | Gepland: een tabletop over misbruik van gezag, met fictieve rollen. |
+| [M09 · Process Flows](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/92) | Gepland: een uitdienstproces tot en met het intrekken van alle toegang. |
+| [M10 · When Shit Hits the Fan](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/93) | Gepland: één omkeerbare crisis als integratietest van detectie en herstel. |
+| [M11 · Compliance Sentinel](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/46) | Beoordeelt het bewijs van de andere missies. Vier frameworkpilots op M04 staan op review open; de eerste casus (M05-MINI-01) is IN PROGRESS. [Educatief dossier](Labs/M11-Compliance-Sentinel/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/README.md). |
+
+[Mission Dashboard](Labs/README.md) · [Mastertestmatrix](Labs/MASTER-TEST-MATRIX.csv) (56 acceptatiecriteria, 40 geregistreerde tests) · [Roadmap](Projectlogboeken/ROADMAP.md)
+
+## Technology Stack
+
+| Technologie | Rol in het lab | Missies |
+|---|---|---|
+| VMware Workstation Pro | Hypervisor op één fysieke host; virtuele netwerken en snapshots | M01, M04 |
+| pfSense | Firewall en router tussen beheer-, LAB-, OT- en WAN-zone; DHCP, NAT en logging | M04, M01 |
+| Ubuntu Server en Cockpit | Linux-basis voor HMI, PLC en beheer | M04 |
+| OpenPLC v3 | Gesimuleerde industriële controller (IEC 61131-3 Structured Text) | M04 |
+| FUXA in Docker | HMI/SCADA-bedieningsscherm via Modbus TCP | M04 |
+| Wazuh | SIEM en agent voor OT-telemetrie en File Integrity Monitoring | M04, M06 |
+| Windows Server 2025 en Windows 11 | Active Directory, DNS, GPO en domeinwerkplek | M03, M08, M09 |
+| GNS3 en Wireshark | Netwerksimulatie en packet captures | M04 |
+| Microsoft Azure (gepland) | Beperkte cloudomgeving en hybride integratie | M07, M02, M09 |
+| Restic en object storage (gepland) | Versleutelde, onafhankelijke back-ups | M02 |
+| Lokaal taalmodel (gepland) | Read-only loganalyse zonder netwerk- of schrijfrechten | M05 |
+
+## Competenties met bewijs
+
+Alleen competenties met gepubliceerd bewijs staan hier; geplande onderwerpen staan bij de missies.
+
+| Competentie | Bewijs | Bewijsgrens |
+|---|---|---|
+| Netwerksegmentatie en firewallbeleid | [M04-galerij](Labs/M04-Network-Citadel/M04-GALERIJ.md), [testmatrix](Labs/MASTER-TEST-MATRIX.csv) | Gerichte flows scoped PASS; integrale AC04/AC07 open |
+| OT/ICS-basis (PLC, HMI, Modbus) | [OT-baseline](Projectlogboeken/2026-11-06-m04-network-citadel-ot-baseline.md), [regressie 19 november](Projectlogboeken/2026-11-19-m04-openplc-autostart-en-ot-regressie.md) | Functionele deeltests binnen scope |
+| SIEM-integratie en troubleshooting | [Wazuh-deployment](Projectlogboeken/2026-11-04-wazuh-siem-deployment-en-herstel.md), [AC05-logs](Projectlogboeken/README.md) | Detectie van bron tot dashboard nog niet aangetoond |
+| Identiteit en groepsbeleid | [AD/DNS/GPO](Projectlogboeken/2026-11-01-ad-dns-domainjoin-gpo-samenvatting.md) | Basistests binnen scope |
+| Hypervisorhardening | [M01-bewijsindex](Labs/M01-Hypervisor-Fortress/EVIDENCE-INDEX.md) | Deelcontroles; één EXCEPTION |
+| Bewijsdiscipline en sanering | [Statuslegenda](Governance/STATUSLEGENDA.md), [saneringsrapport M04](Labs/M04-Network-Citadel/M04-SANITIZATION-REPORT.md) | Methodiek, geen externe audit |
+| Control-assessment (ISO/IEC 27001) | [M05-MINI-01](Labs/M11-Compliance-Sentinel/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/README.md) | Educatief; formele acceptatie PENDING |
 
 ## Bewijs en logboeken
 

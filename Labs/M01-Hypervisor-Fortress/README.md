@@ -9,6 +9,40 @@
 
 > Dit is een gecontroleerde, gesaneerde migratie van de private M01-bewijsset. Elk beeld is onomkeerbaar pixelgemaskeerd. Weggehaald zijn: hostname en apparaat-, product- en serienummers, accountnamen en e-mailadressen, lokale gebruikerspaden en persoonlijke mapnamen, VM-namen en -paden, uniek identificerende delen van de hypervisorconfiguratie (`.vmx`: MAC-, UUID- en pad-sleutels, cpuid-maskerwaarden), Windows-versie- en buildreeksen in terminaluitvoer, en de standaard-inloggegevens in de loginbanner van de Wazuh-VM. Zie het [saneringsrapport](M01-SANITIZATION-REPORT.md).
 
+## Missiestatus en Foundation V1.0 · 3 december 2026
+
+**Mission issue:** [#42](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/42) · **Mission Progress Log:** PLANNED · NOT BASELINED · [Mission Dashboard](../README.md) · [Mastertestmatrix](../MASTER-TEST-MATRIX.csv)
+
+**Doel.** Stabiele, beveiligde virtualisatie op de labhost. **Afhankelijkheden:** het capaciteitsbewijs per VM-combinatie gaat vooraf aan de M06-range en latere SIEM-uitbreiding; M04 hergebruikt de gastisolatie; M02 levert de onafhankelijke back-up. De evidence hieronder (31 oktober–15 november) is eerder werk en geen acceptatie van een Foundation-criterium.
+
+### Acceptatiecriteria
+
+**Doelversie V1.0 · kandidaatontwerp · PLANNED · NOT BASELINED.** De eigenaar stelt baseline b1 afzonderlijk vast. Geen criterium is formeel geaccepteerd. KO = knock-out-criterium.
+
+| AC | Klasse | Domein | Criterium | Stand |
+|---|---|---|---|---|
+| M01-AC01 · Capaciteitsbudget | Regulier | Capaciteit | Meet CPU, fysiek RAM en vrije opslag bij de vooraf vastgelegde VM-combinatie. Leg per combinatie maximum, veiligheidsreserve en afbreekgrens vooraf vast. Alle meetpunten binnen budget; anders afhankelijke proef geblokkeerd. | Nog geen geregistreerde test |
+| M01-AC02 · Gastnetwerk en isolatie | KO | Netwerksegmentatie | Alle NIC's van de geselecteerde VM's stemmen overeen met het vastgelegde netwerkontwerp. Negatieve proeven naar host-LAN en internet leveren nul ongeautoriseerde verbindingen. Positief beheer alleen via de aangewezen route. | Nog geen geregistreerde test |
+| M01-AC03 · Hardening en gastintegratie | KO | Hardening | Benoemd beheeraccount en beoordeeld patchniveau. Controleer per gast shared folders, clipboard en drag-and-drop tegen goedgekeurd beleid én toets de afgesproken blokkade functioneel. | Nog geen geregistreerde test |
+| M01-AC05 · Checkpoint en herstart | Regulier | Herstel | Herstel één afgebakende VM naar haar checkpoint; bewijs afgesproken functie. Herstart host gecontroleerd; kritieke VM's starten in afgesproken volgorde en alle services slagen. | Nog geen geregistreerde test |
+
+**Releasegrens — V2 en later:** Clusters, HA, resource-optimalisatie en complexere virtualisatie.
+
+Alle criteria staan ook als AC-rij in de [mastertestmatrix](../MASTER-TEST-MATRIX.csv). Voor release gelden een gemeenschappelijke V1-gate en een eigenaarbesluit. Voortgang volgt pas uit een vastgestelde baseline en verificatie; er worden geen percentages gepubliceerd.
+
+### Security controls
+
+| Soort | Inhoud |
+|---|---|
+| Geïmplementeerd, deels getest | Lokale beheerpoort van de hypervisor alleen op loopback (HV-02, PASS binnen filterscope); gedeelde mappen uit voor een deel van de VM's; hostintegriteitscontrole |
+| Uitzondering | Clipboard/gastintegratie voor de Windows-client en DC als expliciete EXCEPTION |
+| Gepland | Capaciteitsbudget per VM-combinatie; NIC-controle tegen het netwerkontwerp met negatieve proeven; checkpoint- en herstartproef |
+
+### Lessons learned
+
+- Een snapshot op dezelfde hostschijf is geen onafhankelijke back-up; herstel hoort bij M02.
+- Capaciteit moet per VM-combinatie worden gemeten; een geheugenopschoning is geen duurzame capaciteitswinst.
+
 ## Bestanden
 
 | Bestand | Functie |

@@ -1,4 +1,4 @@
-# 05.6 — Cost & Efficiency | M05 Compliance Sentinel
+# 05.6 — Cost & Efficiency | M11 Compliance Sentinel
 
 **Hoofdstukstatus:** structuur **APPROVED**; inhoudelijk werk **PENDING** · [Terug naar M05](../../README.md)
 

@@ -1,4 +1,6 @@
-# M05 — Compliance Sentinel | Regulatory Assessment & Security Assurance
+# M11 — Compliance Sentinel | Regulatory Assessment & Security Assurance
+
+> **Missienummering (3 december 2026).** Deze missie heette in Public eerder *M05 · Compliance Sentinel*. Met de formeel geaccepteerde missienummering is zij **M11**, de assurancemissie over M01–M10; M05 is nu [AI Cadence](../M05-AI-Cadence/README.md). Historische ID's (M05-MINI-01, M05-MS01, de methodiekvragen 05.1–05.7) en historische PDF's blijven ongewijzigd. In de tekst hieronder verwijst "M05" naar deze missie onder haar oude nummer. Mission issue: [#46](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/46) · [Mission Dashboard](../README.md).
 
 **Repository:** Hybrid-Theory-Public · **Publicatievorm:** gesaneerde onderzoeks- en methodiekdocumentatie  
 **Missietype:** **Permanente Main Mission** (geen definitieve afsluitstatus)  
@@ -16,33 +18,45 @@
 
 > **Documentatie is geen assessment.** Niets op deze pagina of in de hoofdstukken is een audit-, compliance- of certificeringsuitspraak. Voorbeelden zijn illustraties, geen uitgevoerde tests. Hybrid-Theory is **niet** ISO/IEC 27001-gecertificeerd en claimt geen conformiteit met welk kader dan ook.
 
+## Assurancestand · 3 december 2026
+
+| Kader | Toepassing | Stand |
+|---|---|---|
+| ISO/IEC 27001 + 27002 | M04-pilot | Review open · hertest vereist |
+| CIS Controls | M04-pilot | Review open · hertest vereist |
+| NIST Cybersecurity Framework | M04-pilot | Review open · hertest vereist |
+| IEC 62443-3-3 | M04-pilot | Review open · hertest vereist |
+| ISO 22301, NIS2, DORA, Cloud Controls Matrix, ISO/IEC 42001, AI RMF, AI Act, AVG, Cyber Resilience Act | — | NOT ASSESSED |
+
+De pilot koppelt de geregistreerde M04-netwerkproeven aan controls. Na de AC05-firewallwijziging moeten de getroffen isolatieproeven opnieuw worden beoordeeld; daarom staat elke pilot op *hertest vereist*. M11 heeft geen eigen foundation-AC's of tests; zij beoordeelt de TEST- en AC-rijen van de technische missies in de [mastertestmatrix](../MASTER-TEST-MATRIX.csv). De assurancetooling en interne registers blijven privé; Public toont methodiek en gesaneerde uitkomsten.
+
 ---
 
 **Ontwikkeling op 28–30 november.** De segmentatiecasus koppelt bestaande netwerkproeven aan controls en bewijs. Het dashboard maakt zichtbaar welke proeven opnieuw moeten worden uitgevoerd. De formele casusbeoordeling en eigenaarreview blijven open. [Projectoverzicht](../../Projectlogboeken/2026-11-30-projectoverzicht-48uur.md).
 
 ## 1. Mission overview
 
-M05 Compliance Sentinel onderzoekt **hoe technische beveiligingsbevindingen, risico's, organisatorische verantwoordelijkheden, toepasselijke frameworks en controleerbaar bewijs worden vertaald naar betrouwbare assurance-uitspraken** — en waar die vertaling faalt.
+M11 Compliance Sentinel onderzoekt **hoe technische beveiligingsbevindingen, risico's, organisatorische verantwoordelijkheden, toepasselijke frameworks en controleerbaar bewijs worden vertaald naar betrouwbare assurance-uitspraken** — en waar die vertaling faalt.
 
-M05 verzorgt risicogestuurd assurance-onderzoek naar geselecteerde beveiligingsmaatregelen, afhankelijkheden en bewijsvoering uit M01–M04. De verantwoordelijkheid voor technische implementatie en testuitvoering blijft bij de betreffende Main Mission en bij Sam als Project Owner. M05 bouwt geen eigen infrastructuur en staat niet hiërarchisch boven de andere permanente Main Missions; het is een aanvullend onderzoeksdomein met een expliciete assurancefunctie.
+M11 verzorgt risicogestuurd assurance-onderzoek naar geselecteerde beveiligingsmaatregelen, afhankelijkheden en bewijsvoering uit M01–M04. De verantwoordelijkheid voor technische implementatie en testuitvoering blijft bij de betreffende Main Mission en bij Sam als Project Owner. M11 bouwt geen eigen infrastructuur en staat niet hiërarchisch boven de andere permanente Main Missions; het is een aanvullend onderzoeksdomein met een expliciete assurancefunctie.
 
-De missie onderzoekt nadrukkelijk ook de **beperkingen** van compliance, auditmethoden, governance en technische controls. M05 is **niet beperkt tot ISO/IEC 27001**; ISO 27001 Annex A is alleen het primaire startkader voor de eerste mini-oefening.
+De missie onderzoekt nadrukkelijk ook de **beperkingen** van compliance, auditmethoden, governance en technische controls. M11 is **niet beperkt tot ISO/IEC 27001**; ISO 27001 Annex A is alleen het primaire startkader voor de eerste mini-oefening.
 
 ## 2. Onderzoeksmotief
 
 Techniek kan correct werken terwijl een organisatie niet kan uitleggen welke risico's zijn afgedekt, wie verantwoordelijk is en welk bewijs de conclusie draagt. Het omgekeerde komt ook voor: een volledig ingevulde checklist, met daarachter een control die in werkelijkheid niets tegenhoudt.
 
-Tussen "er staat een firewallregel" en "het risico is aantoonbaar beheerst en de eigenaar heeft het restrisico geaccepteerd" liggen meerdere stappen: ontwerp, implementatie, werking, bewijskwaliteit, eigenaarschap, uitzonderingen en afhankelijkheden. M05 maakt die stappen expliciet.
+Tussen "er staat een firewallregel" en "het risico is aantoonbaar beheerst en de eigenaar heeft het restrisico geaccepteerd" liggen meerdere stappen: ontwerp, implementatie, werking, bewijskwaliteit, eigenaarschap, uitzonderingen en afhankelijkheden. M11 maakt die stappen expliciet.
 
 **Centrale onderzoeksvraag:**
 
 > Hoe maken we de stap van een technische observatie naar een controleerbare uitspraak over risico, verantwoordelijkheid, werking en eventuele resterende afwijkingen, zonder compliance te verwarren met bewezen veiligheid?
 
-Controlgerichte assessments beoordelen maatregelen vaak één voor één. M05 onderzoekt daarnaast wat er gebeurt als meerdere controls van dezelfde component afhangen ([05.7 Systemic Risk](Methodiek/05.7_Systemic_Risk/README.md)). De [academische achtergrond](../../Onderzoek/Academische-Referenties/README.md) over systemisch risico en spillover is daarbij een **inspiratiebron, geen gevalideerde methode**.
+Controlgerichte assessments beoordelen maatregelen vaak één voor één. M11 onderzoekt daarnaast wat er gebeurt als meerdere controls van dezelfde component afhangen ([05.7 Systemic Risk](Methodiek/05.7_Systemic_Risk/README.md)). De [academische achtergrond](../../Onderzoek/Academische-Referenties/README.md) over systemisch risico en spillover is daarbij een **inspiratiebron, geen gevalideerde methode**.
 
 ## 3. Permanente mission lifecycle
 
-Hybrid-Theory heeft vijf **permanente Main Missions**: M01 Hypervisor Fortress, M02 Phoenix Recovery, M03 Identity Dominion, M04 Network Citadel en M05 Compliance Sentinel.
+**Historisch model van 20–21 november 2026.** Hybrid-Theory had vijf **permanente Main Missions**: M01 Hypervisor Fortress, M02 Phoenix Recovery, M03 Identity Dominion, M04 Network Citadel en M05 Compliance Sentinel. Sinds 3 december 2026 telt het project elf missies; Compliance Sentinel is M11 ([PUB-DEC-003](../../Governance/BESLUITENLOG.md#pub-dec-003)). Het model hieronder geldt ongewijzigd.
 
 - Een Main Mission krijgt **geen** definitieve afsluitstatus (geen `MISSION COMPLETE`, geen missie-PASS). Ontwikkeling, revalidatie en verbetering zijn continu.
 - Voortgang wordt gemeten via **opeenvolgende milestones**. Een milestone heeft een expliciete scope, vooraf vastgestelde acceptatiecriteria, bewijs, een beoordeling en **expliciete acceptatie door Sam**.
@@ -84,7 +98,7 @@ De naam chapter is voorbehouden aan C01–C10. Onderzoekshoofdstukken 05.1–05.
 ### Mapstructuur
 
 ```text
-M05-Compliance-Sentinel/
+M11-Compliance-Sentinel/
 ├── Methodiek/
 ├── C01_Governance_Scope_ISMS/
 ├── C02_Risk_Management/
@@ -125,7 +139,7 @@ M05-Compliance-Sentinel/
 | <a id="idx-m05-mini-10"></a>M05-MINI-10 | [C01](C01_Governance_Scope_ISMS/README.md) | ISMS Clauses 4–10 (oefencasus) | PLANNED | Sam | [Governance](../../Governance/README.md) | — |
 | <a id="idx-m05-mini-12"></a>M05-MINI-12 | [C02](C02_Risk_Management/README.md) | Risk Register Review | PLANNED | Sam | privé risicoregister (niet publiek) | — |
 | <a id="idx-m05-mini-14"></a>M05-MINI-14 | [C03](C03_Identity_and_Access/README.md) | AD Access Review | PLANNED | Sam | [AD-baselinelog](../../Projectlogboeken/2026-11-01-ad-dns-domainjoin-gpo-samenvatting.md) | — |
-| <a id="idx-m05-mini-01"></a>M05-MINI-01 | [C04](C04_Network_Segmentation_OT/README.md) | [A.8.22 Risk-to-Control](C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/README.md) | IN PROGRESS | Sam | [Gesaneerde M04-testmatrix](../M04-Network-Citadel/M04-AC04-AC07-TESTMATRIX.csv) | 24-11-2026 (didactische review) |
+| <a id="idx-m05-mini-01"></a>M05-MINI-01 | [C04](C04_Network_Segmentation_OT/README.md) | [A.8.22 Risk-to-Control](C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/README.md) | IN PROGRESS | Sam | [Mastertestmatrix, M04-rijen](../MASTER-TEST-MATRIX.csv) | 24-11-2026 (didactische review) |
 | <a id="idx-m05-mini-09"></a>M05-MINI-09 | [C04](C04_Network_Segmentation_OT/README.md) | Zones and Conduits | PLANNED | Sam | [Netwerkontwerp](../../Architectuur/NETWERKONTWERP.md) | — |
 | <a id="idx-m05-mini-15"></a>M05-MINI-15 | [C05](C05_Logging_Detection_Incident/README.md) | Log Coverage and Time Sync | PLANNED | Sam | privé daglog (niet publiek) | — |
 | <a id="idx-m05-mini-08"></a>M05-MINI-08 | [C05](C05_Logging_Detection_Incident/README.md) | Reporting Timeline Exercise | PLANNED | Sam | [Wet- en regelgevingskaders](../../Governance/WET_EN_REGELGEVING.md) | — |
@@ -143,9 +157,9 @@ Primary Source is het vertrekdossier. De technische missie beheert het bewijs. H
 
 ## 6. Framework Register
 
-Dit is het **enige** M05-overzicht van referentiekaders. Het legt per kader vast **of en hoe M05 het toepast**. De inhoudelijke beschrijving staat in de canonieke documenten: [CAT/ACE v0.4 §4–§6](../../Governance/CAT_ACE_v0.4.md#4-taxonomie-van-referentiekaders-niet-alles-is-een-regulatory-framework) voor de frameworktaxonomie en [Wet- en regelgevingskaders](../../Governance/WET_EN_REGELGEVING.md) voor wetgeving en assurancestandaarden. Er komt **geen map per framework** en geen automatische volledige frameworkimplementatie.
+Dit is het **enige** M11-overzicht van referentiekaders. Het legt per kader vast **of en hoe M11 het toepast**. De inhoudelijke beschrijving staat in de canonieke documenten: [CAT/ACE v0.4 §4–§6](../../Governance/CAT_ACE_v0.4.md#4-taxonomie-van-referentiekaders-niet-alles-is-een-regulatory-framework) voor de frameworktaxonomie en [Wet- en regelgevingskaders](../../Governance/WET_EN_REGELGEVING.md) voor wetgeving en assurancestandaarden. Er komt **geen map per framework** en geen automatische volledige frameworkimplementatie.
 
-**Toepassingsstatus in dit register** (beschrijft het gebruik binnen M05, geen engineeringverdict en geen nalevingsniveau):
+**Toepassingsstatus in dit register** (beschrijft het gebruik binnen M11, geen engineeringverdict en geen nalevingsniveau):
 
 | Label | Betekenis |
 |---|---|
@@ -155,7 +169,7 @@ Dit is het **enige** M05-overzicht van referentiekaders. Het legt per kader vast
 | **NOT APPLICABLE** | Voor de benoemde casus bewust niet van toepassing, met reden |
 | **NOT VALIDATED** | Eigen of experimenteel model zonder onafhankelijke validatie |
 
-| Framework | Type kader | Primaire relevantie voor M05 | Wanneer toepasselijk | Beperkingen | Toepassingsstatus | Casus, rol en criterium |
+| Framework | Type kader | Primaire relevantie voor M11 | Wanneer toepasselijk | Beperkingen | Toepassingsstatus | Casus, rol en criterium |
 |---|---|---|---|---|---| --- |
 | **ISO/IEC 27001:2022** | Managementsysteemnorm (certificeerbaar) | ISMS-eisen, risicogestuurd management, Annex A als control-sleutel (05.1–05.4) | Primair startkader; Annex A **A.8.22** in MINI-01 | Hoofdstukken 4–10 zijn de **ISMS-eisen**; Annex A is een referentielijst van controls. Een Annex A-controlassessment bewijst op zichzelf **geen ISO 27001-conformiteit**. Het lab heeft geen operationeel ISMS. | **SELECTED** voor MINI-01 (casusgebonden, geen volledige SoA); uitvoering **IN PROGRESS** | 01 · A.8.22 voor de M04-casus. [Editie](https://www.iso.org/standard/27001) gecontroleerd, precieze normtekst NOT VERIFIED. Kandidaten: 11 · scope, 10 · clausules 4–10, 14 · afgebakende toegangsreview, 15 · logging en tijd. Bepaling en bewijs per nieuwe casus bij start verifiëren. |
 | **ISO/IEC 27002:2022** | Guidance bij controls | Interpretatie en implementatierichtlijn per control (05.3) | Bij het beoordelen van controlontwerp, o.a. 8.22 | Guidance, geen eis; geen testprocedure | **PLANNED** — ondersteunend bij MINI-01 | — |
@@ -176,11 +190,11 @@ Dit is het **enige** M05-overzicht van referentiekaders. Het legt per kader vast
 
 ## 7. CAT/ACE v0.4 als experimentele methode
 
-[CAT/ACE v0.4](../../Governance/CAT_ACE_v0.4.md) blijft de **actuele experimentele methodiekbaseline** (`CONCEPT / NOT VALIDATED`). In M05 wordt het gebruikt als onderzoekslens, niet als auditnorm:
+[CAT/ACE v0.4](../../Governance/CAT_ACE_v0.4.md) blijft de **actuele experimentele methodiekbaseline** (`CONCEPT / NOT VALIDATED`). In M11 wordt het gebruikt als onderzoekslens, niet als auditnorm:
 
 - **CAT-C / CAT-A / CAT-T** ordenen eisen, eigenaarschap en techniek → vooral [05.1](Methodiek/05.1_Scope_and_Applicability/README.md) en [05.2](Methodiek/05.2_Risk_to_Control_Traceability/README.md).
 - **ACE-Audit** → [05.3](Methodiek/05.3_Control_Effectiveness/README.md), [05.4](Methodiek/05.4_Gaps_and_Exceptions/README.md) en [05.5](Methodiek/05.5_Assurance_and_Independence/README.md); **ACE-Cost / ACE-Efficiency** → [05.6](Methodiek/05.6_Cost_and_Efficiency/README.md); de dependency-analyse (§8 van CAT/ACE) → [05.7](Methodiek/05.7_Systemic_Risk/README.md).
-- M05 kan CAT/ACE **bevestigen, nuanceren of weerleggen**. Negatieve uitkomsten worden bewaard.
+- M11 kan CAT/ACE **bevestigen, nuanceren of weerleggen**. Negatieve uitkomsten worden bewaard.
 
 ## 8. Praktische onderzoekscyclus
 
@@ -197,8 +211,8 @@ Per casus, proportioneel en zonder verplichte volledige audit:
 
 ## 9. Evidence- en traceabilitymethodiek
 
-- **Linken, niet kopiëren.** M05 verwijst naar bestaand bewijs in M01–M04 en dupliceert geen evidence.
-- **Herkomst per bewijsstuk.** M05 gebruikt beschrijvende herkomstlabels, geen verdicts:
+- **Linken, niet kopiëren.** M11 verwijst naar bestaand bewijs in M01–M04 en dupliceert geen evidence.
+- **Herkomst per bewijsstuk.** M11 gebruikt beschrijvende herkomstlabels, geen verdicts:
   - `OBSERVED` — door Sam zelf uitgevoerd of waargenomen, met datum.
   - `DOCUMENTED` — vastgelegd in configuratie- of architectuurdocumentatie; zegt niets over gedrag.
   - `AI-INTERPRETED` — duiding door een AI-assistent, niet zelfstandig geverifieerd.
@@ -214,18 +228,18 @@ Per casus, proportioneel en zonder verplichte volledige audit:
 - Er is nog **geen** M05-casus uitgevoerd. Deze map bevat structuur, methodiek en planning, geen M05-bevindingen.
 - De organisatielaag (directie, risico-eigenaar, CISO) is grotendeels **SIMULATED**; een gesimuleerd acceptatiebesluit is geen werkelijke bevoegdheid.
 - Eén persoon ontwerpt, bouwt en beoordeelt, met AI-ondersteuning: **geen formele onafhankelijkheid** ([05.5](Methodiek/05.5_Assurance_and_Independence/README.md)).
-- Normteksten van ISO/IEC zijn auteursrechtelijk beschermd; M05 noemt controltitels en ID's, niet de volledige normtekst.
+- Normteksten van ISO/IEC zijn auteursrechtelijk beschermd; M11 noemt controltitels en ID's, niet de volledige normtekst.
 - Kleine steekproef, één lab, risico op overfitting aan een bekende omgeving ([CAT/ACE §13](../../Governance/CAT_ACE_v0.4.md#13-evidence-veiligheid-validiteit-en-beperkingen)).
-- Het M04-bronbewijs is zelf nog in review (AC04/AC07 integraal **PENDING**); M05 erft die beperking.
+- Het M04-bronbewijs is zelf nog in review (AC04/AC07 integraal **PENDING**); M11 erft die beperking.
 
 ## 11. Relatie met M01–M04
 
-| Missie | Wat M05 ervan gebruikt | Grens |
+| Missie | Wat M11 ervan gebruikt | Grens |
 |---|---|---|
-| [M01 Hypervisor Fortress](../M01-Hypervisor-Fortress/README.md) | VM-isolatie, de vastgelegde EXCEPTION, de hypervisor als gedeelde afhankelijkheid | M05 verandert geen HV-verdicts |
-| [M02 Phoenix Recovery](../../Governance/M02-Phoenix-Recovery/README.md) | Herstelbaarheid als voorwaarde voor betrouwbare controls | M05 claimt geen herstel; status volgt het M02-dossier |
+| [M01 Hypervisor Fortress](../M01-Hypervisor-Fortress/README.md) | VM-isolatie, de vastgelegde EXCEPTION, de hypervisor als gedeelde afhankelijkheid | M11 verandert geen HV-verdicts |
+| [M02 Phoenix Recovery](../../Governance/M02-Phoenix-Recovery/README.md) | Herstelbaarheid als voorwaarde voor betrouwbare controls | M11 claimt geen herstel; status volgt het M02-dossier |
 | [M03 Identity Dominion](../../Projectlogboeken/2026-11-01-ad-dns-domainjoin-gpo-samenvatting.md) | Identiteit en DNS als gedeelde afhankelijkheid, eigenaarschap van accounts | AD-basis alleen binnen de geteste scope PASS |
-| [M04 Network Citadel](../M04-Network-Citadel/README.md) | IT/OT-segmentatie als **eerste casus** (MINI-01) | M04 blijft **IN PROGRESS**; M05 accepteert geen M04-acceptatiecriteria |
+| [M04 Network Citadel](../M04-Network-Citadel/README.md) | IT/OT-segmentatie als **eerste casus** (MINI-01) | M04 blijft **IN PROGRESS**; M11 accepteert geen M04-acceptatiecriteria |
 
 M05-bevindingen gaan als voorstel terug naar de betrokken missie (bijvoorbeeld als REWORK of open gap) en wijzigen daar niets zonder besluit van Sam.
 
@@ -260,7 +274,7 @@ De [indexrij](#idx-m05-mini-01) geeft de planning. In [C04 · casus en historisc
 
 ## 15. Principes voor continue verbetering
 
-- **Permanent, niet eindig:** M05 wordt niet afgesloten. Elke milestone, mini-oefening en review voedt de volgende iteratie.
+- **Permanent, niet eindig:** M11 wordt niet afgesloten. Elke milestone, mini-oefening en review voedt de volgende iteratie.
 - **Revalidatie na wijziging:** een eerdere PASS vervalt bij een relevante wijziging tot een gerichte hertest bevestigt dat hij nog geldt.
 - **Negatieve resultaten tellen mee:** een weerlegde hypothese of "geen veilige optimalisatie gevonden" is een geldige uitkomst.
 - **Methodiek is toetsbaar:** CAT/ACE en deze structuur kunnen op basis van bewijs worden aangepast; eerdere uitkomsten worden niet achteraf herschreven.

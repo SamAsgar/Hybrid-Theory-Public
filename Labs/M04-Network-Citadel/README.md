@@ -9,6 +9,52 @@
 
 > Dit is een gecontroleerde, gesaneerde migratie van de private M04-bewijsset. Elk beeld is onomkeerbaar pixelgemaskeerd: IP-, MAC- en IPv6-adressen, hostnames, gebruikersnamen, lokale paden, sessiecookies, VM- en segmentnamen en apparaat-ID's zijn verwijderd. Waar een officiële alias bestaat, staat die in de maskering, zoals `PFSENSE_MGMT_IP` of `PLC01_OT_IP`. Overige waarden zijn als `REDACTED_*` gemarkeerd. Zie het [saneringsrapport](M04-SANITIZATION-REPORT.md).
 
+## Missiestatus en Foundation V1.0 · 3 december 2026
+
+**Mission issue:** [#45](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/45) · **Mission Progress Log:** PLANNED · NOT BASELINED · [Mission Dashboard](../README.md) · [Mastertestmatrix](../MASTER-TEST-MATRIX.csv)
+
+**Doel.** Een virtueel IT-, LAB- en beheernetwerk aantoonbaar scheiden van een OT-zone met een gesimuleerde PLC en HMI, inclusief geauthenticeerde OT-telemetrie naar de SIEM. **Afhankelijkheden:** M01 levert gastisolatie; de DNS/NTP-bouwstenen F20/F21 dienen later M06 en M10; M11 gebruikt M04 als eerste assurancepilot.
+
+| Werkpakket | Stand (scoped, geen acceptatie) |
+|---|---|
+| OT-keten AC01–AC03 | Runtime na correctie van de autostart, HMI-uitlezing en geautoriseerd START/STOP op 19 november binnen scope getest; formele bewijsreview open |
+| Segmentatie AC04/AC07 | 24 F-tests geregistreerd: gerichte blokkades scoped PASS (F09–F19, F24; F13–F15 vanaf een vervangende bron); F01–F08 bestaand getest met reviewvoorbehoud; F20/F21 ontwerpbesluit; F22/F23 geen IPv6-route geverifieerd. Integrale acceptatie open |
+| Telemetrie AC05 | P1–P4 scoped PASS. Volgens het gedateerde log van 1 december is de agent geauthenticeerd verbonden; registratie van P5 in de matrix staat nog op PENDING. P6 (FIM van bron tot dashboard) open |
+| Herstel AC09 | Geïsoleerde herstelproef nog niet uitgevoerd |
+
+### Acceptatiecriteria
+
+**Doelversie V1.0 · kandidaatontwerp · PLANNED · NOT BASELINED.** De eigenaar stelt baseline b1 afzonderlijk vast. Geen criterium is formeel geaccepteerd. KO = knock-out-criterium.
+
+| AC | Klasse | Domein | Criterium | Stand |
+|---|---|---|---|---|
+| M04-AC01 · OpenPLC-runtime | Regulier | OT-procesbesturing | Na gecontroleerde start/reboot draait het bedoelde programma en is de runtime functioneel. | Tests: M04-BOOT-1, M04-BOOT-2, M04-SAFE. Integrale acceptatie open. |
+| M04-AC02 · FUXA-uitlezing | Regulier | OT-procesbesturing | HMI leest bekende PLC-waarde met vastgelegde mapping. Vergelijk waarde aan beide kanten onder dezelfde toestand. | Tests: M04-F25. Integrale acceptatie open. |
+| M04-AC03 · Geautoriseerd schrijven | Regulier | OT-procesbesturing | Geautoriseerde HMI-opdracht doorloopt START→STOP (0→1→0), beide toestanden door PLC-readback bevestigd binnen bedoelde scope. | Tests: M04-START-STOP. Integrale acceptatie open. |
+| M04-AC04 · IT/OT-segmentatie | KO | Netwerksegmentatie | Alle toepasselijke deny-/allow-flows in de goedgekeurde matrix beoordeeld op juiste bron, route en werkelijk matchende regel. Geen ongeautoriseerde flow. | Tests: 22 TEST-rijen (F01–F06, F09–F24). Integrale acceptatie open. |
+| M04-AC05 · Geauthenticeerde OT-telemetrie | Regulier | Monitoring | P1–P4 consolideren. P5 handmatig geauthenticeerde agent op bestaande TCP/1514, 1515 geblokkeerd. P6 gecontroleerd event en FIM aantoonbaar van bron tot dashboard; isolatieregressie slaagt. | Tests: M04-AC05-G2, M04-AC05-P1, M04-AC05-P3, M04-AC05-P4, M04-AC05-P2-1514, M04-AC05-P2-1515, M04-AC05-P2-443, M04-AC05-P2-55000, M04-AC05-P5, M04-AC05-P6. Integrale acceptatie open. |
+| M04-AC07 · Routing en beheer | KO | Netwerksegmentatie | Alle positieve en negatieve beheerpaden en retourroutes stemmen overeen met beleid. VMware-eindstand, bronbesluit F13–15, DNS/NTP F20–21 en IPv6/alternatieve routes F22–23 beoordeeld. | Tests: 24 TEST-rijen (F01–F24). Integrale acceptatie open. |
+| M04-AC09 · Recovery en regressie | KO | Herstel | Herstel afgesproken CORE-baseline geïsoleerd. Controleer configversie, management, PLC/HMI en toepasselijke isolatie na herstel en vergelijk met ouder resultaat. | Tests: M04-RECOVERY. Integrale acceptatie open. |
+
+**Releasegrens — V2 en later:** AC06 (drie subnetten met VPCS-clients in GNS3), AC08 (Suricata naar Wazuh na de M01-capaciteitsgate) en een industriële DMZ.
+
+Alle criteria staan ook als AC-rij in de [mastertestmatrix](../MASTER-TEST-MATRIX.csv). Voor release gelden een gemeenschappelijke V1-gate en een eigenaarbesluit. Voortgang volgt pas uit een vastgestelde baseline en verificatie; er worden geen percentages gepubliceerd.
+
+### Security controls
+
+| Soort | Inhoud | Test-ID's |
+|---|---|---|
+| Geïmplementeerd en gericht getest | OT-interface met default deny; bronbeperkte beheerforwards naar HMI, PLC en SIEM-dashboard; één OT→SIEM-conduit op TCP/1514 | F01–F19, F24, AC05-P2-* |
+| Geïmplementeerd, nog niet getest | Agentconfiguratie zonder automatische enrollment; agentautostart | AC05-P5 |
+| Gepland | FIM-detectie van bron tot dashboard; geïsoleerd CORE-herstel; DNS/NTP-beleid voor OT; IPv6-handhaving; IDS (V2) | AC05-P6, RECOVERY, F20–F23 |
+
+### Lessons learned
+
+- Een geslaagde Modbus-test op een tijdelijk NAT-netwerk zegt niets over de latere OT-zone; elke migratie vraagt nieuwe regressie.
+- Een mislukte TCP-verbinding is geen bewijs van blokkade: correleer met de firewalllog en een capture aan de doelzijde.
+- Een autostart is pas aangetoond na een echte reboot; de eerste reboot faalde (M04-BOOT-1) en blijft zichtbaar.
+- Registratie of een TCP-handshake bewijst geen geauthenticeerde agent: controleer beide kanten en vergelijk sleutels alleen via hashes.
+
 ## 1. Doel
 
 De netwerkarchitectuur en IT/OT-segmentatie van Hybrid-Theory documenteren en verifiëren. Dat omvat VMware VMnet, pfSense, OpenPLC/PLC01, FUXA, Modbus TCP, het beheerpad vanaf de host, firewallregels, NAT/port-forwarding, diagnostiek, logging en regressietests.
@@ -17,7 +63,7 @@ De netwerkarchitectuur en IT/OT-segmentatie van Hybrid-Theory documenteren en ve
 
 ## 2. Navigatie
 
-- [M04-testmatrix AC04/AC07 (CSV)](M04-AC04-AC07-TESTMATRIX.csv)
+- [Mastertestmatrix M01–M11 (CSV; M04-TEST- en AC-rijen)](../MASTER-TEST-MATRIX.csv)
 
 - [Alle 210 screenshots met beschrijving en bewijsgrens](M04-EVIDENCE-INDEX.md)
 - [Galerij: 19 fasen, elk met beelden en toelichting](M04-GALERIJ.md)
@@ -43,7 +89,7 @@ De netwerkarchitectuur en IT/OT-segmentatie van Hybrid-Theory documenteren en ve
 |---|---|---|
 | AC01–AC03 (historische testketen) | PLC-runtime en FUXA/Modbus-configuratie of testuitvoer op de oorspronkelijke topologie | Historische resultaten zijn niet automatisch representatief na de migratie |
 | AC04 (OT-segmentatie) | OT-interface op pfSense, regels en VMnet-/routingwerk | Volledige end-to-end OT-isolatie **PENDING** |
-| AC07 (allow/deny) | Regels, logvensters en diagnostiek | Integrale acceptatie **PENDING**. Zie de [testmatrix](M04-AC04-AC07-TESTMATRIX.csv) voor de status per stroom. |
+| AC07 (allow/deny) | Regels, logvensters en diagnostiek | Integrale acceptatie **PENDING**. Zie de [mastertestmatrix](../MASTER-TEST-MATRIX.csv) voor de status per stroom. |
 | NAT/beheerpad | NAT en port-forwarding, routes, geslaagde en mislukte tests | Alleen de zichtbaar geteste afzonderlijke paden zijn onderbouwd |
 | AC05/06/08 | Voorbereidende context rond Wazuh, GNS3 en Suricata | **Geen complete acceptatie-PASS aangetoond** |
 | FUXA 15 november | Groene PLC01-MOTOR-indicator, statuswaarde `5`, tags `Motor_Start` en `Motor_Running` tonen `0` | Live Modbus-readback en AC02-regressie **PENDING** |

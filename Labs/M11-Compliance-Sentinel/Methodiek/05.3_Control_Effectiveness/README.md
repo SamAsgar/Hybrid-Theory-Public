@@ -1,4 +1,4 @@
-# 05.3 — Control Effectiveness | M05 Compliance Sentinel
+# 05.3 — Control Effectiveness | M11 Compliance Sentinel
 
 **Hoofdstukstatus:** structuur **APPROVED**; inhoudelijk werk **PENDING** · [Terug naar M05](../../README.md)
 

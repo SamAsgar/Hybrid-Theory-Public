@@ -1,4 +1,4 @@
-# 05.4 — Gaps & Exceptions | M05 Compliance Sentinel
+# 05.4 — Gaps & Exceptions | M11 Compliance Sentinel
 
 **Hoofdstukstatus:** structuur **APPROVED**; inhoudelijk werk **PENDING** · [Terug naar M05](../../README.md)
 
