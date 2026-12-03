@@ -11,12 +11,12 @@
 
 ## Interfaces en officiële aliassen
 
-| Interface | Netwerk | IP-alias | MAC-alias | Status |
-|---|---|---|---|---|
-| WAN | WAN-SIM (VMware NAT) | `PFSENSE_WAN_IP` | `PFSENSE_WAN_MAC` | **IMPLEMENTED** |
-| LAN / MGMT | Host-only beheernetwerk | `PFSENSE_MGMT_IP` | `PFSENSE_MGMT_MAC` | **IMPLEMENTED**; webbeheer PASS binnen scope |
-| LAB | Geïsoleerd LAN Segment | `PFSENSE_LAB_GW_IP` | `PFSENSE_LAB_GW_MAC` | **IMPLEMENTED**; Kea DHCPv4 en gerichte ICMP-tests |
-| OT | Eigen geïsoleerd LAN Segment | `PFSENSE_OT_IP` | `PFSENSE_OT_MAC` | **IMPLEMENTED** (8 nov.), zonder upstream-gateway; integrale isolatie (AC04/AC07) **PENDING** |
+| Interface | Netwerk | Synthetisch IPv4 (SNA) | IP-alias | MAC-alias | Status |
+|---|---|---|---|---|---|
+| WAN | WAN-SIM (VMware NAT) | `10.84.20.141` | `PFSENSE_WAN_IP` | `PFSENSE_WAN_MAC` | **IMPLEMENTED** |
+| LAN / MGMT | Host-only beheernetwerk | `10.84.30.5` | `PFSENSE_MGMT_IP` | `PFSENSE_MGMT_MAC` | **IMPLEMENTED**; webbeheer PASS binnen scope |
+| LAB | Geïsoleerd LAN Segment | `10.84.40.1` | `PFSENSE_LAB_GW_IP` | `PFSENSE_LAB_GW_MAC` | **IMPLEMENTED**; Kea DHCPv4 en gerichte ICMP-tests |
+| OT | Eigen geïsoleerd LAN Segment | `10.84.70.1/24` | `PFSENSE_OT_IP` | `PFSENSE_OT_MAC` | **IMPLEMENTED** (8 nov.), zonder upstream-gateway; integrale isolatie (AC04/AC07) **PENDING** |
 
 Werkelijke adressen worden niet gepubliceerd. Het actuele overzicht staat in [Architecture, diagram A](README.md).
 

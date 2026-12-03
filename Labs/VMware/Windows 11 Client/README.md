@@ -18,13 +18,13 @@ Geheugen, CPU, opslag en afgeschermd hostpad.
 
 Installatiefase van de enterprise client.
 
-![Windows-installatie](03-Windows-11-installatiewizard-gesaneerd.png)
+*Beeld niet meer gepubliceerd (curatie 3-12-2026: routinestap zonder aanvullende technische waarde; het origineel blijft privé bewaard).*
 
 ## 4. Eerste bureaublad
 
 Bevestigt dat Windows 11 start.
 
-![Eerste bureaublad](04-Windows-11-eerste-bureaublad-gesaneerd.png)
+*Beeld niet meer gepubliceerd (curatie 3-12-2026: routinestap zonder aanvullende technische waarde; het origineel blijft privé bewaard).*
 
 ## 5. Windows Time
 
@@ -42,7 +42,7 @@ VMware LAN Segment geselecteerd.
 
 Activatiestatus zichtbaar, productsleutel en ID afgeschermd.
 
-![Evaluatie-activatie](07-Windows-11-evaluatieactivatie-gesaneerd.png)
+*Beeld niet meer gepubliceerd (curatie 3-12-2026: routinestap zonder aanvullende technische waarde; het origineel blijft privé bewaard).*
 
 ## 8. Gateway-ICMP-test
 

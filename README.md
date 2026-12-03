@@ -41,10 +41,24 @@ De vijf missies bestrijken de onderliggende systemen, herstel na uitval, identit
 
 ## Bewijs en logboeken
 
-Het [publieke Labs](Labs/README.md) koppelt tests aan gesaneerd bewijsmateriaal. De [M01-bewijsindex](Labs/M01-Hypervisor-Fortress/EVIDENCE-INDEX.md) bevat 82 screenshots. De [M04-galerij](Labs/M04-Network-Citadel/M04-GALERIJ.md) bevat 354 gepubliceerde beelden verdeeld over 22 fasen.
+Het [publieke Labs](Labs/README.md) koppelt tests aan gesaneerd bewijsmateriaal. De [M01-bewijsindex](Labs/M01-Hypervisor-Fortress/EVIDENCE-INDEX.md) registreert 82 screenshots, waarvan 46 gepubliceerd. De [M04-galerij](Labs/M04-Network-Citadel/M04-GALERIJ.md) bevat 350 gepubliceerde beelden verdeeld over 22 fasen.
 
 [Projectoverzicht 28–30 november](Projectlogboeken/2026-11-30-projectoverzicht-48uur.md) · [Alle projectlogboeken](Projectlogboeken/README.md) · [Roadmap](Projectlogboeken/ROADMAP.md) · [Statuslegenda](Governance/STATUSLEGENDA.md)
 
+
+## About addresses and evidence (English)
+
+**Synthetic infrastructure addresses.** The IPv4 addresses in the architecture diagrams, address plans and firewall and traffic-flow tables are **synthetic documentation addresses** from `10.84.0.0/16`. They keep the prefixes, subnet relationships, gateways, DHCP, NAT and firewall relationships, ports and test outcomes of the lab. They are not the real lab addresses, and no lab system uses them. The real addresses and their mapping stay private.
+
+This repository holds four kinds of material:
+
+- **Sanitized evidence:** authentic screenshots from the real lab, marked *SANITIZED EVIDENCE*. Identifiers are irreversibly masked, replaced by official alias labels such as `PLC01_OT_IP`, or covered by neutral `REDACTED_*` masks. Screenshots never show synthetic addresses.
+- **Context evidence:** reconstructed text renderings of private originals, marked *CONTEXT EVIDENCE*. This applies to the 51 published M04 phase-21 renderings. They are not authentic screenshots and only provide context for the test results recorded in the evidence descriptions.
+- **Synthetic architecture representations:** diagrams and tables that describe the real lab with synthetic addresses. They are illustrations, not test evidence.
+- **M05-MINI-01 case reports (PDF):** these reports combine three parts that must be read separately:
+  - a **fictional business case** (a fictional distribution centre), whose scenario and impact are hypothetical;
+  - **fictional example addressing**: marked RFC 5737 TEST-NET-1 addresses and locally administered MAC addresses. They are documentation examples, neither the real lab addresses nor the synthetic `10.84.0.0/16` addresses;
+  - **real M04 test results** from this lab, assessed within their recorded test scope. No new live tests were performed for the reports.
 
 ## Portfolio
 

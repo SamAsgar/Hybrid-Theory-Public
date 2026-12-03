@@ -1,6 +1,6 @@
 # M04 | Evidence-galerij per fase
 
-Deze galerij is bewust in **22 pagina's** verdeeld. GitHub hoeft niet alle 354 aanwezige PNG's tegelijk te renderen. De [hoofdindex](M04-EVIDENCE-INDEX.md) bevat 355 beeldregistraties. Voor M04-EV-113 ontbreekt de publieke PNG. Elke fase bevat de gesaneerde screenshots met individuele omschrijvingen, beperkingen en hashes van de gepubliceerde afgeleiden.
+Deze galerij is bewust in **22 pagina's** verdeeld. GitHub hoeft niet alle 350 aanwezige PNG's tegelijk te renderen. De [hoofdindex](M04-EVIDENCE-INDEX.md) bevat 355 beeldregistraties. Voor M04-EV-113 ontbreekt de publieke PNG. Bij de curatie 3 december 2026 zijn vier dubbele of laagwaardige beelden uit publicatie gehaald (M04-EV-208, M04-20261119-042, M04-20261119-054 en M04-20261120-016). Elke fase bevat de gesaneerde screenshots met individuele omschrijvingen, beperkingen en hashes van de gepubliceerde afgeleiden.
 
 - **23× Baseline vóór de OT-migratie:** [Bekijk galerij](M04-Bewijsvoering/01_Pre_migration_baseline/README.md)
 - **3× VM-netwerkconfiguratie:** [Bekijk galerij](M04-Bewijsvoering/02_VM_Network_setup/README.md)
@@ -20,9 +20,9 @@ Deze galerij is bewust in **22 pagina's** verdeeld. GitHub hoeft niet alle 354 a
 - **12× OT-segmentatie, AC04/AC07:** [Bekijk galerij](M04-Bewijsvoering/16_OT_AC04_AC07/README.md)
 - **8× Netwerkdiagnostiek:** [Bekijk galerij](M04-Bewijsvoering/17_Network_diagnostics/README.md)
 - **27× Portforward en regressietests:** [Bekijk galerij](M04-Bewijsvoering/18_Forward_and_regression/README.md)
-- **7× FUXA-vervolgcontrole 15 november:** [Bekijk galerij](M04-Bewijsvoering/19_FUXA_followup/README.md)
-- **55× OT-segmentatie en regressietests (19 november):** [Bekijk galerij](M04-Bewijsvoering/20_OT_segmentation_and_regression/README.md)
-- **52× CORE C2 firewall- en isolatietests (20 november):** [Bekijk galerij](M04-Bewijsvoering/21_CORE_C2_firewall_and_isolation/README.md)
+- **FUXA-vervolgcontrole 15 november (7 geregistreerd, 6 PNG's):** [Bekijk galerij](M04-Bewijsvoering/19_FUXA_followup/README.md)
+- **OT-segmentatie en regressietests, 19 november (55 geregistreerd, 53 PNG's):** [Bekijk galerij](M04-Bewijsvoering/20_OT_segmentation_and_regression/README.md)
+- **CORE C2 firewall- en isolatietests, 20 november (52 geregistreerd, 51 gereconstrueerde contextweergaven, *CONTEXT EVIDENCE*):** [Bekijk galerij](M04-Bewijsvoering/21_CORE_C2_firewall_and_isolation/README.md)
 
 - **38× LAN- en WAN-proeven (21 november)** · [Bekijk galerij en OT-pcap](M04-Bewijsvoering/22_CORE_C3_LAN_WAN_OT/README.md)
 

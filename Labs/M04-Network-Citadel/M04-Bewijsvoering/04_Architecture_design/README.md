@@ -12,7 +12,7 @@
 **Onderwerp:** Ontwerp en verbindingsmatrix  
 **Beschrijving:** Visuele netwerktopologieën en toegestane verbindingen voor LAB/OT/FUXA/OpenPLC.  
 **Bewijsgrens:** Ontwerpdocumentatie of schema, niet rechtstreeks bewijs van implementatie.  
-**SHA-256 (gesaneerde publicatie):** `1cc43efb0a029cf32bdf2c40469cee032a3b485ed9602cee400c31346bf81778`
+**SHA-256 (gesaneerde publicatie):** `e9609dbf5db446d37d2bf1fe8104c9bfa40f1f5e07c0fa071f4a192ee739b17d`
 
 ![M04-EV-040 — Ontwerp en verbindingsmatrix](<Screenshot 2026-11-05 130435.png>)
 
@@ -23,7 +23,7 @@
 **Onderwerp:** Ontwerp en verbindingsmatrix  
 **Beschrijving:** Visuele netwerktopologieën en toegestane verbindingen voor LAB/OT/FUXA/OpenPLC.  
 **Bewijsgrens:** Ontwerpdocumentatie of schema, niet rechtstreeks bewijs van implementatie.  
-**SHA-256 (gesaneerde publicatie):** `d900970eeb7df7f7f51b076b10d5def99a06ce30c6ce854ccdb31b5dae5eac6f`
+**SHA-256 (gesaneerde publicatie):** `ea777d7f02703d6e218abebe1ea8beb4bd199d7c921d3fb215333c4275210e6d`
 
 ![M04-EV-041 — Ontwerp en verbindingsmatrix](<Screenshot 2026-11-05 130438.png>)
 
@@ -34,7 +34,7 @@
 **Onderwerp:** Ontwerp en verbindingsmatrix  
 **Beschrijving:** Visuele netwerktopologieën en toegestane verbindingen voor LAB/OT/FUXA/OpenPLC.  
 **Bewijsgrens:** Ontwerpdocumentatie of schema, niet rechtstreeks bewijs van implementatie.  
-**SHA-256 (gesaneerde publicatie):** `6e318f42924edf4a0b4ffa590f2674a3462b179b465b42b7d5a2d890433ae470`
+**SHA-256 (gesaneerde publicatie):** `18bf478a59941bb6324d2dd9dbeb1b3b8406cc2b3e768299d8d0a8b7d6554a55`
 
 ![M04-EV-042 — Ontwerp en verbindingsmatrix](<Screenshot 2026-11-05 131555.png>)
 
@@ -45,7 +45,7 @@
 **Onderwerp:** Ontwerp en verbindingsmatrix  
 **Beschrijving:** Visuele netwerktopologieën en toegestane verbindingen voor LAB/OT/FUXA/OpenPLC.  
 **Bewijsgrens:** Ontwerpdocumentatie of schema, niet rechtstreeks bewijs van implementatie.  
-**SHA-256 (gesaneerde publicatie):** `80ab0bfb4466d395d0b1255cad3e7dff79e917e36ba8959cc177386f5bd44c4b`
+**SHA-256 (gesaneerde publicatie):** `4f3296a8f7c1ecbfcdf771106787ab0fce112efb559ab82abeab1926d7113a19`
 
 ![M04-EV-043 — Ontwerp en verbindingsmatrix](<Screenshot 2026-11-05 131614.png>)
 
