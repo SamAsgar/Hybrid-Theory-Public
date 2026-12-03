@@ -1,6 +1,6 @@
 # M11 — Compliance Sentinel | Regulatory Assessment & Security Assurance
 
-> **Missienummering (3 december 2026).** Deze missie heette in Public eerder *M05 · Compliance Sentinel*. Met de formeel geaccepteerde missienummering is zij **M11**, de assurancemissie over M01–M10; M05 is nu [AI Cadence](../M05-AI-Cadence/README.md). Historische ID's (M05-MINI-01, M05-MS01, de methodiekvragen 05.1–05.7) en historische PDF's blijven ongewijzigd. In de tekst hieronder verwijst "M05" naar deze missie onder haar oude nummer. Mission issue: [#46](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/46) · [Mission Dashboard](../README.md).
+> **Missienummering (3 december 2026).** Deze missie heette in Public eerder *M05 · Compliance Sentinel*. Met de formeel geaccepteerde missienummering is zij **M11**, de assurancemissie over M01–M10; M05 is nu [AI Cadence](../M05-AI-Cadence/README.md). Historische ID's (M05-MINI-01, M05-MS01, de methodiekvragen 05.1–05.7) blijven behouden. De historische PDF's verwijzen naar het casusdossier onder M11. In de tekst hieronder verwijst "M05" naar deze missie onder haar oude nummer. Mission issue: [#46](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/46) · [Mission Dashboard](../README.md).
 
 **Repository:** Hybrid-Theory-Public · **Publicatievorm:** gesaneerde onderzoeks- en methodiekdocumentatie  
 **Missietype:** **Permanente Main Mission** (geen definitieve afsluitstatus)  
