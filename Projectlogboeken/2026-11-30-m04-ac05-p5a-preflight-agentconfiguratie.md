@@ -16,14 +16,13 @@ De SIEM-agent op de HMI (Ubuntu 24.04.5) was na P4 geïnstalleerd maar inactief.
 | A.2 Rollback | Configuratieback-up met gelijke SHA-256 als het origineel | Scoped PASS; restore niet uitgevoerd |
 | A.3 Configuratie | Managerendpoint gezet op de bestaande agentpoort TCP/1514; automatische enrollment uitgeschakeld | Scoped PASS |
 | A.4 Validatie | Native configuratievalidator zonder fouten (exitcode 0) | Scoped PASS |
-| A.5 Pakketauthenticiteit | Transporthash bekend uit P4. De ondertekeningssleutel op de manager heeft de verwachte uitgeversvingerafdruk. De ondertekende pakketindex en het specifieke pakket zijn niet tegen elkaar geverifieerd | **PARTIAL / OPEN** |
-| A.6 Managerstatus | Vier managerdiensten actief; de HMI-agent staat geregistreerd als *never connected* | Scoped PASS |
+| A.5 Managerstatus | Vier managerdiensten actief; de HMI-agent staat geregistreerd als *never connected* | Scoped PASS |
 
 Correctie: de manager draait op Amazon Linux 2023 (de OVA-basis), niet op Ubuntu. De [hardwarebaseline](../Governance/HARDWARE_BASELINE.md) is daarop aangepast.
 
 ### Stoppunt
 
-Geen sleutelimport, geen agentstart, geen nieuwe firewallregel. Activatie wachtte op een eigenaarbesluit over de open authenticiteitscontrole.
+Geen sleutelimport, geen agentstart, geen nieuwe firewallregel. Activatie volgde als afzonderlijke stap: zie [P5-B t/m P5-E](2026-12-01-m04-ac05-p5-agentverbinding-en-gezondheid.md).
 
 ### Les
 

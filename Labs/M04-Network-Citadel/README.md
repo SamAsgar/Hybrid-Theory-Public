@@ -44,8 +44,8 @@ Alle criteria staan ook als AC-rij in de [mastertestmatrix](../MASTER-TEST-MATRI
 
 | Soort | Inhoud | Test-ID's |
 |---|---|---|
-| Geïmplementeerd en gericht getest | OT-interface met default deny; bronbeperkte beheerforwards naar HMI, PLC en SIEM-dashboard; één OT→SIEM-conduit op TCP/1514 | F01–F19, F24, AC05-P2-* |
-| Geïmplementeerd, nog niet getest | Agentconfiguratie zonder automatische enrollment; agentautostart | AC05-P5 |
+| Geïmplementeerd en gericht getest | OT-interface met default deny; bronbeperkte beheerforwards naar HMI en PLC; één OT→SIEM-conduit op TCP/1514 | F01–F19, F24, AC05-P2-* |
+| Geïmplementeerd, nog niet getest | Agentconfiguratie zonder automatische enrollment; agentautostart **CONFIGURED** (persistentie na reboot niet bevestigd) | AC05-P5 |
 | Gepland | FIM-detectie van bron tot dashboard; geïsoleerd CORE-herstel; DNS/NTP-beleid voor OT; IPv6-handhaving; IDS (V2) | AC05-P6, RECOVERY, F20–F23 |
 
 ### Lessons learned
