@@ -1,4 +1,4 @@
-# 05.2 — Risk-to-Control Traceability | M05 Compliance Sentinel
+# 05.2 — Risk-to-Control Traceability | M11 Compliance Sentinel
 
 **Hoofdstukstatus:** structuur **APPROVED**; inhoudelijk werk **PENDING** · [Terug naar M05](../../README.md)
 

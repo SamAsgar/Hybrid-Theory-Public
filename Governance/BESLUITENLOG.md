@@ -24,7 +24,7 @@
 1. M01–M05 zijn **permanente Main Missions** zonder definitieve afsluitstatus; ontwikkeling en verbetering zijn continu.
 2. Voortgang loopt via **milestones** met expliciete scope, vooraf vastgestelde acceptatiecriteria, bewijs, beoordeling en acceptatie door Sam. **Geen missie heeft Milestone 01 bereikt.** Technische PASS-resultaten blijven scoped bevindingen.
 3. **Mini-oefeningen** sluiten geen milestone of missie af. **Afgebakende zelfstandige missies** vormen later een aparte categorie, met nog vast te stellen identificatie.
-4. **M05 Compliance Sentinel** krijgt zeven onderzoekshoofdstukken (05.1–05.7) en één Framework Register ([M05-documentatie](../Labs/M05-Compliance-Sentinel/README.md)). ISO/IEC 27001:2022 Annex A is het primaire startkader voor M05-MINI-01; CAT/ACE v0.4 blijft experimenteel (**CONCEPT / NOT VALIDATED**).
+4. **M05 Compliance Sentinel** krijgt zeven onderzoekshoofdstukken (05.1–05.7) en één Framework Register ([M05-documentatie](../Labs/M11-Compliance-Sentinel/README.md)). ISO/IEC 27001:2022 Annex A is het primaire startkader voor M05-MINI-01; CAT/ACE v0.4 blijft experimenteel (**CONCEPT / NOT VALIDATED**).
 
 **Status:** M05-uitvoering **PENDING**; M05-MS01 **NOT ACHIEVED** (exitcriteria **DRAFT**); M05-MINI-01 **PLANNED**; compliance- of assuranceverklaring **NOT ESTABLISHED**. Dit besluit autoriseert geen technische tests, configuratiewijzigingen of milestone-acceptatie.
 
@@ -54,6 +54,20 @@ Het historische experiment naar verkeer over een grens buiten het eigen lab word
 
 ## PUB-DEC-002 | 21-11-2026 | M05 chapterstructuur en mini-index
      
-**OWNER APPROVED · Sam, 21 november 2026.** ID en tekst ter bevestiging bij merge. De vijf historische assessmentdossiers zijn opgenomen in tien inhoudelijke chapters. De zeven permanente onderzoekshoofdstukken 05.1–05.7 vormen de vaste methodiek. De [mini-index](../Labs/M05-Compliance-Sentinel/README.md#mini-exercise-index) registreert zeventien geplande oefeningen, elk in één chapter. Sam is owner. Een oefenmap ontstaat bij de start. Het [Framework Register](../Labs/M05-Compliance-Sentinel/README.md#6-framework-register) beheert de kaderkeuze.
+**OWNER APPROVED · Sam, 21 november 2026.** ID en tekst ter bevestiging bij merge. De vijf historische assessmentdossiers zijn opgenomen in tien inhoudelijke chapters. De zeven permanente onderzoekshoofdstukken 05.1–05.7 vormen de vaste methodiek. De [mini-index](../Labs/M11-Compliance-Sentinel/README.md#mini-exercise-index) registreert zeventien geplande oefeningen, elk in één chapter. Sam is owner. Een oefenmap ontstaat bij de start. Het [Framework Register](../Labs/M11-Compliance-Sentinel/README.md#6-framework-register) beheert de kaderkeuze.
 
 M05-uitvoering **PENDING**, MS01 **NOT ACHIEVED**, exitcriteria **DRAFT**, CAT/ACE **CONCEPT / NOT VALIDATED**. C10 blijft intern en experimenteel. Publicatie volgt [PUBLICATIEBELEID §5a](PUBLICATIEBELEID.md#publicatiegates). Het restrisico rond publicatie blijft **OPEN**. Sam beslist afzonderlijk over de definitieve release.
+
+<a name="pub-dec-003"></a>
+
+## PUB-DEC-003 | 03-12-2026 | Missienummering M01–M11, Mission Dashboard en master testmatrix
+
+**Besluit van Sam (03-12-2026), hier gesaneerd weergegeven:**
+
+1. De actuele missienamen en nummering M01–M11 zijn leidend. Het assurancedomein heet voortaan **M11 Compliance Sentinel** (voorheen M05). De nieuwe M05 is **AI Cadence**; M06–M10 zijn Adversarial Ops, Cloud Surface, Socially Awkward Engineering, Process Flows en When Shit Hits the Fan.
+2. Historische ID's blijven ongewijzigd, zoals `M05-MINI-01`, `M05-MS01` en de hoofdstuknummers 05.1–05.7. Historische PDF's worden niet aangepast.
+3. Eén publieke [master testmatrix](../Labs/MASTER-TEST-MATRIX.csv) vervangt de eerdere M04-deelmatrix en maakt expliciet onderscheid tussen acceptatiecriteria (`AC`) en tests (`TEST`).
+4. M05–M10 worden gepubliceerd op basis van hun Foundation V1.0 met de werkelijke status **PLANNED · NOT BASELINED**.
+5. De bestaande mapstructuur blijft behouden; aanvullende inhoud is in bestaande documenten opgenomen. Het [Mission Dashboard](../Labs/README.md) is het centrale overzicht.
+
+**Status:** dit besluit wijzigt geen testverdicts en promoveert geen status. Geen missie heeft een baseline of milestone bereikt. Een onafhankelijke review is niet uitgevoerd.

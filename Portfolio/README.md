@@ -17,7 +17,7 @@ Deze casus verbindt netwerksegmentatie in een fictieve bedrijfsomgeving met cont
 
 Het formele assessment en de eigenaarreview blijven PENDING. De rapporten zijn educatieve onderzoeksdocumenten, geen onafhankelijke audit of certificering.
 
-[Technisch casusdossier](../Labs/M05-Compliance-Sentinel/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/README.md) · [Labs en bewijsvoering](../Labs/README.md)
+[Technisch casusdossier](../Labs/M11-Compliance-Sentinel/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/README.md) · [Labs en bewijsvoering](../Labs/README.md)
 
 ---
 

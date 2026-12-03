@@ -2,6 +2,28 @@
 
 **Werkstatus per 02-11-2026, M04 bijgewerkt op 20-11-2026.** Fasen 0–7 zijn technische werkpakketten; **Lab 01 t/m Lab 05** zijn de beoordelings- en uitvoeringsdomeinen. Zij zijn niet één-op-één gelijk en hoeven niet numeriek te worden uitgevoerd. Zie [statuslegenda](../Governance/STATUSLEGENDA.md).
 
+## Missies M01–M11 · Foundation V1.0 (stand 3 december 2026)
+
+Op 3 december 2026 heeft de Project Owner de missienummering formeel vastgesteld. Tien technische missies hebben elk één Foundation V1.0; M11 is de assurancemissie. Alle foundations staan in het Mission Progress Log op **PLANNED · NOT BASELINED**: de eigenaar stelt baseline b1 per missie afzonderlijk vast. Er worden geen voortgangspercentages gepubliceerd.
+
+| Missie | Naam | Rol in de keten | Belangrijkste afhankelijkheden |
+|---|---|---|---|
+| [M01](../Labs/M01-Hypervisor-Fortress/README.md) | Hypervisor Fortress | Capaciteit, gastisolatie, hardening | Basis voor M04 en M06 |
+| [M02](../Labs/M02-Phoenix-Recovery/README.md) | Phoenix Recovery | Onafhankelijk herstel uit twee cloudkopieën | Storage uit M07; herstelbewijs voor M03, M04, M10 |
+| [M03](../Labs/M03-Identity-Dominion/README.md) | Identity Dominion | Domeinidentiteit, RBAC, identity-events | Bouwt op M01/M04; levert aan M08/M09 |
+| [M04](../Labs/M04-Network-Citadel/README.md) | Network Citadel | IT/OT-segmentatie en OT-telemetrie | Gastisolatie uit M01; tijd/DNS voor M06/M10 |
+| [M05](../Labs/M05-AI-Cadence/README.md) | AI Cadence | Begrensde AI-samenwerking, lokale loganalyse | Gesaneerde loginvoer |
+| [M06](../Labs/M06-Adversarial-Ops/README.md) | Adversarial Ops | Defensieve validatie van detectie en triage | M01, M04-isolatie en AC05, herstelbare range |
+| [M07](../Labs/M07-Cloud-Surface/README.md) | Cloud Surface | Beperkte hybride cloud binnen budget | Levert storage aan M02 |
+| [M08](../Labs/M08-Socially-Awkward-Engineering/README.md) | Socially Awkward Engineering | Procedurele tabletop *False Authority* | Technisch autorisatiebewijs uit M03 |
+| [M09](../Labs/M09-Process-Flows/README.md) | Process Flows | Leaver-keten tot intrekking van toegang | M03, M07, M08 |
+| [M10](../Labs/M10-When-Shit-Hits-the-Fan/README.md) | When Shit Hits the Fan | Omkeerbare crisis als integratieproef | M02, identity, monitoring, M04-regressie |
+| [M11](../Labs/M11-Compliance-Sentinel/README.md) | Compliance Sentinel | Assurance over M01–M10 | Bewijs van de technische missies |
+
+**Historische mapping.** De onderstaande tabellen van november gebruiken de eerdere indeling M01–M05, waarin *M05* de assurancemissie Compliance Sentinel was. Die missie is nu **M11**; *M05* is nu AI Cadence. Historische ID's zoals M05-MINI-01 en M05-MS01 blijven ongewijzigd. [Mission Dashboard](../Labs/README.md) · [Mastertestmatrix](../Labs/MASTER-TEST-MATRIX.csv)
+
+## Technische werkpakketten (historische stand)
+
 | Fase | Technisch werkpakket | Aangetoonde status | Nog uit te voeren |
 |---|---|---|---|
 | **0** | Documentatie en portfolio-export | GitHub-zichtbaarheid **PUBLIC** (gecontroleerd 05-11-2026), publicatiegates **OPEN** | Secrets/history-scan, pixelredactie, ontbrekende bestanden, eigenaar-PASS voor gates |
@@ -13,7 +35,7 @@
 | **6** | Azure / Azure Arc / Entra | **PLANNED** | Kosten, geschiktheid, toestemming en eventuele deployment |
 | **7** | Backup en disaster recovery | **PLANNED** | Onafhankelijke off-host kopie en aantoonbare restore |
 
-## Vijf canonieke labs
+## Vijf canonieke labs (historische indeling tot 3 december 2026)
 
 | ID | Labnaam | Werkstatus en begrenzing | Relevante rapportage |
 |---|---|---|---|
@@ -21,7 +43,7 @@
 | **M02** | **Lab 02 — Backup, Recovery & Disaster Resilience** | **PENDING**; geen onafhankelijke off-host restore | [AD-herstelgrens](2026-11-01-ad-dns-domainjoin-gpo-samenvatting.md) |
 | **M03** | **Lab 03 — Hybrid Identity & Access Management** | **IN PROGRESS**; AD-basis gescopeerd PASS; Entra/IAM-uitbreiding niet aangetoond | [AD/DNS/domain join/GPO](2026-11-01-ad-dns-domainjoin-gpo-samenvatting.md) |
 | **M04** | **Lab 04 — Network Segmentation & Security Architecture** | **IN PROGRESS**. AC01–AC03-regressie na PLC-herstart **TESTED / PASS** binnen de geteste scope. AC04/AC07 gerichte netwerkdeeltests **PASS**. De integrale matrix en formele bewijsreview blijven **PENDING**. | [M04-basis](2026-11-06-m04-network-citadel-ot-baseline.md), [M04 11 nov.](2026-11-11-m04-segmentatie-en-beheer-validatie.md), [M04 15 nov.](2026-11-15-m04-ot-modbus-applicatievalidatie.md), [M04 19 nov.](2026-11-19-m04-openplc-autostart-en-ot-regressie.md), [M04 C2 20 nov.](2026-11-20-m04-core-c2-netwerkvalidatie.md) |
-| **M05** | **Lab 05 — Regulatory Assessment & Security Assurance** | Tien chapters en zeven vaste methodiekvragen. Assessmentwerk **IN PROGRESS**, M05-MS01 **NOT ACHIEVED**; MINI-01 vijfdelige kennistraining afgerond, formele beoordeling PENDING. | [M05-documentatie en mini-index](../Labs/M05-Compliance-Sentinel/README.md#mini-exercise-index) · [CAT/ACE v0.4](../Governance/CAT_ACE_v0.4.md) |:projectlogboeken/ROADMAP.md
+| **M05** | **Lab 05 — Regulatory Assessment & Security Assurance** | Tien chapters en zeven vaste methodiekvragen. Assessmentwerk **IN PROGRESS**, M05-MS01 **NOT ACHIEVED**; MINI-01 vijfdelige kennistraining afgerond, formele beoordeling PENDING. | [M05-documentatie en mini-index](../Labs/M11-Compliance-Sentinel/README.md#mini-exercise-index) · [CAT/ACE v0.4](../Governance/CAT_ACE_v0.4.md) |:projectlogboeken/ROADMAP.md
 
 ## Permanente Main Missions, milestones en mini-oefeningen
 
@@ -75,3 +97,7 @@ Dit zijn **inhoudelijke raakvlakken**, geen afrondingscriteria en geen bewijs da
 ## M04-EXT AC05 · voortgang 27 november 2026
 
 **P3/P4 TESTED / scoped PASS:** één HMI-agent is op de Wazuh-manager geregistreerd en offline vanaf een read-only ISO geïnstalleerd. De pakketstatus is installed; de agentservice is inactive. Sleutelimport, actieve verbinding, eventingestie en FIM blijven **PENDING**. AC05 integraal **PENDING**. P1/P2 eerder scoped PASS. [Gesaneerd log](2026-11-27-m04-ac05-p3-p4-offline-agentinstallatie.md). CORE, AC06 en AC08 ongewijzigd.
+
+## M04-EXT AC05 · voortgang 30 november–1 december 2026
+
+**P5-A** configuratie en validatie scoped PASS. **P5-B t/m P5-E:** volgens het gedateerde log herstel van een sleutelmismatch, geauthenticeerde agentverbinding, resource- en functionele regressie scoped PASS; autostart **CONFIGURED**, persistentie na reboot niet bevestigd. De registratie van M04-AC05-P5 in de testmatrix staat nog op **PENDING** tot bewijsimport en review. **P6 (FIM van bron tot dashboard) en AC05 integraal PENDING.** [P5-A](2026-11-30-m04-ac05-p5a-preflight-agentconfiguratie.md) · [P5-B–E](2026-12-01-m04-ac05-p5-agentverbinding-en-gezondheid.md)

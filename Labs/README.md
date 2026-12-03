@@ -1,6 +1,40 @@
-# Labs | Technische bewijsvoering | Hybrid-Theory
+# Labs | Mission Dashboard | Hybrid-Theory
 
-Deze index leidt naar missiegebonden bewijs, componentinventarissen en de statusgrenzen. Bewijsbestanden tonen uitsluitend de daarin beschreven observaties; ze bewijzen op zichzelf geen behaalde milestone. M01–M05 zijn permanente Main Missions; geen missie heeft Milestone 01 bereikt ([statuslegenda §3a](../Governance/STATUSLEGENDA.md#3a-missie--milestone--en-mini-oefeningstatus-20-11-2026)).
+Centrale navigatie voor de elf missies: status, acceptatiecriteria, tests, bewijs en mission issues. **Peildatum: 3 december 2026.**
+
+Bewijsbestanden tonen uitsluitend de daarin beschreven observaties; ze bewijzen op zichzelf geen behaalde milestone of geaccepteerd criterium. Statusbron per missie is het privé bijgehouden Mission Progress Log; de getoonde stand is daar letterlijk van overgenomen. Er worden geen voortgangspercentages gepubliceerd: onbekend blijft onbekend.
+
+## Mission Dashboard
+
+| Missie | Issue | Foundation V1.0 | AC's (KO) | Tests | Eerder werk en bewijs (scoped, geen acceptatie) |
+|---|---|---|---|---|---|
+| [M01 · Hypervisor Fortress](M01-Hypervisor-Fortress/README.md) | [#42](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/42) | PLANNED · NOT BASELINED | 4 (2) | — | 46 gesaneerde screenshots (82 geregistreerd), [bewijsindex](M01-Hypervisor-Fortress/EVIDENCE-INDEX.md), [GAP-analyse](M01-Hypervisor-Fortress/GAP-ANALYSE.md) |
+| [M02 · Phoenix Recovery](M02-Phoenix-Recovery/README.md) | [#43](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/43) | PLANNED · NOT BASELINED | 6 (3) | — | [Herstelarchitectuur](../Governance/M02-Phoenix-Recovery/README.md); geen restore aangetoond |
+| [M03 · Identity Dominion](M03-Identity-Dominion/README.md) | [#44](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/44) | PLANNED · NOT BASELINED | 6 (2) | — | [AD/DNS/domain join/GPO](../Projectlogboeken/2026-11-01-ad-dns-domainjoin-gpo-samenvatting.md) binnen scope getest |
+| [M04 · Network Citadel](M04-Network-Citadel/README.md) | [#45](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/45) | PLANNED · NOT BASELINED | 7 (3) | 40 | 350 gesaneerde PNG's in 22 fasen; OT-keten, gerichte segmentatie- en AC05 P1–P4-tests scoped PASS; P5 volgens log verbonden, registratie PENDING; P6 en herstel open |
+| [M05 · AI Cadence](M05-AI-Cadence/README.md) | [#88](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/88) | PLANNED · NOT BASELINED | 6 (3) | — | [AI-werkafspraken](../AI-Samenwerking/README.md); nog geen benchmark |
+| [M06 · Adversarial Ops](M06-Adversarial-Ops/README.md) | [#89](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/89) | PLANNED · NOT BASELINED | 7 (2) | — | Nog geen uitvoering |
+| [M07 · Cloud Surface](M07-Cloud-Surface/README.md) | [#90](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/90) | PLANNED · NOT BASELINED | 6 (3) | — | [Voorbeeldtopologie](../Projectlogboeken/2026-10-31-voorbeeldtopologie-hybride-cloud.md); geen deployment |
+| [M08 · Socially Awkward Engineering](M08-Socially-Awkward-Engineering/README.md) | [#91](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/91) | PLANNED · NOT BASELINED | 6 (1) | — | Nog geen uitvoering |
+| [M09 · Process Flows](M09-Process-Flows/README.md) | [#92](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/92) | PLANNED · NOT BASELINED | 3 (1) | — | Nog geen uitvoering |
+| [M10 · When Shit Hits the Fan](M10-When-Shit-Hits-the-Fan/README.md) | [#93](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/93) | PLANNED · NOT BASELINED | 5 (2) | — | Nog geen uitvoering |
+| [M11 · Compliance Sentinel](M11-Compliance-Sentinel/README.md) | [#46](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/46) | Assurancemissie | — | — | Vier frameworkpilots op M04: review open, hertest vereist; [M05-MINI-01](M11-Compliance-Sentinel/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/README.md) IN PROGRESS |
+
+**Totaal:** 56 acceptatiecriteria (22 KO) en 40 geregistreerde tests in één [mastertestmatrix](MASTER-TEST-MATRIX.csv). Geen criterium is formeel geaccepteerd; geen missie heeft een vastgestelde baseline of Milestone 01.
+
+### Mastertestmatrix
+
+[`MASTER-TEST-MATRIX.csv`](MASTER-TEST-MATRIX.csv) is de enige publieke testmatrix. GitHub toont haar als doorzoekbare tabel.
+
+- **Record Type `TEST`:** een geregistreerde test met Test ID, verwacht en waargenomen resultaat, status uit de canonieke bron en publieke bewijsverwijzing. Alleen M04 heeft vandaag geregistreerde tests.
+- **Record Type `AC`:** een acceptatiecriterium uit een foundation. Zonder test blijft *Test ID* leeg; er zijn geen test-ID's, resultaten of datums verzonnen. De notitie noemt de gekoppelde TEST-rijen.
+- **Last Observed** is de datum van de laatste waarneming. **Last Verified** blijft leeg zolang er geen gereviewde run is; dat geldt nu voor alle rijen. Een historische PASS is geen actuele verificatie van een gewijzigde topologie.
+- Statussen worden letterlijk overgenomen. Waar een gedateerd log verder is dan de registratie (M04-AC05-P5), staat dat in de notitie zonder statuspromotie.
+- Paden in *Evidence Reference* zijn relatief aan de repositoryroot.
+
+### Missienummering
+
+De missienummering M01–M11 is op 3 december 2026 formeel vastgesteld. Tot die datum toonde Public de indeling M01–M05, waarin **M05 Compliance Sentinel** de assurancemissie was. Die missie is nu **M11** (map en issue [#46](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/46) hernoemd); **M05** is nu AI Cadence. Historische ID's (M05-MINI-01, M05-MS01) en historische PDF's blijven ongewijzigd. De map `M05-Compliance-Sentinel/` bevat alleen een [doorverwijzing](M05-Compliance-Sentinel/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/README.md) voor links in de historische PDF's.
 
 ## Onderzoeksrapporten (PDF) / Research reports
 
@@ -10,21 +44,9 @@ Gesaneerde rapporten voor stakeholders en IT-professionals. Netwerkadressen in d
 
 | Casus | Nederlands | English |
 |---|---|---|
-| **M05-MINI-01 — IT/OT-netwerksegmentatie en risicobeheersing** | [Lees rapport (PDF)](M05-Compliance-Sentinel/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/M05-MINI-01-Educatief-Afsluitdossier.pdf) | [Read report (PDF)](M05-Compliance-Sentinel/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/M05-MINI-01-IT-OT-Network-Segmentation-EN.pdf) |
+| **M05-MINI-01 — IT/OT-netwerksegmentatie en risicobeheersing** | [Lees rapport (PDF)](M11-Compliance-Sentinel/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/M05-MINI-01-Educatief-Afsluitdossier.pdf) | [Read report (PDF)](M11-Compliance-Sentinel/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/M05-MINI-01-IT-OT-Network-Segmentation-EN.pdf) |
 
-De rapporten beschrijven een fictieve bedrijfscasus, controlinterpretatie (ISO/IEC 27001:2022), technische bewijsgrenzen en managementaanbevelingen. Het formele assessment en de eigenaarreview blijven PENDING; de rapporten vormen geen onafhankelijke audit of certificering. [Casusdossier](M05-Compliance-Sentinel/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/README.md).
-
-## Missie-index
-
-| Missie | Bewijs en navigatie | Huidige status |
-|---|---|---|
-| **M01 — Hypervisor Fortress** | **46 gepubliceerde gesaneerde screenshots (82 geregistreerd).** [Missie-overzicht](M01-Hypervisor-Fortress/README.md) · [Bewijsindex](M01-Hypervisor-Fortress/EVIDENCE-INDEX.md) · [Saneringsrapport](M01-Hypervisor-Fortress/M01-SANITIZATION-REPORT.md) | **IN PROGRESS**; geen volledige M01-PASS. |
-| **M02 — Phoenix Recovery** | [Bewijslocatie](M02-Phoenix-Recovery/) · [Herstelarchitectuur en status](../Governance/M02-Phoenix-Recovery/README.md) | **PENDING**; onafhankelijke off-host restore niet aangetoond. |
-| **M03 — Identity Dominion** | [Bewijslocatie](M03-Identity-Dominion/) · [AD/DNS-baselinerapport](../Projectlogboeken/2026-11-01-ad-dns-domainjoin-gpo-samenvatting.md) | **IN PROGRESS**; bestaande AD/DNS-tests gelden alleen binnen hun beschreven scope. |
-| **M04 — Network Citadel** | **350 gepubliceerde PNG's in 22 fasen (355 beeldregistraties; vijf zonder publieke PNG)** [Missie-overzicht](M04-Network-Citadel/README.md) · [Bewijsindex](M04-Network-Citadel/M04-EVIDENCE-INDEX.md) · [Galerij per fase](M04-Network-Citadel/M04-GALERIJ.md) · [Gaps](M04-Network-Citadel/M04-GAPS.md) · [Saneringsrapport](M04-Network-Citadel/M04-SANITIZATION-REPORT.md) | **M04-CORE IN PROGRESS**; AC04/AC07 integraal **PENDING**; F24 bevestigde op 21 november de blokkade voor twee geteste TCP-poorten. Voor AC05 zijn de vaste reservering, de gerichte firewalltests en de offline agentinstallatie vastgelegd. Agentverbinding en FIM blijven open. [P3/P4-log](../Projectlogboeken/2026-11-27-m04-ac05-p3-p4-offline-agentinstallatie.md). |
-| **M05 — Compliance Sentinel** | [Chapters](M05-Compliance-Sentinel/README.md#inhoudelijke-chapters) · [zeven onderzoeksvragen](M05-Compliance-Sentinel/README.md#methodiek-m05) · [mini-index](M05-Compliance-Sentinel/README.md#mini-exercise-index) · [Framework Register](M05-Compliance-Sentinel/README.md#6-framework-register) | Documentarchitectuur **OWNER APPROVED**. MINI-01 **IN PROGRESS**; formele assessmentacceptatie **PENDING**, M05-MS01 **NOT ACHIEVED**. |
-
-M02, M03 en M05 hebben momenteel geen missiegebonden screenshotsets in hun publicatiemappen; de M05-map bevat methodiek, onderzoeksrapporten en een controlassessment in werkversie, geen formeel geaccepteerd assessment. Een lege map of een componentbewijs elders in de repository verandert de missiestatus niet.
+De rapporten beschrijven een fictieve bedrijfscasus, controlinterpretatie (ISO/IEC 27001:2022), technische bewijsgrenzen en managementaanbevelingen. Het formele assessment en de eigenaarreview blijven PENDING; de rapporten vormen geen onafhankelijke audit of certificering. [Casusdossier](M11-Compliance-Sentinel/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/README.md).
 
 ## Componentdocumentatie
 

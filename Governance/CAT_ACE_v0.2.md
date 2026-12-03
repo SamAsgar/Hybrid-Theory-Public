@@ -1,5 +1,7 @@
 # CAT/ACE v0.2 — Evidence-Driven Security Assurance & Dependency Research
 
+> **HISTORISCH.** Dit document is opgevolgd door [CAT/ACE v0.4](CAT_ACE_v0.4.md) en blijft alleen als onderzoeksarchief bewaard. De inhoud hieronder is niet gewijzigd.
+
 **Auteur en conceptontwikkeling:** Sam / @SamAsgar  
 **Versie:** v0.2 | 2 november 2026  
 **Onderzoeksstatus:** **CONCEPT / NOT VALIDATED**  

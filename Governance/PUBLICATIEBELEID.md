@@ -28,10 +28,21 @@
 - Een **schone, onafhankelijke Git-geschiedenis** zonder historische gevoelige commits.
 - Expliciet eigenaar-PASS vóór wijziging naar PUBLIC; daarna controle als anonieme bezoeker.
 
+## Uitgangspunten publieke afleiding (stand 3 december 2026)
+
+1. **Private bron is canoniek.** Deze repository is een selectieve, gesaneerde afleiding. Bij verschil geldt de private engineeringbron; publieke tekst wordt aangepast, niet andersom.
+2. **Synthetische adressen (SNA).** Architectuurdocumentatie gebruikt synthetische adressen uit `10.84.0.0/16`. Deze waarden zijn niet de werkelijke labadressering. Volledig fictieve educatieve casussen mogen eigen, duidelijk gemarkeerde voorbeeldadressen gebruiken.
+3. **Bewijsbeelden.** Alleen geselecteerde, gesaneerde afgeleide kopieën met technische meerwaarde. Gevoelige waarden worden onomkeerbaar gemaskeerd of vervangen door een aliaslabel; in bewijsbeelden staan geen synthetische IP-adressen. Gewijzigde beelden worden zichtbaar gemarkeerd als gesaneerd.
+4. **Logs en issues.** Projectlogs en mission-issues zijn nieuwe, gesaneerde samenvattingen, geen kopieën. Comments, bijlagen en interne verwijzingen worden niet overgenomen.
+5. **Geen tooling of interne werkwijze.** Interne scripts, workflows, audittooling, interne registers en AI-sessieverwijzingen blijven buiten deze repository.
+6. **Status letterlijk.** Status, verdict en scope worden ongewijzigd uit de bron overgenomen. Er worden geen voortgangspercentages, fictieve tests of statuspromoties gepubliceerd.
+7. **Review en merge.** Elke publicatie loopt via een pull request met controle op identifiers, links en commitmetadata. Een onafhankelijke audit volgt alleen op besluit van de eigenaar. Mergen gebeurt na afzonderlijke eigenaar-acceptatie; squash merge is de standaard.
+8. **Historie.** Er volgt geen history rewrite. Het restrisico dat oudere publieke versies te correleren zijn, is geaccepteerd en blijft **OPEN**. Nieuwe informatielekkage is niet toegestaan.
+
 **GitHub-zichtbaarheid: PUBLIC** (gecontroleerd 05-11-2026). De hierboven goedgekeurde publicatiegates staan echter **OPEN**. De geschiedenis is niet aantoonbaar volledig gescand/opgeschoond, een afgeronde secrets-/identifierscan ontbreekt, pixelredactie en metadatareview van alle binaire bestanden zijn niet afgerond en vier eerdere bewijs-PNG's ontbreken. Dit is **geen EXCEPTION, geen eigenaar-PASS voor publicatie en geen bewijs van veilige vrijgave**.
 
 **Statusgebruik:** [STATUSLEGENDA](STATUSLEGENDA.md).
 
 **Documentstatus:** **APPROVED — Sam, 02-11-2026**.
 
-**Redactie:** Opgesteld met ChatGPT op basis van metingen en besluiten van Sam.
+**Redactie:** Opgesteld met ChatGPT op basis van metingen en besluiten van Sam; op 03-12-2026 aangevuld door Claude Code (uitgangspunten publieke afleiding).
