@@ -65,7 +65,7 @@ M05-uitvoering **PENDING**, MS01 **NOT ACHIEVED**, exitcriteria **DRAFT**, CAT/A
 **Besluit van Sam (03-12-2026), hier gesaneerd weergegeven:**
 
 1. De actuele missienamen en nummering M01–M11 zijn leidend. Het assurancedomein heet voortaan **M11 Compliance Sentinel** (voorheen M05). De nieuwe M05 is **AI Cadence**; M06–M10 zijn Adversarial Ops, Cloud Surface, Socially Awkward Engineering, Process Flows en When Shit Hits the Fan.
-2. Historische ID's blijven ongewijzigd, zoals `M05-MINI-01`, `M05-MS01` en de hoofdstuknummers 05.1–05.7. Historische PDF's worden niet aangepast.
+2. Historische ID's blijven ongewijzigd, zoals `M05-MINI-01`, `M05-MS01` en de hoofdstuknummers 05.1–05.7. Historische PDF's worden niet aangepast. Aanvullend eigenaarbesluit: uitsluitend de hyperlinks naar het casusdossier worden bijgewerkt naar M11.
 3. Eén publieke [master testmatrix](../Labs/MASTER-TEST-MATRIX.csv) vervangt de eerdere M04-deelmatrix en maakt expliciet onderscheid tussen acceptatiecriteria (`AC`) en tests (`TEST`).
 4. M05–M10 worden gepubliceerd op basis van hun Foundation V1.0 met de werkelijke status **PLANNED · NOT BASELINED**.
 5. De bestaande mapstructuur blijft behouden; aanvullende inhoud is in bestaande documenten opgenomen. Het [Mission Dashboard](../Labs/README.md) is het centrale overzicht.

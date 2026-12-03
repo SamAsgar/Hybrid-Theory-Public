@@ -34,7 +34,7 @@ Bewijsbestanden tonen uitsluitend de daarin beschreven observaties; ze bewijzen 
 
 ### Missienummering
 
-De missienummering M01–M11 is op 3 december 2026 formeel vastgesteld. Tot die datum toonde Public de indeling M01–M05, waarin **M05 Compliance Sentinel** de assurancemissie was. Die missie is nu **M11** (map en issue [#46](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/46) hernoemd); **M05** is nu AI Cadence. Historische ID's (M05-MINI-01, M05-MS01) en historische PDF's blijven ongewijzigd. De map `M05-Compliance-Sentinel/` bevat alleen een [doorverwijzing](M05-Compliance-Sentinel/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/README.md) voor links in de historische PDF's.
+De missienummering M01–M11 is op 3 december 2026 formeel vastgesteld. Tot die datum toonde Public de indeling M01–M05, waarin **M05 Compliance Sentinel** de assurancemissie was. Die missie is nu **M11** (map en issue [#46](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/46) hernoemd); **M05** is nu AI Cadence. De historische ID's M05-MINI-01 en M05-MS01 blijven behouden. De PDF's verwijzen rechtstreeks naar het [casusdossier onder M11](M11-Compliance-Sentinel/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/README.md).
 
 ## Onderzoeksrapporten (PDF) / Research reports
 
