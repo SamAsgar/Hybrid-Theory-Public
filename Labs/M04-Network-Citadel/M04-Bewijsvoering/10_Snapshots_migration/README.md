@@ -12,7 +12,7 @@
 **Onderwerp:** VMware snapshots vóór OT-migratie  
 **Beschrijving:** VMware contextmenu met snapshotopties voorafgaand aan OT-migratie.  
 **Bewijsgrens:** Menu zelf is geen bewijs van een voltooide snapshot.  
-**SHA-256 (gesaneerde publicatie):** `5fbfdc64450a59da5dbd3fe89ec2f99ba7060217094f942167bd8e84d2351499`
+**SHA-256 (gesaneerde publicatie):** `d7ba2cab0dcf637b8a6baac3ba4fc90f8cfb6d6cef88a6752cf73d1ad6c7f187`
 
 ![M04-EV-110 — VMware snapshots vóór OT-migratie](<Screenshot 2026-11-08 175409.png>)
 
@@ -23,7 +23,7 @@
 **Onderwerp:** VMware snapshots vóór OT-migratie  
 **Beschrijving:** VMware VM contextmenu en snapshot-/VM-overzichten voor pfSense, PLC01 en FUXA01.  
 **Bewijsgrens:** Een zichtbaar snapshotmenu bewijst nog niet dat snapshotbestand bestaat; controleer Snapshot Manager.  
-**SHA-256 (gesaneerde publicatie):** `c9f5cd0f9ba780889a50cb537deaed749021b517d61a59953f4fe4d66f443aca`
+**SHA-256 (gesaneerde publicatie):** `dddfaa749c6f8a153781037d724a49766158ed3f602bb2cf8dd18a86d0176045`
 
 ![M04-EV-111 — VMware snapshots vóór OT-migratie](<Screenshot 2026-11-08 175457.png>)
 
@@ -34,7 +34,7 @@
 **Onderwerp:** VMware snapshots vóór OT-migratie  
 **Beschrijving:** VMware VM contextmenu en snapshot-/VM-overzichten voor pfSense, PLC01 en FUXA01.  
 **Bewijsgrens:** Een zichtbaar snapshotmenu bewijst nog niet dat snapshotbestand bestaat; controleer Snapshot Manager.  
-**SHA-256 (gesaneerde publicatie):** `6e7bec3b06d1ca20aff8cfc140f912387c4f3b98a0dfbc921a8f8eb037c889f1`
+**SHA-256 (gesaneerde publicatie):** `bd60cf7c20f82bc66e8450bd3623f400fdd4fdf033cdb348aabb5a2b63a09747`
 
 ![M04-EV-112 — VMware snapshots vóór OT-migratie](<Screenshot 2026-11-08 175543.png>)
 

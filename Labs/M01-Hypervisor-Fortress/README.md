@@ -3,7 +3,7 @@
 **Project:** Hybrid-Theory (publieke repository)  
 **Missie:** M01 Hypervisor Fortress  
 **Periode van de evidence:** 31 oktober t/m 15 november 2026  
-**Evidence:** **82 gesaneerde PNG-afgeleiden**  
+**Evidence:** **46 gepubliceerde gesaneerde PNG-afgeleiden** (82 geregistreerd)  
 **Status:** technische review en eigenaar-review **PENDING**; geen volledige M01-PASS geclaimd  
 **Classificatie:** PUBLIC · gesaneerde afgeleiden · de originelen blijven uitsluitend privé
 
@@ -17,7 +17,7 @@
 | [GAP-ANALYSE.md](GAP-ANALYSE.md) | Voorlopige assessment per control en de nog ontbrekende M01-controles |
 | [MANIFEST_SHA256.txt](MANIFEST_SHA256.txt) | SHA-256 van alle 82 **gepubliceerde afgeleiden** |
 | [M01-SANITIZATION-REPORT.md](M01-SANITIZATION-REPORT.md) | Werkwijze, maskeringen, uitsluitingen en restrisico's |
-| [M01-Bewijsvoering/](M01-Bewijsvoering/) | De 82 gesaneerde PNG's (oorspronkelijke bestandsnamen = opnamedatum en -tijd) |
+| [M01-Bewijsvoering/](M01-Bewijsvoering/) | De 46 gepubliceerde gesaneerde PNG's (oorspronkelijke bestandsnamen = opnamedatum en -tijd) |
 
 ## Methode en kwaliteitsgrenzen
 

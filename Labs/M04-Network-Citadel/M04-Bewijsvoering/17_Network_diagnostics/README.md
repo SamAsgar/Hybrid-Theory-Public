@@ -12,7 +12,7 @@
 **Onderwerp:** Firewall Port Test / CLI checks 9 nov  
 **Beschrijving:** pfSense shell, netwerk-/firewalldiagnostiek en poorttest naar FUXA01_OT_IP:1881, inclusief foutopsporing.  
 **Bewijsgrens:** Porttestuitkomsten voor specifieke doelhosts niet verwarren met generieke OT-bereikbaarheid.  
-**SHA-256 (gesaneerde publicatie):** `3678d7bc42d804e009a4bff4b328e288445d9b1a4cb4559ce914b618ea7ccb5a`
+**SHA-256 (gesaneerde publicatie):** `dea1a199346b93ac9429fd1a666b7ed00281d10db1e26e3ce736e1922ce5a6c0`
 
 ![M04-EV-169 — Firewall Port Test / CLI checks 9 nov](<Screenshot 2026-11-09 173536.png>)
 
@@ -23,7 +23,7 @@
 **Onderwerp:** Firewall Port Test / CLI checks 9 nov  
 **Beschrijving:** pfSense shell, netwerk-/firewalldiagnostiek en poorttest naar FUXA01_OT_IP:1881, inclusief foutopsporing.  
 **Bewijsgrens:** Porttestuitkomsten voor specifieke doelhosts niet verwarren met generieke OT-bereikbaarheid.  
-**SHA-256 (gesaneerde publicatie):** `d48091a211ad60f425f2b467de6dea03a7623c9dec6b4c349ac75f7c9d89a357`
+**SHA-256 (gesaneerde publicatie):** `b04d19e0733afc427d867f0d190a1ff2e4091f911362cee3253d4f7e7703c226`
 
 ![M04-EV-170 — Firewall Port Test / CLI checks 9 nov](<Screenshot 2026-11-09 180402.png>)
 
@@ -34,7 +34,7 @@
 **Onderwerp:** Firewall Port Test / CLI checks 9 nov  
 **Beschrijving:** pfSense shell, netwerk-/firewalldiagnostiek en poorttest naar FUXA01_OT_IP:1881, inclusief foutopsporing.  
 **Bewijsgrens:** Porttestuitkomsten voor specifieke doelhosts niet verwarren met generieke OT-bereikbaarheid.  
-**SHA-256 (gesaneerde publicatie):** `b8fe3a11b85c8bfb60c355d6fac0e79db475b42094e0c8c43cc68510cb59bcad`
+**SHA-256 (gesaneerde publicatie):** `82c50ee8b5993625b2ad84a3c01eb917ef099c355e71297c2d4d4c98f3bfc811`
 
 ![M04-EV-171 — Firewall Port Test / CLI checks 9 nov](<Screenshot 2026-11-09 182402.png>)
 
@@ -45,7 +45,7 @@
 **Onderwerp:** Firewall Port Test / CLI checks 9 nov  
 **Beschrijving:** pfSense shell, netwerk-/firewalldiagnostiek en poorttest naar FUXA01_OT_IP:1881, inclusief foutopsporing.  
 **Bewijsgrens:** Porttestuitkomsten voor specifieke doelhosts niet verwarren met generieke OT-bereikbaarheid.  
-**SHA-256 (gesaneerde publicatie):** `badfe7f7c31a1b8de9fa64805c4d5ec1f59e85634a3abdd81aadad4f042c8afd`
+**SHA-256 (gesaneerde publicatie):** `4c52976f29510cca85fe4495b33597ffc5ecf073e3ea514ed9c539563c713459`
 
 ![M04-EV-172 — Firewall Port Test / CLI checks 9 nov](<Screenshot 2026-11-09 183714.png>)
 
@@ -56,7 +56,7 @@
 **Onderwerp:** Firewall Port Test / CLI checks 9 nov  
 **Beschrijving:** pfSense shell, netwerk-/firewalldiagnostiek en poorttest naar FUXA01_OT_IP:1881, inclusief foutopsporing.  
 **Bewijsgrens:** Porttestuitkomsten voor specifieke doelhosts niet verwarren met generieke OT-bereikbaarheid.  
-**SHA-256 (gesaneerde publicatie):** `40941ef4ba0e8ff61df0897c83089e8478c85c08f38b9a094cc8d13f853d4eca`
+**SHA-256 (gesaneerde publicatie):** `8e366be2c4a5d43ef9d43f20394f06d0a603f60b9fcdf953097de663d7aaf60c`
 
 ![M04-EV-173 — Firewall Port Test / CLI checks 9 nov](<Screenshot 2026-11-09 184409.png>)
 
@@ -67,7 +67,7 @@
 **Onderwerp:** Firewall Port Test / CLI checks 9 nov  
 **Beschrijving:** pfSense shell, netwerk-/firewalldiagnostiek en poorttest naar FUXA01_OT_IP:1881, inclusief foutopsporing.  
 **Bewijsgrens:** Porttestuitkomsten voor specifieke doelhosts niet verwarren met generieke OT-bereikbaarheid.  
-**SHA-256 (gesaneerde publicatie):** `0c62e7040c8c56a68eef194dc59fd2412f5da37530031d638e3d046fb1cdee93`
+**SHA-256 (gesaneerde publicatie):** `2ecede65be8060ace1a2e36caa1ddd67f1b271806e278b517453bee162047e4b`
 
 ![M04-EV-174 — Firewall Port Test / CLI checks 9 nov](<Screenshot 2026-11-09 184817.png>)
 
@@ -78,7 +78,7 @@
 **Onderwerp:** Firewall Port Test / CLI checks 9 nov  
 **Beschrijving:** pfSense shell, netwerk-/firewalldiagnostiek en poorttest naar FUXA01_OT_IP:1881, inclusief foutopsporing.  
 **Bewijsgrens:** Porttestuitkomsten voor specifieke doelhosts niet verwarren met generieke OT-bereikbaarheid.  
-**SHA-256 (gesaneerde publicatie):** `980a95bbc20fe206cb2d6a5d617992bab52c486a24ac6d9e83ca06cc5e10ba76`
+**SHA-256 (gesaneerde publicatie):** `80cfdfd672b2de295cd219bfb335d64bd5625c4d8634095902d7fb4022085bf3`
 
 ![M04-EV-175 — Firewall Port Test / CLI checks 9 nov](<Screenshot 2026-11-09 185753.png>)
 
@@ -89,7 +89,7 @@
 **Onderwerp:** Firewall Port Test / CLI checks 9 nov  
 **Beschrijving:** pfSense shell, netwerk-/firewalldiagnostiek en poorttest naar FUXA01_OT_IP:1881, inclusief foutopsporing.  
 **Bewijsgrens:** Porttestuitkomsten voor specifieke doelhosts niet verwarren met generieke OT-bereikbaarheid.  
-**SHA-256 (gesaneerde publicatie):** `a514d521b5c099517e5a9a8586e88b7b01be7ba9990e485656be12cad5919e4b`
+**SHA-256 (gesaneerde publicatie):** `77599ca37521783ba68267a0a3bf62763cd182c11c9a8f3652a07bba4830523f`
 
 ![M04-EV-176 — Firewall Port Test / CLI checks 9 nov](<Screenshot 2026-11-09 190239.png>)
 

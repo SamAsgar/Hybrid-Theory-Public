@@ -12,7 +12,7 @@
 **Onderwerp:** PLC ST-programma en Modbus-mapping  
 **Beschrijving:** Terminal, Structured Text of OpenPLC-programmering en uitvoering, met configuratie-, build-/runtime- of monitorstappen.  
 **Bewijsgrens:** Programmaweergave en runtime-status pas als PASS markeren na controle van de relevante testuitvoer.  
-**SHA-256 (gesaneerde publicatie):** `75ea5d4e9c112012621acc873f4b46f89640dd9271b654787525e9b341a04b03`
+**SHA-256 (gesaneerde publicatie):** `3914d53644eadcdb9425551578c331cdd411caf75679e45340d67da1cd1e2d52`
 
 ![M04-EV-055 — PLC ST-programma en Modbus-mapping](<Screenshot 2026-11-05 191622.png>)
 
@@ -23,7 +23,7 @@
 **Onderwerp:** PLC ST-programma en Modbus-mapping  
 **Beschrijving:** Terminal, Structured Text of OpenPLC-programmering en uitvoering, met configuratie-, build-/runtime- of monitorstappen.  
 **Bewijsgrens:** Programmaweergave en runtime-status pas als PASS markeren na controle van de relevante testuitvoer.  
-**SHA-256 (gesaneerde publicatie):** `fd3a6ecdcdef0f1ed233b19466a547f93966ee8e8a1aff4d9a5bb401ebb1ce67`
+**SHA-256 (gesaneerde publicatie):** `6f159d19bdf41d411f37e0e16ad5e4155cfa0ea0cb439291032790672026faa2`
 
 ![M04-EV-056 — PLC ST-programma en Modbus-mapping](<Screenshot 2026-11-05 195536.png>)
 
@@ -34,7 +34,7 @@
 **Onderwerp:** PLC ST-programma en Modbus-mapping  
 **Beschrijving:** Terminal, Structured Text of OpenPLC-programmering en uitvoering, met configuratie-, build-/runtime- of monitorstappen.  
 **Bewijsgrens:** Programmaweergave en runtime-status pas als PASS markeren na controle van de relevante testuitvoer.  
-**SHA-256 (gesaneerde publicatie):** `ccee5f6989df6610b39057d716a7879483f5095e0fc50896b88f1002b7f6cc4e`
+**SHA-256 (gesaneerde publicatie):** `9bf5f84108afa94643ab48eea8fe86c6f2b80e9da0e3344bf63946f715dd519c`
 
 ![M04-EV-057 — PLC ST-programma en Modbus-mapping](<Screenshot 2026-11-05 202426.png>)
 
@@ -45,7 +45,7 @@
 **Onderwerp:** PLC ST-programma en Modbus-mapping  
 **Beschrijving:** Terminal, Structured Text of OpenPLC-programmering en uitvoering, met configuratie-, build-/runtime- of monitorstappen.  
 **Bewijsgrens:** Programmaweergave en runtime-status pas als PASS markeren na controle van de relevante testuitvoer.  
-**SHA-256 (gesaneerde publicatie):** `6c397b55c22f79c416d679f17b1b37735bff41dddeb7ca65573dba2d573520d0`
+**SHA-256 (gesaneerde publicatie):** `3c09673cb94fc2f9348b83ff925abba9901523b0f76b507acc64c52ba9dc5e56`
 
 ![M04-EV-058 — PLC ST-programma en Modbus-mapping](<Screenshot 2026-11-05 221255.png>)
 
@@ -56,7 +56,7 @@
 **Onderwerp:** PLC ST-programma en Modbus-mapping  
 **Beschrijving:** Terminal, Structured Text of OpenPLC-programmering en uitvoering, met configuratie-, build-/runtime- of monitorstappen.  
 **Bewijsgrens:** Programmaweergave en runtime-status pas als PASS markeren na controle van de relevante testuitvoer.  
-**SHA-256 (gesaneerde publicatie):** `0d1768a313287e3ed7ccd1e5e6b0758d4df9ac0f3ccb5e03c3a53f4b844fa02e`
+**SHA-256 (gesaneerde publicatie):** `fc6d7282ae012a31144e4e59b8797460b5e1a270b07e802cb5bdf805461ef60f`
 
 ![M04-EV-059 — PLC ST-programma en Modbus-mapping](<Screenshot 2026-11-05 222613.png>)
 
@@ -67,7 +67,7 @@
 **Onderwerp:** PLC ST-programma en Modbus-mapping  
 **Beschrijving:** Terminal, Structured Text of OpenPLC-programmering en uitvoering, met configuratie-, build-/runtime- of monitorstappen.  
 **Bewijsgrens:** Programmaweergave en runtime-status pas als PASS markeren na controle van de relevante testuitvoer.  
-**SHA-256 (gesaneerde publicatie):** `17bbbade9ee66b2232be8822f3efd98c1c6726002978f1a4f5a554d7d998c7bf`
+**SHA-256 (gesaneerde publicatie):** `60645e2fd0f7fac452767b11e32e65d0a497e0560e5fd6e900287db814663516`
 
 ![M04-EV-060 — PLC ST-programma en Modbus-mapping](<Screenshot 2026-11-05 223259.png>)
 
@@ -78,7 +78,7 @@
 **Onderwerp:** PLC ST-programma en Modbus-mapping  
 **Beschrijving:** Terminal, Structured Text of OpenPLC-programmering en uitvoering, met configuratie-, build-/runtime- of monitorstappen.  
 **Bewijsgrens:** Programmaweergave en runtime-status pas als PASS markeren na controle van de relevante testuitvoer.  
-**SHA-256 (gesaneerde publicatie):** `6c5d1dcaf7031df11d5fe05387d6c5d49f4d4a5f1adbca964a1124ee174d3538`
+**SHA-256 (gesaneerde publicatie):** `fb7fa4ec45d91b694eda8af9731fc29f6ad4f915c74ea9da28ba6564db7325e5`
 
 ![M04-EV-061 — PLC ST-programma en Modbus-mapping](<Screenshot 2026-11-05 223818.png>)
 
@@ -89,7 +89,7 @@
 **Onderwerp:** PLC ST-programma en Modbus-mapping  
 **Beschrijving:** Terminal, Structured Text of OpenPLC-programmering en uitvoering, met configuratie-, build-/runtime- of monitorstappen.  
 **Bewijsgrens:** Programmaweergave en runtime-status pas als PASS markeren na controle van de relevante testuitvoer.  
-**SHA-256 (gesaneerde publicatie):** `27faa42191c6bae5cb8e7d26ea0dd863e622fd0077b571082a850883ac88579e`
+**SHA-256 (gesaneerde publicatie):** `0a4a321fafcd67969fabb80a932aa05aac848cf5b744ad2c3bb2939444e9de72`
 
 ![M04-EV-062 — PLC ST-programma en Modbus-mapping](<Screenshot 2026-11-05 224121.png>)
 
@@ -100,7 +100,7 @@
 **Onderwerp:** PLC ST-programma en Modbus-mapping  
 **Beschrijving:** Terminal, Structured Text of OpenPLC-programmering en uitvoering, met configuratie-, build-/runtime- of monitorstappen.  
 **Bewijsgrens:** Programmaweergave en runtime-status pas als PASS markeren na controle van de relevante testuitvoer.  
-**SHA-256 (gesaneerde publicatie):** `0a59162f02d1ce97dfed65bd1c119c8a88dbcefb6c224608d6ffee70dc68cbc5`
+**SHA-256 (gesaneerde publicatie):** `06edaeff7462d6c67908eaf0f8633bf39b88888a71f2e52b77896d141ec39273`
 
 ![M04-EV-063 — PLC ST-programma en Modbus-mapping](<Screenshot 2026-11-05 224207.png>)
 
@@ -111,7 +111,7 @@
 **Onderwerp:** PLC ST-programma en Modbus-mapping  
 **Beschrijving:** Terminal, Structured Text of OpenPLC-programmering en uitvoering, met configuratie-, build-/runtime- of monitorstappen.  
 **Bewijsgrens:** Programmaweergave en runtime-status pas als PASS markeren na controle van de relevante testuitvoer.  
-**SHA-256 (gesaneerde publicatie):** `21bd725a8c3e3d3e8ba2fa232bbe354ff509998ade94365f17de2e089b6c2daa`
+**SHA-256 (gesaneerde publicatie):** `c244b05cd259daf9d1a606703003d770a4e6e92ebd3d22886461f6c23999a000`
 
 ![M04-EV-064 — PLC ST-programma en Modbus-mapping](<Screenshot 2026-11-05 224829.png>)
 
@@ -122,7 +122,7 @@
 **Onderwerp:** PLC ST-programma en Modbus-mapping  
 **Beschrijving:** Terminal, Structured Text of OpenPLC-programmering en uitvoering, met configuratie-, build-/runtime- of monitorstappen.  
 **Bewijsgrens:** Programmaweergave en runtime-status pas als PASS markeren na controle van de relevante testuitvoer.  
-**SHA-256 (gesaneerde publicatie):** `a8337a413f29550dc8996ca37200f86378ac6289a7264be75ad92aad30f56afc`
+**SHA-256 (gesaneerde publicatie):** `f268392cb602372e0295d4770f7dcd1eeb4dcf0f7e80f7ba8c00c746da994b65`
 
 ![M04-EV-065 — PLC ST-programma en Modbus-mapping](<Screenshot 2026-11-05 230518.png>)
 
@@ -133,7 +133,7 @@
 **Onderwerp:** PLC ST-programma en Modbus-mapping  
 **Beschrijving:** Terminal, Structured Text of OpenPLC-programmering en uitvoering, met configuratie-, build-/runtime- of monitorstappen.  
 **Bewijsgrens:** Programmaweergave en runtime-status pas als PASS markeren na controle van de relevante testuitvoer.  
-**SHA-256 (gesaneerde publicatie):** `4a29654f9c31b3ed5a4f7992d5b410c73516eb23965187c93ae5553664b21bb6`
+**SHA-256 (gesaneerde publicatie):** `3946dd61fb48efb103c1b04679b65f31d897a2a2a073fcc98e12c3d8bfcaab5c`
 
 ![M04-EV-066 — PLC ST-programma en Modbus-mapping](<Screenshot 2026-11-05 231122.png>)
 
@@ -144,7 +144,7 @@
 **Onderwerp:** PLC ST-programma en Modbus-mapping  
 **Beschrijving:** Terminal, Structured Text of OpenPLC-programmering en uitvoering, met configuratie-, build-/runtime- of monitorstappen.  
 **Bewijsgrens:** Programmaweergave en runtime-status pas als PASS markeren na controle van de relevante testuitvoer.  
-**SHA-256 (gesaneerde publicatie):** `adbdba992f06998653ad864bee7fce67042da2a4a40539e7aa70ee2f72402660`
+**SHA-256 (gesaneerde publicatie):** `17a25e867de64e88218e881ce90092907183145b7b9e6a73e1366d8da62722b4`
 
 ![M04-EV-067 — PLC ST-programma en Modbus-mapping](<Screenshot 2026-11-05 231649.png>)
 

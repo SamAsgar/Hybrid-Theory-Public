@@ -1,6 +1,6 @@
 # VMware | Virtuele infrastructuur
 
-**Status:** historische inventaris van de aanwezige VM's en hun virtuele resources. Deze beelden tonen geen volledige securitybaseline; lokale mediapaden zijn in enkele oude screenshots gedeeltelijk zichtbaar. **PUBLIC; pixel- en identificatorreview OPEN.**
+**Status:** historische inventaris van de aanwezige VM's en hun virtuele resources. Deze beelden tonen geen volledige securitybaseline. **PUBLIC; opnieuw gesaneerd op 3 december 2026** (zie *Publicatierisico* onderaan).
 
 ## Bewijs per VM
 
@@ -54,7 +54,7 @@ Gesanitized VMware-screenshot van de Wazuh-VM (SIEM/XDR) met **8 GB RAM, 4 virtu
 
 ---
 
-**Publicatierisico:** deze afbeeldingen staan reeds **PUBLIC**. Lokale ISO-/hostpaden kunnen zichtbaar zijn; onomkeerbare pixelredactie, metadatareview en controle van eerdere commits zijn nog vereist. Dit vormt geen geslaagde publicatiecontrole.
+**Publicatierisico:** deze afbeeldingen staan reeds **PUBLIC**. Bij de hersanering van 3 december 2026 is elk beeld in deze map en de submappen opnieuw visueel en met tekstherkenning gecontroleerd. Zes beelden kregen extra of sterkere ondoorzichtige maskers: de computernaam (Windows Server 01), een te zwak IP-masker (Windows Server 03), machine-ID, boot-ID en firmwaredatum (Linux 07), een venstertitelbalk (Linux 02) en de naam van de fysieke host in beide GNS3-beelden. Vijf routinebeelden zijn uit publicatie gehaald (Windows 11 Client 03, 04 en 07; Linux 03 en 04). Elk gepubliceerd beeld heeft onderaan een strook *SANITIZED EVIDENCE*; metadata is verwijderd. Oudere versies van deze beelden blijven in de Git-historie van deze repository staan. Dit is geen formele publicatiegoedkeuring.
 
 **Statusgebruik:** [statuslegenda](../../Governance/STATUSLEGENDA.md).
 

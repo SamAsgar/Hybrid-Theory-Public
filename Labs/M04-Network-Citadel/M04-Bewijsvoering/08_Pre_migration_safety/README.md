@@ -12,7 +12,7 @@
 **Onderwerp:** pfSense VM netwerk/snapshot voorbereiding  
 **Beschrijving:** pfSense console, Windows-netwerk en VMware-netwerkadapterchecks ter voorbereiding op migratie of herstelpad.  
 **Bewijsgrens:** Screenshot toont een momentopname; uitvoering en resultaat afzonderlijk verifiëren.  
-**SHA-256 (gesaneerde publicatie):** `9e54a74ecbb181e1fea2a4058c3de9d8da4689d10239ade0c5598cfca93d45a4`
+**SHA-256 (gesaneerde publicatie):** `92010ef3ffd74a7a809ab25ae5428ad0ae6c43db34f3b04c9abe70eb30a4b1ed`
 
 ![M04-EV-093 — pfSense VM netwerk/snapshot voorbereiding](<Screenshot 2026-11-06 231300.png>)
 
@@ -23,7 +23,7 @@
 **Onderwerp:** pfSense VM netwerk/snapshot voorbereiding  
 **Beschrijving:** pfSense console, Windows-netwerk en VMware-netwerkadapterchecks ter voorbereiding op migratie of herstelpad.  
 **Bewijsgrens:** Screenshot toont een momentopname; uitvoering en resultaat afzonderlijk verifiëren.  
-**SHA-256 (gesaneerde publicatie):** `785da8859856d744c3cfd9f983047f76d2a5ab2b2140d68339f3ea0f6e8c2dfd`
+**SHA-256 (gesaneerde publicatie):** `d227a0dc001af0cfeb0d4a09c262d9d36253e636f492287a42d0c9b90c440724`
 
 ![M04-EV-094 — pfSense VM netwerk/snapshot voorbereiding](<Screenshot 2026-11-06 232414.png>)
 
@@ -34,7 +34,7 @@
 **Onderwerp:** pfSense VM netwerk/snapshot voorbereiding  
 **Beschrijving:** pfSense console, Windows-netwerk en VMware-netwerkadapterchecks ter voorbereiding op migratie of herstelpad.  
 **Bewijsgrens:** Screenshot toont een momentopname; uitvoering en resultaat afzonderlijk verifiëren.  
-**SHA-256 (gesaneerde publicatie):** `00e43c569c85d31c21bd6658bafe730bae8e76ca6a6a73b003fb1517dee54985`
+**SHA-256 (gesaneerde publicatie):** `431e4a4f31d32e0bedac356a5cdbce52f4799c5f61ea5d1f756ecdca69682b50`
 
 ![M04-EV-095 — pfSense VM netwerk/snapshot voorbereiding](<Screenshot 2026-11-06 233026.png>)
 
@@ -45,7 +45,7 @@
 **Onderwerp:** pfSense VM netwerk/snapshot voorbereiding  
 **Beschrijving:** pfSense console, Windows-netwerk en VMware-netwerkadapterchecks ter voorbereiding op migratie of herstelpad.  
 **Bewijsgrens:** Screenshot toont een momentopname; uitvoering en resultaat afzonderlijk verifiëren.  
-**SHA-256 (gesaneerde publicatie):** `958d822698b2713956192438097ef034cbf584e870cff786f9fa88446564f9fc`
+**SHA-256 (gesaneerde publicatie):** `ca78225fee5933196abc267b2cdb4612585a3ea0ffce318a51befa84dcebdd62`
 
 ![M04-EV-096 — pfSense VM netwerk/snapshot voorbereiding](<Screenshot 2026-11-06 233151.png>)
 
@@ -56,7 +56,7 @@
 **Onderwerp:** GNS3 testtopologie  
 **Beschrijving:** GNS3 schets van PC-/switch-/routertopologie voor netwerkproeven.  
 **Bewijsgrens:** Geen AC06 PASS-bewijs.  
-**SHA-256 (gesaneerde publicatie):** `126972c917b3a0f5c6fc39095df9f2aa9ebff8b9d2d1263f3fd79cbf0eec67d7`
+**SHA-256 (gesaneerde publicatie):** `1eca91322000fd138750a12daed20539842151959bc13be373735682f524ab60`
 
 ![M04-EV-097 — GNS3 testtopologie](<Screenshot 2026-11-07 014830.png>)
 
@@ -67,7 +67,7 @@
 **Onderwerp:** GNS3 testtopologie  
 **Beschrijving:** GNS3 schets van PC-/switch-/routertopologie voor netwerkproeven.  
 **Bewijsgrens:** Geen AC06 PASS-bewijs.  
-**SHA-256 (gesaneerde publicatie):** `49f50e3d1a1f9b58218673b52693d792342db674ef4de2a1291947d19c27e5f5`
+**SHA-256 (gesaneerde publicatie):** `dc438789347787757bd9f84538ed69335aa8bd6ca7980b6a4eae011b6d0efb43`
 
 ![M04-EV-098 — GNS3 testtopologie](<Screenshot 2026-11-07 014925.png>)
 

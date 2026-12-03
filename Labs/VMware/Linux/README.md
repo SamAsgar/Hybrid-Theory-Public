@@ -12,13 +12,13 @@ Systemd-sockets en hun ingeschakelde toestand op het observatiemoment.
 
 Actieve of geconfigureerde timers, waaronder periodieke onderhoudstaken.
 
-![Cockpit — timers](03-Cockpit-Timers.png)
+*Beeld niet meer gepubliceerd (curatie 3-12-2026: routinestap zonder aanvullende technische waarde; het origineel blijft privé bewaard).*
 
 ## 3. Cockpit — Paths
 
 Systemd path-units met statussen zoals weergegeven tijdens de sessie.
 
-![Cockpit — path-units](04-Cockpit-Paden.png)
+*Beeld niet meer gepubliceerd (curatie 3-12-2026: routinestap zonder aanvullende technische waarde; het origineel blijft privé bewaard).*
 
 ## 4. Linux — Systeeminformatie
 

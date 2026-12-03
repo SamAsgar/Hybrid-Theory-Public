@@ -12,7 +12,7 @@
 **Onderwerp:** Vervolg op port-forward en VMware-netwerk 11 nov  
 **Beschrijving:** PowerShell, VMware netwerkadapterconfiguratie, pfSense NAT/regels en verificatiestappen rond 11 november.  
 **Bewijsgrens:** Mislukte PLC01_OT_IP:1881 test en geslaagde PFSENSE_MGMT_IP-hostpoortchecks zijn verschillende reikwijdten.  
-**SHA-256 (gesaneerde publicatie):** `53add905040203e29277a0ad6ae1650c456523e51875050fa2561061e06cc28a`
+**SHA-256 (gesaneerde publicatie):** `403b6787fda0a270c4a6322f3bf61085daf23bf653708ed66223e49805abeddf`
 
 ![M04-EV-177 — Vervolg op port-forward en VMware-netwerk 11 nov](<Screenshot 2026-11-11 152248.png>)
 
@@ -23,7 +23,7 @@
 **Onderwerp:** Vervolg op port-forward en VMware-netwerk 11 nov  
 **Beschrijving:** PowerShell, VMware netwerkadapterconfiguratie, pfSense NAT/regels en verificatiestappen rond 11 november.  
 **Bewijsgrens:** Mislukte PLC01_OT_IP:1881 test en geslaagde PFSENSE_MGMT_IP-hostpoortchecks zijn verschillende reikwijdten.  
-**SHA-256 (gesaneerde publicatie):** `a46a9e6473d6af67e9797b6b9aa7fc061d6c9cec8b0af5e0fb5ae6f7c79401c4`
+**SHA-256 (gesaneerde publicatie):** `ba033a381184966812f03d5830a7a7e5886b35de40773e7ff6cf0e45beeee6a1`
 
 ![M04-EV-178 — Vervolg op port-forward en VMware-netwerk 11 nov](<Screenshot 2026-11-11 154221.png>)
 
@@ -34,7 +34,7 @@
 **Onderwerp:** Vervolg op port-forward en VMware-netwerk 11 nov  
 **Beschrijving:** PowerShell, VMware netwerkadapterconfiguratie, pfSense NAT/regels en verificatiestappen rond 11 november.  
 **Bewijsgrens:** Mislukte PLC01_OT_IP:1881 test en geslaagde PFSENSE_MGMT_IP-hostpoortchecks zijn verschillende reikwijdten.  
-**SHA-256 (gesaneerde publicatie):** `9a59e6a3d42acae73014a7695e2966adee9a73e9a1ee7dbaa3f36d1fd1fe8d0d`
+**SHA-256 (gesaneerde publicatie):** `51996ebd46242b6bb433f15c4f935b82d0e542d3b3739950bfe489bb09afe691`
 
 ![M04-EV-179 — Vervolg op port-forward en VMware-netwerk 11 nov](<Screenshot 2026-11-11 160210.png>)
 
@@ -45,7 +45,7 @@
 **Onderwerp:** Vervolg op port-forward en VMware-netwerk 11 nov  
 **Beschrijving:** PowerShell, VMware netwerkadapterconfiguratie, pfSense NAT/regels en verificatiestappen rond 11 november.  
 **Bewijsgrens:** Mislukte PLC01_OT_IP:1881 test en geslaagde PFSENSE_MGMT_IP-hostpoortchecks zijn verschillende reikwijdten.  
-**SHA-256 (gesaneerde publicatie):** `456a927f3e0e1fc7cb3b2828ab4d236bc5b06025cbb1522a04a351e10f8a2292`
+**SHA-256 (gesaneerde publicatie):** `e9c60a1603b1d1ea54deac5d8a36287cef62019f0e6c78c642a40b1bf702a53a`
 
 ![M04-EV-180 — Vervolg op port-forward en VMware-netwerk 11 nov](<Screenshot 2026-11-11 161249.png>)
 
@@ -56,7 +56,7 @@
 **Onderwerp:** Vervolg op port-forward en VMware-netwerk 11 nov  
 **Beschrijving:** PowerShell, VMware netwerkadapterconfiguratie, pfSense NAT/regels en verificatiestappen rond 11 november.  
 **Bewijsgrens:** Mislukte PLC01_OT_IP:1881 test en geslaagde PFSENSE_MGMT_IP-hostpoortchecks zijn verschillende reikwijdten.  
-**SHA-256 (gesaneerde publicatie):** `9df13a70e849b521b329c523eb45e3a440f6a120a001128511c13f62f2bec1f2`
+**SHA-256 (gesaneerde publicatie):** `91cd4f00a1d1e69b328786b36dbc8f701d97271ead1889fa2b6cc8a823e3e51a`
 
 ![M04-EV-181 — Vervolg op port-forward en VMware-netwerk 11 nov](<Screenshot 2026-11-11 161725.png>)
 
@@ -67,7 +67,7 @@
 **Onderwerp:** Vervolg op port-forward en VMware-netwerk 11 nov  
 **Beschrijving:** PowerShell, VMware netwerkadapterconfiguratie, pfSense NAT/regels en verificatiestappen rond 11 november.  
 **Bewijsgrens:** Mislukte PLC01_OT_IP:1881 test en geslaagde PFSENSE_MGMT_IP-hostpoortchecks zijn verschillende reikwijdten.  
-**SHA-256 (gesaneerde publicatie):** `9004f6a8c9c9ed4df1ad315f6d7f9fec120a632d7f80ca4a397ff931bf73820e`
+**SHA-256 (gesaneerde publicatie):** `7aedb92e7e415f977d322ad767f285daae46be61032a3dd1dce449be9b7c594c`
 
 ![M04-EV-182 — Vervolg op port-forward en VMware-netwerk 11 nov](<Screenshot 2026-11-11 162519.png>)
 
@@ -78,7 +78,7 @@
 **Onderwerp:** Vervolg op port-forward en VMware-netwerk 11 nov  
 **Beschrijving:** PowerShell, VMware netwerkadapterconfiguratie, pfSense NAT/regels en verificatiestappen rond 11 november.  
 **Bewijsgrens:** Mislukte PLC01_OT_IP:1881 test en geslaagde PFSENSE_MGMT_IP-hostpoortchecks zijn verschillende reikwijdten.  
-**SHA-256 (gesaneerde publicatie):** `5d6d4c5ac6ad7769bb962819e593499c600ab505ec49c56618e3664aeeb1d938`
+**SHA-256 (gesaneerde publicatie):** `d708b747a42e8844af94287cd98c1a215947b95c24517d8709e83a1993acd90c`
 
 ![M04-EV-183 — Vervolg op port-forward en VMware-netwerk 11 nov](<Screenshot 2026-11-11 170234.png>)
 
@@ -89,7 +89,7 @@
 **Onderwerp:** Vervolg op port-forward en VMware-netwerk 11 nov  
 **Beschrijving:** PowerShell, VMware netwerkadapterconfiguratie, pfSense NAT/regels en verificatiestappen rond 11 november.  
 **Bewijsgrens:** Mislukte PLC01_OT_IP:1881 test en geslaagde PFSENSE_MGMT_IP-hostpoortchecks zijn verschillende reikwijdten.  
-**SHA-256 (gesaneerde publicatie):** `5a516f41b4ea1d6d120ce03ab9ab922f3c4d9b954c0ce677df6f3c11f3ca5594`
+**SHA-256 (gesaneerde publicatie):** `c3fe6b599484997a2a231195344e7daa6cc1a73a25783423c006ef0d6c172dbb`
 
 ![M04-EV-184 — Vervolg op port-forward en VMware-netwerk 11 nov](<Screenshot 2026-11-11 171601.png>)
 
@@ -100,7 +100,7 @@
 **Onderwerp:** Vervolg op port-forward en VMware-netwerk 11 nov  
 **Beschrijving:** VMware Network Adapter toont LAN Segment REDACTED_LAN_SEGMENT (LAN01) als netwerkverbinding.  
 **Bewijsgrens:** Dit is LAN01 en dus niet automatisch hetzelfde als het bedoelde OT-segment.  
-**SHA-256 (gesaneerde publicatie):** `6e4cff6e6f4b47a68b03d26e6ce08aefd18bc2d33da804b91b50dcbe78de8988`
+**SHA-256 (gesaneerde publicatie):** `92ee60b413e44e1d4c339795616eaf435f2837181fb7c15d4d1f1e04a77719e3`
 
 ![M04-EV-185 — Vervolg op port-forward en VMware-netwerk 11 nov](<Screenshot 2026-11-11 171826.png>)
 
@@ -111,7 +111,7 @@
 **Onderwerp:** Vervolg op port-forward en VMware-netwerk 11 nov  
 **Beschrijving:** PowerShell, VMware netwerkadapterconfiguratie, pfSense NAT/regels en verificatiestappen rond 11 november.  
 **Bewijsgrens:** Mislukte PLC01_OT_IP:1881 test en geslaagde PFSENSE_MGMT_IP-hostpoortchecks zijn verschillende reikwijdten.  
-**SHA-256 (gesaneerde publicatie):** `04b93908f28ab2db869c867e2daad5234ea04fec9713e0717f1b490f075f06ec`
+**SHA-256 (gesaneerde publicatie):** `01e27391e446bbf70f1fffeb17ce6e496d75c7e7ad1223217957bc13ec062990`
 
 ![M04-EV-186 — Vervolg op port-forward en VMware-netwerk 11 nov](<Screenshot 2026-11-11 172133.png>)
 
@@ -122,7 +122,7 @@
 **Onderwerp:** Vervolg op port-forward en VMware-netwerk 11 nov  
 **Beschrijving:** PowerShell, VMware netwerkadapterconfiguratie, pfSense NAT/regels en verificatiestappen rond 11 november.  
 **Bewijsgrens:** Mislukte PLC01_OT_IP:1881 test en geslaagde PFSENSE_MGMT_IP-hostpoortchecks zijn verschillende reikwijdten.  
-**SHA-256 (gesaneerde publicatie):** `5920f21eaf57fff6f305d0b3886cd969230bff3f25f289e42a5df8f2a3df10c0`
+**SHA-256 (gesaneerde publicatie):** `2f1be6896854ff7a8152ab32558dee084c8acb5347873209ee4d308a6b319c48`
 
 ![M04-EV-187 — Vervolg op port-forward en VMware-netwerk 11 nov](<Screenshot 2026-11-11 172914.png>)
 
@@ -133,7 +133,7 @@
 **Onderwerp:** Vervolg op port-forward en VMware-netwerk 11 nov  
 **Beschrijving:** PowerShell, VMware netwerkadapterconfiguratie, pfSense NAT/regels en verificatiestappen rond 11 november.  
 **Bewijsgrens:** Mislukte PLC01_OT_IP:1881 test en geslaagde PFSENSE_MGMT_IP-hostpoortchecks zijn verschillende reikwijdten.  
-**SHA-256 (gesaneerde publicatie):** `b52644b952a7caa338bb6a7e7270c388e92535affbda61860161628b9b6baf5d`
+**SHA-256 (gesaneerde publicatie):** `7d201cde954c8064594f5f175e2d3ff7c178d0b538693623ff0500886422949c`
 
 ![M04-EV-188 — Vervolg op port-forward en VMware-netwerk 11 nov](<Screenshot 2026-11-11 173011.png>)
 
@@ -144,7 +144,7 @@
 **Onderwerp:** Vervolg op port-forward en VMware-netwerk 11 nov  
 **Beschrijving:** PowerShell, VMware netwerkadapterconfiguratie, pfSense NAT/regels en verificatiestappen rond 11 november.  
 **Bewijsgrens:** Mislukte PLC01_OT_IP:1881 test en geslaagde PFSENSE_MGMT_IP-hostpoortchecks zijn verschillende reikwijdten.  
-**SHA-256 (gesaneerde publicatie):** `804e83ce1ecc0afe50a3cf5300641b0809a14e6f4edf45ac26a1e564b46e0885`
+**SHA-256 (gesaneerde publicatie):** `d8cf8b02df75b80edf28a12878236e39ce33f020a85191f23c795cfdd2d15877`
 
 ![M04-EV-189 — Vervolg op port-forward en VMware-netwerk 11 nov](<Screenshot 2026-11-11 173547.png>)
 
@@ -155,7 +155,7 @@
 **Onderwerp:** Vervolg op port-forward en VMware-netwerk 11 nov  
 **Beschrijving:** PowerShell, VMware netwerkadapterconfiguratie, pfSense NAT/regels en verificatiestappen rond 11 november.  
 **Bewijsgrens:** Mislukte PLC01_OT_IP:1881 test en geslaagde PFSENSE_MGMT_IP-hostpoortchecks zijn verschillende reikwijdten.  
-**SHA-256 (gesaneerde publicatie):** `c54f5a3f4418fa4715b964a02c47b3ee712b64c35d00557b34d80e8a0975fcd7`
+**SHA-256 (gesaneerde publicatie):** `294decaed899f5f10c25184992e733ea74d6adc509e487486335f562d2eb703d`
 
 ![M04-EV-190 — Vervolg op port-forward en VMware-netwerk 11 nov](<Screenshot 2026-11-11 173947.png>)
 
@@ -166,7 +166,7 @@
 **Onderwerp:** Vervolg op port-forward en VMware-netwerk 11 nov  
 **Beschrijving:** PowerShell, VMware netwerkadapterconfiguratie, pfSense NAT/regels en verificatiestappen rond 11 november.  
 **Bewijsgrens:** Mislukte PLC01_OT_IP:1881 test en geslaagde PFSENSE_MGMT_IP-hostpoortchecks zijn verschillende reikwijdten.  
-**SHA-256 (gesaneerde publicatie):** `aca4233a9fd7b8d6a3dd7765e59aa0381e03123ba529ec36e90ef3274c1a0a69`
+**SHA-256 (gesaneerde publicatie):** `089ecb8399a8933a4fb577426a6086053b118a3a95ed5860ccefed905d3cba67`
 
 ![M04-EV-191 — Vervolg op port-forward en VMware-netwerk 11 nov](<Screenshot 2026-11-11 174452.png>)
 
@@ -177,7 +177,7 @@
 **Onderwerp:** Vervolg op port-forward en VMware-netwerk 11 nov  
 **Beschrijving:** Blokschema met host-VMnet1 en pfSense LAN/LAB/OT-interfaces ter illustratie van beheerroute.  
 **Bewijsgrens:** Concept/illustratie, niet gemeten verkeerspad.  
-**SHA-256 (gesaneerde publicatie):** `a542f926657b5d712edd7cc45dd5c2c51a03d23d989acdd8a2dc522f75de43df`
+**SHA-256 (gesaneerde publicatie):** `e342ac9a47d95d609f5734f5d71fd3636807d030cac942f2b59bfe8a95172374`
 
 ![M04-EV-192 — Vervolg op port-forward en VMware-netwerk 11 nov](<Screenshot 2026-11-11 175148.png>)
 
@@ -188,7 +188,7 @@
 **Onderwerp:** Vervolg op port-forward en VMware-netwerk 11 nov  
 **Beschrijving:** PowerShell, VMware netwerkadapterconfiguratie, pfSense NAT/regels en verificatiestappen rond 11 november.  
 **Bewijsgrens:** Mislukte PLC01_OT_IP:1881 test en geslaagde PFSENSE_MGMT_IP-hostpoortchecks zijn verschillende reikwijdten.  
-**SHA-256 (gesaneerde publicatie):** `e48d068a4d3ae3484dbf4a9fb1ad588c4acce7d6032d2ecb4e090b9e43dea9f2`
+**SHA-256 (gesaneerde publicatie):** `6c4bdd795be6c0ed4fb813d7fc716de5d7a8a5803e058487fc1df1139358f0e3`
 
 ![M04-EV-193 — Vervolg op port-forward en VMware-netwerk 11 nov](<Screenshot 2026-11-11 175844.png>)
 
@@ -199,7 +199,7 @@
 **Onderwerp:** Vervolg op port-forward en VMware-netwerk 11 nov  
 **Beschrijving:** PowerShell, VMware netwerkadapterconfiguratie, pfSense NAT/regels en verificatiestappen rond 11 november.  
 **Bewijsgrens:** Mislukte PLC01_OT_IP:1881 test en geslaagde PFSENSE_MGMT_IP-hostpoortchecks zijn verschillende reikwijdten.  
-**SHA-256 (gesaneerde publicatie):** `fbdfba07a38a680b18d07cb91f152d6fce6c803faf9cb433c48d67d687d878d0`
+**SHA-256 (gesaneerde publicatie):** `190fac8ab725162af90be659973f86ee4aeea7fce1621d676247b89c2ae09fba`
 
 ![M04-EV-194 — Vervolg op port-forward en VMware-netwerk 11 nov](<Screenshot 2026-11-11 180216.png>)
 
@@ -210,7 +210,7 @@
 **Onderwerp:** Vervolg op port-forward en VMware-netwerk 11 nov  
 **Beschrijving:** PowerShell, VMware netwerkadapterconfiguratie, pfSense NAT/regels en verificatiestappen rond 11 november.  
 **Bewijsgrens:** Mislukte PLC01_OT_IP:1881 test en geslaagde PFSENSE_MGMT_IP-hostpoortchecks zijn verschillende reikwijdten.  
-**SHA-256 (gesaneerde publicatie):** `0ad9ebaf6e17e50593e774148887140e3ec74cb68ff3e4ee6ff407125837fa84`
+**SHA-256 (gesaneerde publicatie):** `ef203af2884dbfab36dc21d264db3e89408c4a9ce7714ad32df488205643b056`
 
 ![M04-EV-195 — Vervolg op port-forward en VMware-netwerk 11 nov](<Screenshot 2026-11-11 180708.png>)
 
@@ -221,7 +221,7 @@
 **Onderwerp:** Vervolg op port-forward en VMware-netwerk 11 nov  
 **Beschrijving:** Windows Test-NetConnection naar PLC01_OT_IP poort 1881 mislukt; ping timed out en broninterface Wi-Fi REDACTED_IP.  
 **Bewijsgrens:** Negatief testbewijs voor host -> PLC/OT, géén PASS.  
-**SHA-256 (gesaneerde publicatie):** `747753d8924ec1c93045120b21a36b21da52cf145bc8442f749f2abb343aead4`
+**SHA-256 (gesaneerde publicatie):** `c1782698eb99da2caff64552cee550d1806a1e9beaef794dc4d39819553c6374`
 
 ![M04-EV-196 — Vervolg op port-forward en VMware-netwerk 11 nov](<Screenshot 2026-11-11 181110.png>)
 
@@ -232,7 +232,7 @@
 **Onderwerp:** Vervolg op port-forward en VMware-netwerk 11 nov  
 **Beschrijving:** PowerShell, VMware netwerkadapterconfiguratie, pfSense NAT/regels en verificatiestappen rond 11 november.  
 **Bewijsgrens:** Mislukte PLC01_OT_IP:1881 test en geslaagde PFSENSE_MGMT_IP-hostpoortchecks zijn verschillende reikwijdten.  
-**SHA-256 (gesaneerde publicatie):** `712f261da44f9e7726816fc1bd31e5bd098a42da329a807f6c0d0f80f696f8eb`
+**SHA-256 (gesaneerde publicatie):** `1d19d62336971beed393ec0e6adc7cdbc8187dc53c0f52f9e51b86957e527e23`
 
 ![M04-EV-197 — Vervolg op port-forward en VMware-netwerk 11 nov](<Screenshot 2026-11-11 181116.png>)
 
@@ -243,7 +243,7 @@
 **Onderwerp:** Vervolg op port-forward en VMware-netwerk 11 nov  
 **Beschrijving:** PowerShell, VMware netwerkadapterconfiguratie, pfSense NAT/regels en verificatiestappen rond 11 november.  
 **Bewijsgrens:** Mislukte PLC01_OT_IP:1881 test en geslaagde PFSENSE_MGMT_IP-hostpoortchecks zijn verschillende reikwijdten.  
-**SHA-256 (gesaneerde publicatie):** `02ec8fe280f5486f0063455a2c2008e396353f82407330ee9bad2c1c9a66d707`
+**SHA-256 (gesaneerde publicatie):** `0c94380992afa51623fdbedebfd4df0d63553203da02c1a17158c2afbe53f9f4`
 
 ![M04-EV-198 — Vervolg op port-forward en VMware-netwerk 11 nov](<Screenshot 2026-11-11 182514.png>)
 
@@ -254,7 +254,7 @@
 **Onderwerp:** Vervolg op port-forward en VMware-netwerk 11 nov  
 **Beschrijving:** PowerShell, VMware netwerkadapterconfiguratie, pfSense NAT/regels en verificatiestappen rond 11 november.  
 **Bewijsgrens:** Mislukte PLC01_OT_IP:1881 test en geslaagde PFSENSE_MGMT_IP-hostpoortchecks zijn verschillende reikwijdten.  
-**SHA-256 (gesaneerde publicatie):** `b084c8230335384a20a18a0b8b99665129de321f251bbde56174e7daa2f772b1`
+**SHA-256 (gesaneerde publicatie):** `f5e41b927d253fae0487109b1ae2c148a7a716941a42d57f682505fdc40af756`
 
 ![M04-EV-199 — Vervolg op port-forward en VMware-netwerk 11 nov](<Screenshot 2026-11-11 183108.png>)
 
@@ -265,7 +265,7 @@
 **Onderwerp:** Vervolg op port-forward en VMware-netwerk 11 nov  
 **Beschrijving:** PowerShell, VMware netwerkadapterconfiguratie, pfSense NAT/regels en verificatiestappen rond 11 november.  
 **Bewijsgrens:** Mislukte PLC01_OT_IP:1881 test en geslaagde PFSENSE_MGMT_IP-hostpoortchecks zijn verschillende reikwijdten.  
-**SHA-256 (gesaneerde publicatie):** `6fc15bfa18ca2a9f59ab6008bf841d51705a4a7cac16f5b2f2812cd211cb5428`
+**SHA-256 (gesaneerde publicatie):** `07dbc276983724fcddc4cffa11d2a52c626ad2a9b953316edb3e02b1fed4178a`
 
 ![M04-EV-200 — Vervolg op port-forward en VMware-netwerk 11 nov](<Screenshot 2026-11-11 183919.png>)
 
@@ -276,7 +276,7 @@
 **Onderwerp:** Vervolg op port-forward en VMware-netwerk 11 nov  
 **Beschrijving:** PowerShell, VMware netwerkadapterconfiguratie, pfSense NAT/regels en verificatiestappen rond 11 november.  
 **Bewijsgrens:** Mislukte PLC01_OT_IP:1881 test en geslaagde PFSENSE_MGMT_IP-hostpoortchecks zijn verschillende reikwijdten.  
-**SHA-256 (gesaneerde publicatie):** `6a8664cf3d8d1b85050df070c76c88f3b3c35383181444777fc35b5474e15092`
+**SHA-256 (gesaneerde publicatie):** `da7abea88b0a9455380deb3ab9be4a4861646b9db6198b0332357dd0b7350eaa`
 
 ![M04-EV-201 — Vervolg op port-forward en VMware-netwerk 11 nov](<Screenshot 2026-11-11 184506.png>)
 
@@ -287,7 +287,7 @@
 **Onderwerp:** Vervolg op port-forward en VMware-netwerk 11 nov  
 **Beschrijving:** Windows Test-NetConnection naar PFSENSE_MGMT_IP poorten 1881 en 8080 toont TcpTestSucceeded=True via VMware Network Adapter VMnet1.  
 **Bewijsgrens:** PASS alleen voor deze twee host/VMnet1-poorten, niet voor OT endpoint of volledige NAT-keten.  
-**SHA-256 (gesaneerde publicatie):** `651f6baf424b7432bbc379817cfb11bafb175f1c6a33f8e3ea5fa45c8d5d82d9`
+**SHA-256 (gesaneerde publicatie):** `ce9568073380d8d06f77f0a5bf7ce5c1eb92e3de0bf46b9909a57d9b48a82c9a`
 
 ![M04-EV-202 — Vervolg op port-forward en VMware-netwerk 11 nov](<Screenshot 2026-11-11 185224.png>)
 
@@ -298,7 +298,7 @@
 **Onderwerp:** Vervolg op port-forward en VMware-netwerk 11 nov  
 **Beschrijving:** PowerShell, VMware netwerkadapterconfiguratie, pfSense NAT/regels en verificatiestappen rond 11 november.  
 **Bewijsgrens:** Mislukte PLC01_OT_IP:1881 test en geslaagde PFSENSE_MGMT_IP-hostpoortchecks zijn verschillende reikwijdten.  
-**SHA-256 (gesaneerde publicatie):** `8306966199002cbea1c9d86cfd86feaed43a53d3829787761daab396dc52b9c1`
+**SHA-256 (gesaneerde publicatie):** `18bafdf93a59c4794c59259e0da41f2fd2f1bd19c597bb6de4a44c7d83870e50`
 
 ![M04-EV-203 — Vervolg op port-forward en VMware-netwerk 11 nov](<Screenshot 2026-11-11 185234.png>)
 

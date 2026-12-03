@@ -12,7 +12,7 @@
 **Onderwerp:** VMware-netwerkmodus en Linux/VM NIC  
 **Beschrijving:** VMware VM-netwerkadapter en Linux-cli tijdens inrichting van de FUXA/OpenPLC-omgeving.  
 **Bewijsgrens:** Screenshot toont een momentopname; uitvoering en resultaat afzonderlijk verifiëren.  
-**SHA-256 (gesaneerde publicatie):** `fde889c2aec52a7603a62729459c7b95fe42175c8942cbde5d60f14905a55b4c`
+**SHA-256 (gesaneerde publicatie):** `09326965d43a75decf310589b1d8d45dc3b650badee86a15f0feb0a8422d17a4`
 
 ![M04-EV-024 — VMware-netwerkmodus en Linux/VM NIC](<Screenshot 2026-11-02 232059.png>)
 
@@ -23,7 +23,7 @@
 **Onderwerp:** VMware-netwerkmodus en Linux/VM NIC  
 **Beschrijving:** VMware VM-netwerkadapter en Linux-cli tijdens inrichting van de FUXA/OpenPLC-omgeving.  
 **Bewijsgrens:** Screenshot toont een momentopname; uitvoering en resultaat afzonderlijk verifiëren.  
-**SHA-256 (gesaneerde publicatie):** `d4d9391d416382a2c3f92f0c28502b103d17a19e2991acff4b5cc8a951327d45`
+**SHA-256 (gesaneerde publicatie):** `1df4feb9076c0a15e049b1bdf8a8db95118ecded455ec17ca3543c1ac103e089`
 
 ![M04-EV-025 — VMware-netwerkmodus en Linux/VM NIC](<Screenshot 2026-11-02 232202.png>)
 
@@ -34,7 +34,7 @@
 **Onderwerp:** VMware-netwerkmodus en Linux/VM NIC  
 **Beschrijving:** VMware VM-netwerkadapter en Linux-cli tijdens inrichting van de FUXA/OpenPLC-omgeving.  
 **Bewijsgrens:** Screenshot toont een momentopname; uitvoering en resultaat afzonderlijk verifiëren.  
-**SHA-256 (gesaneerde publicatie):** `278466efedeaf7cc33470528edcbe7aeadfe91de7fe589104e1fe6db6be28d9c`
+**SHA-256 (gesaneerde publicatie):** `7e159b1ecca2c9abf5166a6af3fcec4200a1912ec6441a3069ccaf5fef58ead3`
 
 ![M04-EV-026 — VMware-netwerkmodus en Linux/VM NIC](<Screenshot 2026-11-02 234444.png>)
 

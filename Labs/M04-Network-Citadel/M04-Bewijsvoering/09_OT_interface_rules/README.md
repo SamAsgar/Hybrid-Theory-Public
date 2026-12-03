@@ -12,7 +12,7 @@
 **Onderwerp:** OT firewallinterface en eerste regels  
 **Beschrijving:** pfSense: OT-firewalltab meldt expliciet dat voor de OT-interface geen regels geconfigureerd zijn.  
 **Bewijsgrens:** Sterk nulmetingsbewijs; geen indicatie van bereikbaarheid.  
-**SHA-256 (gesaneerde publicatie):** `416863f067b68ba2e721df49ee828c0ac4d12b35eebee216a8714e028eb07642`
+**SHA-256 (gesaneerde publicatie):** `7d076c66e1d71a7d745ad0861820ae4eba59dbc3b99437ebd474be4e1b67fa8e`
 
 ![M04-EV-099 — OT firewallinterface en eerste regels](<Screenshot 2026-11-08 005656.png>)
 
@@ -23,7 +23,7 @@
 **Onderwerp:** OT firewallinterface en eerste regels  
 **Beschrijving:** pfSense OT/LAB/LAN interfaces en een reeks eerste firewallconfiguraties rond em3 / geïsoleerd OT.  
 **Bewijsgrens:** Lege OT-regellijst en nog niet opgeslagen regels zijn expliciete tussenstappen.  
-**SHA-256 (gesaneerde publicatie):** `cbec4acea7025a31317092b6ea1d6812d6f9e2b2d7b6e7ad66772f8e73d49429`
+**SHA-256 (gesaneerde publicatie):** `8c9408ecdadf3aec86d913b36a9664805e3f8ebf5f3d3623208626913ca8aed5`
 
 ![M04-EV-100 — OT firewallinterface en eerste regels](<Screenshot 2026-11-08 005716.png>)
 
@@ -34,7 +34,7 @@
 **Onderwerp:** OT firewallinterface en eerste regels  
 **Beschrijving:** pfSense OT/LAB/LAN interfaces en een reeks eerste firewallconfiguraties rond em3 / geïsoleerd OT.  
 **Bewijsgrens:** Lege OT-regellijst en nog niet opgeslagen regels zijn expliciete tussenstappen.  
-**SHA-256 (gesaneerde publicatie):** `05eb01ed81af1a753c32a2d1a78a6ce545ac4640606923ba5f85a438f24c7c02`
+**SHA-256 (gesaneerde publicatie):** `a5c211e0e4293ca35607f5d90d54de38ebaed1bd4c5da65eebf0dcf23c27e2b1`
 
 ![M04-EV-101 — OT firewallinterface en eerste regels](<Screenshot 2026-11-08 010333.png>)
 
@@ -45,7 +45,7 @@
 **Onderwerp:** OT firewallinterface en eerste regels  
 **Beschrijving:** pfSense OT/LAB/LAN interfaces en een reeks eerste firewallconfiguraties rond em3 / geïsoleerd OT.  
 **Bewijsgrens:** Lege OT-regellijst en nog niet opgeslagen regels zijn expliciete tussenstappen.  
-**SHA-256 (gesaneerde publicatie):** `a191c8dab7f021e587cf5d2d72db7ae14200577a7885ea8db692443c890a81a0`
+**SHA-256 (gesaneerde publicatie):** `49b1c4d55eb394dd69f18e1c1a7cbfc997d48b3f9d4abc29f2c8f5088ca53b34`
 
 ![M04-EV-102 — OT firewallinterface en eerste regels](<Screenshot 2026-11-08 135156.png>)
 
@@ -56,7 +56,7 @@
 **Onderwerp:** OT firewallinterface en eerste regels  
 **Beschrijving:** pfSense OT/LAB/LAN interfaces en een reeks eerste firewallconfiguraties rond em3 / geïsoleerd OT.  
 **Bewijsgrens:** Lege OT-regellijst en nog niet opgeslagen regels zijn expliciete tussenstappen.  
-**SHA-256 (gesaneerde publicatie):** `1c62453b2103182d15984e08fc2299365ab0b2a21d952927d7a5897c1a9516af`
+**SHA-256 (gesaneerde publicatie):** `e812544d4ec4ad1c31f0daf5197c101cb90be63a209c77e798196ce43bba2731`
 
 ![M04-EV-103 — OT firewallinterface en eerste regels](<Screenshot 2026-11-08 135238.png>)
 
@@ -67,7 +67,7 @@
 **Onderwerp:** OT firewallinterface en eerste regels  
 **Beschrijving:** pfSense OT/LAB/LAN interfaces en een reeks eerste firewallconfiguraties rond em3 / geïsoleerd OT.  
 **Bewijsgrens:** Lege OT-regellijst en nog niet opgeslagen regels zijn expliciete tussenstappen.  
-**SHA-256 (gesaneerde publicatie):** `28044b94d6f5b410e793f45a513ee94f01e836b3f4dac21d402f03576ff9a830`
+**SHA-256 (gesaneerde publicatie):** `e72fdd698af2eee06c695423e33f2808ecc8c7a8047d801db870fe6a5f172482`
 
 ![M04-EV-104 — OT firewallinterface en eerste regels](<Screenshot 2026-11-08 145821.png>)
 
@@ -78,7 +78,7 @@
 **Onderwerp:** OT firewallinterface en eerste regels  
 **Beschrijving:** pfSense OT/LAB/LAN interfaces en een reeks eerste firewallconfiguraties rond em3 / geïsoleerd OT.  
 **Bewijsgrens:** Lege OT-regellijst en nog niet opgeslagen regels zijn expliciete tussenstappen.  
-**SHA-256 (gesaneerde publicatie):** `ccc664e414c6fa10bbd9ea50dc09294bfd3d88d9a2f3b71525b3a1d72ee5d5c6`
+**SHA-256 (gesaneerde publicatie):** `ba1b45ffb2fa42f0112dd917d2064ddba5b263fa48f41bdea7665b027b41822b`
 
 ![M04-EV-105 — OT firewallinterface en eerste regels](<Screenshot 2026-11-08 145918.png>)
 
@@ -89,7 +89,7 @@
 **Onderwerp:** OT firewallinterface en eerste regels  
 **Beschrijving:** pfSense OT/LAB/LAN interfaces en een reeks eerste firewallconfiguraties rond em3 / geïsoleerd OT.  
 **Bewijsgrens:** Lege OT-regellijst en nog niet opgeslagen regels zijn expliciete tussenstappen.  
-**SHA-256 (gesaneerde publicatie):** `d5a66258db01478101ac5c04e7550118aee4bcda6ea29f36acf14ae5a8d94dc7`
+**SHA-256 (gesaneerde publicatie):** `1a48c2528aac8d286337161bc2df0ff9eb03454e1001bae541747565e85535e2`
 
 ![M04-EV-106 — OT firewallinterface en eerste regels](<Screenshot 2026-11-08 164008.png>)
 
@@ -100,7 +100,7 @@
 **Onderwerp:** OT firewallinterface en eerste regels  
 **Beschrijving:** pfSense OT/LAB/LAN interfaces en een reeks eerste firewallconfiguraties rond em3 / geïsoleerd OT.  
 **Bewijsgrens:** Lege OT-regellijst en nog niet opgeslagen regels zijn expliciete tussenstappen.  
-**SHA-256 (gesaneerde publicatie):** `55b57bd78f04a98797a03897c129e5428b7ec2862aea2d6c793d8b5b6a484ba3`
+**SHA-256 (gesaneerde publicatie):** `d775b0afc1a7bf7a99e1787c8ce4c2601ca5f2c76f38aac0097a9d6428ed8afb`
 
 ![M04-EV-107 — OT firewallinterface en eerste regels](<Screenshot 2026-11-08 174400.png>)
 
@@ -111,7 +111,7 @@
 **Onderwerp:** OT firewallinterface en eerste regels  
 **Beschrijving:** pfSense OT/LAB/LAN interfaces en een reeks eerste firewallconfiguraties rond em3 / geïsoleerd OT.  
 **Bewijsgrens:** Lege OT-regellijst en nog niet opgeslagen regels zijn expliciete tussenstappen.  
-**SHA-256 (gesaneerde publicatie):** `8d540952bf4da0c9ee7c7673c0e9b09c8cefda4c2b7dcf8a304c524fe66ce22c`
+**SHA-256 (gesaneerde publicatie):** `0532b663c9c6ea93f1b224e65d5f500754df7599684bf60b8aad83e2f16db436`
 
 ![M04-EV-108 — OT firewallinterface en eerste regels](<Screenshot 2026-11-08 174833.png>)
 
@@ -122,7 +122,7 @@
 **Onderwerp:** OT firewallinterface en eerste regels  
 **Beschrijving:** pfSense OT/LAB/LAN interfaces en een reeks eerste firewallconfiguraties rond em3 / geïsoleerd OT.  
 **Bewijsgrens:** Lege OT-regellijst en nog niet opgeslagen regels zijn expliciete tussenstappen.  
-**SHA-256 (gesaneerde publicatie):** `e6731848aada960d7c19dc1a5744959b88a89cf3cded625654708bbd01852560`
+**SHA-256 (gesaneerde publicatie):** `5bb89752181257fbef80e19a3f576f6e1c49acb5c62865f663f107f37baa1d96`
 
 ![M04-EV-109 — OT firewallinterface en eerste regels](<Screenshot 2026-11-08 175015.png>)
 

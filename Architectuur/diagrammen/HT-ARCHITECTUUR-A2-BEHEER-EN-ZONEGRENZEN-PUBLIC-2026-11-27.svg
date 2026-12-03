@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1800" viewBox="0 0 1000 1800" role="img" aria-labelledby="t d">
 <title id="t">Hybrid-Theory — Diagram A2: beheerpaden en OT-zonegrens (stand 27 november 2026)</title>
-<desc id="d">Deel 2 van 3 van diagram A. Per verkeersstroom: bron, controlepunt op pfSense, doel en de gescopeerde teststatus van 20, 21 en 27 november (F09–F24, AC05-P2). Beheer naar OT alleen via bronbeperkte LAN-forwards op TCP/8080 en TCP/1881; geen directe labhost→OT-route; directe beheer-VM→PLC01-probes (F13–F15) geblokkeerd, scoped PASS, formeel PENDING; LAB→OT en OT→beheer/pfSense/HTTP geblokkeerd; DNS/NTP DESIGN-CONFIRM; IPv6 NO-ROUTE-VERIFIED; WAN→OT scoped PASS · TCP/502 en TCP/8080; WAN-SIM-adapter van de beheer-VM als tijdelijke testbron; HMI→SIEM alleen TCP/1514 (scoped PASS), TCP/1515, 443 en 55000 geblokkeerd. Geen werkelijke adressen, geen testbewijs.</desc>
+<desc id="d">Deel 2 van 3 van diagram A. Per verkeersstroom: bron, controlepunt op pfSense, doel en de gescopeerde teststatus van 20, 21 en 27 november (F09–F24, AC05-P2). Beheer naar OT alleen via bronbeperkte LAN-forwards op TCP/8080 en TCP/1881; geen directe labhost→OT-route; directe beheer-VM→PLC01-probes (F13–F15) geblokkeerd, scoped PASS, formeel PENDING; LAB→OT en OT→beheer/pfSense/HTTP geblokkeerd; DNS/NTP DESIGN-CONFIRM; IPv6 NO-ROUTE-VERIFIED; WAN→OT scoped PASS · TCP/502 en TCP/8080; WAN-SIM-adapter van de beheer-VM als tijdelijke testbron; HMI→SIEM alleen TCP/1514 (scoped PASS), TCP/1515, 443 en 55000 geblokkeerd. Synthetische adressen (10.84.0.0/16), geen werkelijke adressen, geen testbewijs.</desc>
 <defs>
 <marker id="ah-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3fb950"/></marker>
 <marker id="ah-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#f85149"/></marker>
@@ -10,7 +10,7 @@
 <rect x="0" y="0" width="1000" height="1800" rx="0" fill="#0d1117" stroke="none" stroke-width="0"/>
 <g id="kop">
 <text x="24" y="44" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#e6edf3" text-anchor="start">Hybrid-Theory  |  Diagram A2 — Beheerpaden en OT-zonegrens</text>
-<text x="24" y="70" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#9da7b4" text-anchor="start">Stand 27 november 2026 · bronpeildatum 30 november · officiële aliassen in plaats van adressen · illustratie, geen testbewijs</text>
+<text x="24" y="70" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#9da7b4" text-anchor="start">Stand 27 november 2026 · bronpeildatum 30 november · synthetische adressen (10.84.0.0/16) en officiële aliassen · illustratie, geen testbewijs</text>
 <rect x="24" y="84" width="184.74999999999994" height="22" rx="11" fill="#0d1117" stroke="#d29922" stroke-width="1"/>
 <text x="116.4" y="99.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#d29922" text-anchor="middle">M04-CORE IN PROGRESS</text>
 <rect x="216.74999999999994" y="84" width="171.24999999999994" height="22" rx="11" fill="#0d1117" stroke="#d29922" stroke-width="1"/>
@@ -25,11 +25,11 @@
 <g id="baan-1">
 <rect x="20" y="220" width="220" height="56" rx="7" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
 <text x="32" y="242" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#e6edf3" text-anchor="start">Beheerbron</text>
-<text x="32" y="264" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13" font-weight="400" fill="#79c0ff" text-anchor="start">MGMT_CLIENT_IP</text>
+<text x="32" y="264" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13" font-weight="400" fill="#79c0ff" text-anchor="start">10.84.30.1</text>
 <rect x="720" y="220" width="260" height="56" rx="7" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
 <text x="732" y="242" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#e6edf3" text-anchor="start">OpenPLC-web op PLC01</text>
 <text x="732" y="264" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#9da7b4" text-anchor="start">via</text>
-<text x="760" y="264" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13" font-weight="400" fill="#79c0ff" text-anchor="start">PFSENSE_MGMT_IP</text>
+<text x="760" y="264" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13" font-weight="400" fill="#79c0ff" text-anchor="start">10.84.30.5</text>
 <rect x="444" y="233" width="100" height="30" rx="6" fill="#161b22" stroke="#58a6ff" stroke-width="1"/>
 <text x="494.0" y="253" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#e6edf3" text-anchor="middle">pfSense LAN</text>
 <path d="M240 248 L444 248" fill="none" stroke="#3fb950" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -41,11 +41,11 @@
 <path d="M20 312 L980 312" fill="none" stroke="#30363d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="20" y="324" width="220" height="56" rx="7" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
 <text x="32" y="346" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#e6edf3" text-anchor="start">Beheerbron</text>
-<text x="32" y="368" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13" font-weight="400" fill="#79c0ff" text-anchor="start">MGMT_CLIENT_IP</text>
+<text x="32" y="368" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13" font-weight="400" fill="#79c0ff" text-anchor="start">10.84.30.1</text>
 <rect x="720" y="324" width="260" height="56" rx="7" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
 <text x="732" y="346" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#e6edf3" text-anchor="start">FUXA-web op FUXA01</text>
 <text x="732" y="368" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#9da7b4" text-anchor="start">via</text>
-<text x="760" y="368" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13" font-weight="400" fill="#79c0ff" text-anchor="start">PFSENSE_MGMT_IP</text>
+<text x="760" y="368" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13" font-weight="400" fill="#79c0ff" text-anchor="start">10.84.30.5</text>
 <rect x="444" y="337" width="100" height="30" rx="6" fill="#161b22" stroke="#58a6ff" stroke-width="1"/>
 <text x="494.0" y="357" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#e6edf3" text-anchor="middle">pfSense LAN</text>
 <path d="M240 352 L444 352" fill="none" stroke="#3fb950" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -57,10 +57,10 @@
 <path d="M20 416 L980 416" fill="none" stroke="#30363d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="20" y="428" width="220" height="56" rx="7" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
 <text x="32" y="450" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#e6edf3" text-anchor="start">Ubuntu-beheer-VM</text>
-<text x="32" y="472" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13" font-weight="400" fill="#79c0ff" text-anchor="start">MGMT_NET_IP</text>
+<text x="32" y="472" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13" font-weight="400" fill="#79c0ff" text-anchor="start">10.84.30.16/24</text>
 <rect x="720" y="428" width="260" height="56" rx="7" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
 <text x="732" y="450" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#e6edf3" text-anchor="start">PLC01 direct</text>
-<text x="732" y="472" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13" font-weight="400" fill="#79c0ff" text-anchor="start">PLC01_OT_IP</text>
+<text x="732" y="472" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13" font-weight="400" fill="#79c0ff" text-anchor="start">10.84.70.13/24</text>
 <rect x="444" y="441" width="100" height="30" rx="6" fill="#161b22" stroke="#58a6ff" stroke-width="1"/>
 <text x="494.0" y="461" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#e6edf3" text-anchor="middle">pfSense LAN</text>
 <path d="M240 456 L438 456" fill="none" stroke="#f85149" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -72,10 +72,10 @@
 <path d="M20 520 L980 520" fill="none" stroke="#30363d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="20" y="532" width="220" height="56" rx="7" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
 <text x="32" y="554" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#e6edf3" text-anchor="start">CLIENT01 (LAB)</text>
-<text x="32" y="576" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13" font-weight="400" fill="#79c0ff" text-anchor="start">CLIENT01_DHCP_IP</text>
+<text x="32" y="576" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13" font-weight="400" fill="#79c0ff" text-anchor="start">10.84.40.120</text>
 <rect x="720" y="532" width="260" height="56" rx="7" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
 <text x="732" y="554" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#e6edf3" text-anchor="start">PLC01</text>
-<text x="732" y="576" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13" font-weight="400" fill="#79c0ff" text-anchor="start">PLC01_OT_IP</text>
+<text x="732" y="576" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13" font-weight="400" fill="#79c0ff" text-anchor="start">10.84.70.13/24</text>
 <rect x="444" y="545" width="100" height="30" rx="6" fill="#161b22" stroke="#58a6ff" stroke-width="1"/>
 <text x="494.0" y="565" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#e6edf3" text-anchor="middle">pfSense LAB</text>
 <path d="M240 560 L438 560" fill="none" stroke="#f85149" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -87,7 +87,7 @@
 <path d="M20 624 L980 624" fill="none" stroke="#30363d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="20" y="636" width="220" height="56" rx="7" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
 <text x="32" y="658" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#e6edf3" text-anchor="start">PLC01 / FUXA01 (OT)</text>
-<text x="32" y="680" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13" font-weight="400" fill="#79c0ff" text-anchor="start">PLC01_OT_IP · FUXA01_OT_IP</text>
+<text x="32" y="680" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13" font-weight="400" fill="#79c0ff" text-anchor="start">10.84.70.13/24 · 10.84.70.24/24</text>
 <rect x="720" y="636" width="260" height="56" rx="7" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
 <text x="732" y="658" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#e6edf3" text-anchor="start">Beheerhost, pfSense-beheer</text>
 <text x="732" y="680" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#9da7b4" text-anchor="start">en pfSense-SSH</text>
@@ -102,7 +102,7 @@
 <path d="M20 728 L980 728" fill="none" stroke="#30363d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="20" y="740" width="220" height="56" rx="7" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
 <text x="32" y="762" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#e6edf3" text-anchor="start">PLC01 (OT)</text>
-<text x="32" y="784" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13" font-weight="400" fill="#79c0ff" text-anchor="start">PLC01_OT_IP</text>
+<text x="32" y="784" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13" font-weight="400" fill="#79c0ff" text-anchor="start">10.84.70.13/24</text>
 <rect x="720" y="740" width="260" height="56" rx="7" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
 <text x="732" y="762" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#e6edf3" text-anchor="start">Externe HTTP-bestemming</text>
 <text x="732" y="784" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#9da7b4" text-anchor="start">via WAN</text>
@@ -117,7 +117,7 @@
 <path d="M20 832 L980 832" fill="none" stroke="#30363d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="20" y="844" width="220" height="56" rx="7" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
 <text x="32" y="866" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#e6edf3" text-anchor="start">PLC01 / FUXA01 (OT)</text>
-<text x="32" y="888" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13" font-weight="400" fill="#79c0ff" text-anchor="start">PLC01_OT_IP · FUXA01_OT_IP</text>
+<text x="32" y="888" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13" font-weight="400" fill="#79c0ff" text-anchor="start">10.84.70.13/24 · 10.84.70.24/24</text>
 <rect x="720" y="844" width="260" height="56" rx="7" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
 <text x="732" y="866" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#e6edf3" text-anchor="start">Externe DNS en NTP</text>
 <text x="732" y="888" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#9da7b4" text-anchor="start">via WAN</text>
@@ -146,10 +146,10 @@
 <path d="M20 1040 L980 1040" fill="none" stroke="#30363d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="20" y="1052" width="220" height="56" rx="7" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
 <text x="32" y="1074" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#e6edf3" text-anchor="start">Beheer-VM (WAN-SIM)</text>
-<text x="32" y="1096" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13" font-weight="400" fill="#79c0ff" text-anchor="start">NET_02_IP</text>
+<text x="32" y="1096" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13" font-weight="400" fill="#79c0ff" text-anchor="start">10.84.20.140/24</text>
 <rect x="720" y="1052" width="260" height="56" rx="7" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
 <text x="732" y="1074" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#e6edf3" text-anchor="start">PLC01 (OT)</text>
-<text x="732" y="1096" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13" font-weight="400" fill="#79c0ff" text-anchor="start">PLC01_OT_IP</text>
+<text x="732" y="1096" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13" font-weight="400" fill="#79c0ff" text-anchor="start">10.84.70.13/24</text>
 <rect x="444" y="1065" width="100" height="30" rx="6" fill="#161b22" stroke="#58a6ff" stroke-width="1"/>
 <text x="494.0" y="1085" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#e6edf3" text-anchor="middle">pfSense WAN</text>
 <path d="M240 1080 L438 1080" fill="none" stroke="#f85149" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -161,10 +161,10 @@
 <path d="M20 1144 L980 1144" fill="none" stroke="#30363d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="20" y="1156" width="220" height="56" rx="7" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
 <text x="32" y="1178" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#e6edf3" text-anchor="start">FUXA01 (OT, HMI)</text>
-<text x="32" y="1200" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13" font-weight="400" fill="#79c0ff" text-anchor="start">FUXA01_OT_IP</text>
+<text x="32" y="1200" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13" font-weight="400" fill="#79c0ff" text-anchor="start">10.84.70.24/24</text>
 <rect x="720" y="1156" width="260" height="56" rx="7" fill="#0d1117" stroke="#3fb950" stroke-width="1"/>
 <text x="732" y="1178" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#e6edf3" text-anchor="start">Wazuh SIEM (LAB)</text>
-<text x="732" y="1200" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13" font-weight="400" fill="#79c0ff" text-anchor="start">WAZUH_CURRENT_IP</text>
+<text x="732" y="1200" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13" font-weight="400" fill="#79c0ff" text-anchor="start">10.84.40.26/24</text>
 <rect x="444" y="1169" width="100" height="30" rx="6" fill="#161b22" stroke="#58a6ff" stroke-width="1"/>
 <text x="494" y="1189" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#e6edf3" text-anchor="middle">pfSense OT</text>
 <path d="M240 1184 L444 1184" fill="none" stroke="#3fb950" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -176,7 +176,7 @@
 <path d="M20 1248 L980 1248" fill="none" stroke="#30363d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="20" y="1260" width="220" height="56" rx="7" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
 <text x="32" y="1282" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#e6edf3" text-anchor="start">FUXA01 (OT, HMI)</text>
-<text x="32" y="1304" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13" font-weight="400" fill="#79c0ff" text-anchor="start">FUXA01_OT_IP</text>
+<text x="32" y="1304" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13" font-weight="400" fill="#79c0ff" text-anchor="start">10.84.70.24/24</text>
 <rect x="720" y="1260" width="260" height="56" rx="7" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
 <text x="732" y="1282" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#e6edf3" text-anchor="start">Wazuh SIEM (LAB)</text>
 <text x="732" y="1304" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#9da7b4" text-anchor="start">registratie, dashboard, API</text>

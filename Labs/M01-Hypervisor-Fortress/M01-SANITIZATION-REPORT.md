@@ -88,3 +88,9 @@ Er is **geen** M01-screenshot volledig uitgesloten.
 - **Observatie voor de eigenaar (geen wijziging aangebracht).** Beeld #057 toont naast de mislukte `.crdownload`-poging ook een **geslaagde** `Get-FileHash`-berekening op het voltooide `wazuh-4.14.9.ova`-bestand. De GAP-analyse zegt dat die hash ontbreekt. De hashwaarde is in de publieke versie gemaskeerd. Inhoudelijke herbeoordeling ligt bij de eigenaar.
 - **Interpretatie.** De publicatie verandert geen controlstatus. HV-01, HV-03 en HV-04 (gedeeltelijk) blijven onbewezen of PENDING; er is geen volledige M01-PASS.
 - **Publicatiegate.** Deze migratie staat op een aparte branch met een pull request. **Niet automatisch mergen.**
+
+## Curatie en hersanering, 3 december 2026
+
+- 26 routinematige wizard- en hardwarestappen zijn uit publicatie gehaald. Ze voegen niets toe aan de VMware-inventarisaties in [`Labs/VMware/`](../VMware/README.md). Tien beelden die byte-identiek in M04 staan, zijn vervangen door een verwijzing naar die M04-kopie. De 82 indexregels en hun technische beschrijvingen blijven staan. Er zijn 46 PNG's gepubliceerd.
+- Alle gepubliceerde beelden zijn opnieuw afgeleid van de vorige publieke versie: een RGB-PNG zonder metadata, met onderaan een zichtbare strook *SANITIZED EVIDENCE* die geen technische inhoud bedekt. `MANIFEST_SHA256.txt` bevat de nieuwe hashes.
+- Er is geen controlstatus gewijzigd.

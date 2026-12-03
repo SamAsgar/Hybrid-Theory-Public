@@ -12,7 +12,7 @@
 **Onderwerp:** VMnet en interfaceconfiguratie corrigeren  
 **Beschrijving:** VMware adapterinstellingen, IP/routes en pfSense shell-uitvoer bij beheerclient-/segmentatieproblemen.  
 **Bewijsgrens:** Screenshot toont een momentopname; uitvoering en resultaat afzonderlijk verifiëren.  
-**SHA-256 (gesaneerde publicatie):** `32fe99c6f996f9a2fe54cd74f5acc395d7c6f27b8289c67efc668f909ded9f48`
+**SHA-256 (gesaneerde publicatie):** `2286040dce30322e7d5d4e6cee92759c9c86027a8a8ff0077813fcf12943189a`
 
 ![M04-EV-146 — VMnet en interfaceconfiguratie corrigeren](<Screenshot 2026-11-08 231027.png>)
 
@@ -23,7 +23,7 @@
 **Onderwerp:** VMnet en interfaceconfiguratie corrigeren  
 **Beschrijving:** VMware adapterinstellingen, IP/routes en pfSense shell-uitvoer bij beheerclient-/segmentatieproblemen.  
 **Bewijsgrens:** Screenshot toont een momentopname; uitvoering en resultaat afzonderlijk verifiëren.  
-**SHA-256 (gesaneerde publicatie):** `63fe09951ccbdd8b00b1e3f0b6250d3b43819173460ca91d2d494f85c2ae2ae8`
+**SHA-256 (gesaneerde publicatie):** `d8c3d53d027c1310bbf648ecabf09a3a8b3fb04114ddf41c1a60a0dbd17ba807`
 
 ![M04-EV-147 — VMnet en interfaceconfiguratie corrigeren](<Screenshot 2026-11-08 231110.png>)
 
@@ -34,7 +34,7 @@
 **Onderwerp:** VMnet en interfaceconfiguratie corrigeren  
 **Beschrijving:** VMware adapterinstellingen, IP/routes en pfSense shell-uitvoer bij beheerclient-/segmentatieproblemen.  
 **Bewijsgrens:** Screenshot toont een momentopname; uitvoering en resultaat afzonderlijk verifiëren.  
-**SHA-256 (gesaneerde publicatie):** `2c9d9e7e09ce88618238ceaf86f55e43e70b455c2de9be561d02e53d6fe89fd0`
+**SHA-256 (gesaneerde publicatie):** `382f521b8f2fdec92a3421c9d5a96892dc7c396b3ba401363890969b37665ee9`
 
 ![M04-EV-148 — VMnet en interfaceconfiguratie corrigeren](<Screenshot 2026-11-08 231422.png>)
 
@@ -45,7 +45,7 @@
 **Onderwerp:** VMnet en interfaceconfiguratie corrigeren  
 **Beschrijving:** VMware adapterinstellingen, IP/routes en pfSense shell-uitvoer bij beheerclient-/segmentatieproblemen.  
 **Bewijsgrens:** Screenshot toont een momentopname; uitvoering en resultaat afzonderlijk verifiëren.  
-**SHA-256 (gesaneerde publicatie):** `10836a52eaeb71d52653a82e9f182971a5b38253a7932a106999c296dea531f4`
+**SHA-256 (gesaneerde publicatie):** `f2d69f72e4c91e13123372115475d629373dff3a5cf1a053c0a5a74bef52cd0a`
 
 ![M04-EV-149 — VMnet en interfaceconfiguratie corrigeren](<Screenshot 2026-11-08 231508.png>)
 
@@ -56,7 +56,7 @@
 **Onderwerp:** VMnet en interfaceconfiguratie corrigeren  
 **Beschrijving:** VMware adapterinstellingen, IP/routes en pfSense shell-uitvoer bij beheerclient-/segmentatieproblemen.  
 **Bewijsgrens:** Screenshot toont een momentopname; uitvoering en resultaat afzonderlijk verifiëren.  
-**SHA-256 (gesaneerde publicatie):** `f9de2f9ec5aef0ad840b8714910679b4b4365fcc5b93fd6a889587b505c0c43b`
+**SHA-256 (gesaneerde publicatie):** `4a186cfaf41595d06a089acecbcb833a53e338cf56a9949d80f9aff2adbf8c91`
 
 ![M04-EV-150 — VMnet en interfaceconfiguratie corrigeren](<Screenshot 2026-11-08 232252.png>)
 
@@ -67,7 +67,7 @@
 **Onderwerp:** VMnet en interfaceconfiguratie corrigeren  
 **Beschrijving:** VMware adapterinstellingen, IP/routes en pfSense shell-uitvoer bij beheerclient-/segmentatieproblemen.  
 **Bewijsgrens:** Screenshot toont een momentopname; uitvoering en resultaat afzonderlijk verifiëren.  
-**SHA-256 (gesaneerde publicatie):** `760a58d659cc92de141c208599a365d4ee9a092b72c23f0beea540555f495277`
+**SHA-256 (gesaneerde publicatie):** `8d8bc91b1ec64fa95efb05bf27d4109d1cc6fe9a28a3c25c3ce643f78e88599b`
 
 ![M04-EV-151 — VMnet en interfaceconfiguratie corrigeren](<Screenshot 2026-11-08 232549.png>)
 
@@ -78,7 +78,7 @@
 **Onderwerp:** VMnet en interfaceconfiguratie corrigeren  
 **Beschrijving:** VMware adapterinstellingen, IP/routes en pfSense shell-uitvoer bij beheerclient-/segmentatieproblemen.  
 **Bewijsgrens:** Screenshot toont een momentopname; uitvoering en resultaat afzonderlijk verifiëren.  
-**SHA-256 (gesaneerde publicatie):** `8a6cb4f2d567942a26f7939d526d602ba7fcfcb3411c7b99a92b3ac6e8ec4f05`
+**SHA-256 (gesaneerde publicatie):** `e2794a7367a67dbefbf31ecbdc04f16c19764826416118152e4aa9ec40b96667`
 
 ![M04-EV-152 — VMnet en interfaceconfiguratie corrigeren](<Screenshot 2026-11-08 232928.png>)
 
@@ -89,7 +89,7 @@
 **Onderwerp:** VMnet en interfaceconfiguratie corrigeren  
 **Beschrijving:** VMware adapterinstellingen, IP/routes en pfSense shell-uitvoer bij beheerclient-/segmentatieproblemen.  
 **Bewijsgrens:** Screenshot toont een momentopname; uitvoering en resultaat afzonderlijk verifiëren.  
-**SHA-256 (gesaneerde publicatie):** `329cc576b5d81547ae50940903225025c2122b36c066ca8cba492c1d6e6a48db`
+**SHA-256 (gesaneerde publicatie):** `904379aa270ff1382a2bf0e3e76f04288156a1e1198abc5b824f6836eda1bda8`
 
 ![M04-EV-153 — VMnet en interfaceconfiguratie corrigeren](<Screenshot 2026-11-08 233147.png>)
 
@@ -100,7 +100,7 @@
 **Onderwerp:** VMnet en interfaceconfiguratie corrigeren  
 **Beschrijving:** VMware adapterinstellingen, IP/routes en pfSense shell-uitvoer bij beheerclient-/segmentatieproblemen.  
 **Bewijsgrens:** Screenshot toont een momentopname; uitvoering en resultaat afzonderlijk verifiëren.  
-**SHA-256 (gesaneerde publicatie):** `42c022c3a8fd3de85b680b7d1134e210995fb1bcdfdd2342cae8b96a5fef1184`
+**SHA-256 (gesaneerde publicatie):** `082b73163f5c8590d637f56f06ea1f71282524d2d1e04edee8b39768db5e58a3`
 
 ![M04-EV-154 — VMnet en interfaceconfiguratie corrigeren](<Screenshot 2026-11-08 235032.png>)
 
@@ -111,7 +111,7 @@
 **Onderwerp:** VMnet en interfaceconfiguratie corrigeren  
 **Beschrijving:** VMware adapterinstellingen, IP/routes en pfSense shell-uitvoer bij beheerclient-/segmentatieproblemen.  
 **Bewijsgrens:** Screenshot toont een momentopname; uitvoering en resultaat afzonderlijk verifiëren.  
-**SHA-256 (gesaneerde publicatie):** `10fae55b7a4bd1ce4a7bc7b0c885598b5eaa2d0117140b4928329654392eca8e`
+**SHA-256 (gesaneerde publicatie):** `14d03e9948f4374666eea5bacf3d0106755ef10170ba2bbe6059d16636a89d3c`
 
 ![M04-EV-155 — VMnet en interfaceconfiguratie corrigeren](<Screenshot 2026-11-08 235239.png>)
 
@@ -122,7 +122,7 @@
 **Onderwerp:** VMnet en interfaceconfiguratie corrigeren  
 **Beschrijving:** VMware adapterinstellingen, IP/routes en pfSense shell-uitvoer bij beheerclient-/segmentatieproblemen.  
 **Bewijsgrens:** Screenshot toont een momentopname; uitvoering en resultaat afzonderlijk verifiëren.  
-**SHA-256 (gesaneerde publicatie):** `4670febcb77301d61d4f535277f6d487988169ab6db8dd2bf61b2d45455e1fc7`
+**SHA-256 (gesaneerde publicatie):** `47903627461a471a9a44b6e447c285894a7c718805ed7c74cbf264415dc570b0`
 
 ![M04-EV-156 — VMnet en interfaceconfiguratie corrigeren](<Screenshot 2026-11-08 235502.png>)
 

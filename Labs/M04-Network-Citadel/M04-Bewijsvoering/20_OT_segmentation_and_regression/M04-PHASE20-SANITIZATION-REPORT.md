@@ -21,3 +21,7 @@ De sanering is zo doelgericht mogelijk, maar kleine, afgesneden of slecht herken
 ## Nacontrole van 27 november
 
 In beelden 016, 040, 044 en 049 zijn aanvullende netwerkgegevens afgeschermd. De terminalweergave in 044 is geheel afgeschermd. De bewijsbeschrijvingen en de oorspronkelijke testscope blijven beschikbaar. De registers bevatten de hashes van de bijgewerkte publieke afbeeldingen. Eerdere versies zijn via Git bereikbaar.
+
+## Hersanering van 3 december 2026
+
+Een nieuwe controle van de gerenderde beelden vond nog leesbare labidentificatoren in twaalf beelden: browsertabbladen en adresbalken (005 t/m 010 en 015), een LAN-regelrij (017), bronvelden in firewalllogs (027 en 029) en uitgeschakelde regelrijen (043 en 046). Deze velden zijn nu onomkeerbaar overschreven met de bestaande aliassen (`PFSENSE_MGMT_IP`, `PFSENSE_HOSTNAME`, `MGMT_CLIENT_IP`, `FUXA01_OT_IP`, `PLC01_OT_IP`, `CLIENT01_DHCP_IP`, `PFSENSE_OT_IP`). Poorten, paden, tijdstippen en regelcontext zijn behouden. De byte-identieke dubbelingen 042 en 054 zijn uit publicatie gehaald. Alle beelden dragen onderaan het label *SANITIZED EVIDENCE*. Eerdere publieke versies blijven in de Git-historie staan.

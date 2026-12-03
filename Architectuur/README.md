@@ -1,12 +1,12 @@
 # Architectuur | Hybrid-Theory
 
-**Bijgewerkt:** 27 november 2026 (diagrammen) · **Bron:** private architectuur en M04-testmatrix (stand 27 november; diagram A van 15, 20 en 21 november als momentopname bewaard; ontwerp diagram B: 5 november) · **Weergave:** gesaneerd, met officiële aliassen.
+**Bijgewerkt:** 3 december 2026 (synthetische adressen, HT-025); diagrammen stand 27 november 2026 · **Bron:** private architectuur en M04-testmatrix (stand 27 november; diagram A van 15, 20 en 21 november als momentopname bewaard; ontwerp diagram B: 5 november) · **Weergave:** gesaneerd, met synthetische adressen en officiële aliassen.
 
-Deze map beschrijft de netwerkarchitectuur van het Hybrid-Theory-lab in twee lagen: wat er nu staat (diagram A) en waar het ontwerp naartoe gaat (diagram B). Adressen zijn vervangen door **vaste, officiële aliassen** zoals `PLC01_OT_IP`. Dezelfde alias verwijst overal naar hetzelfde adres; de werkelijke waarden en de vertaaltabel blijven privé.
+Deze map beschrijft de netwerkarchitectuur van het Hybrid-Theory-lab in twee lagen: wat er nu staat (diagram A) en waar het ontwerp naartoe gaat (diagram B). Adressen worden getoond als **synthetische adressen** uit het documentaire blok `10.84.0.0/16`, met de **officiële alias** als aanvullende naam, bijvoorbeeld `10.84.70.13/24` (`PLC01_OT_IP`). Synthetische adressen zijn geen werkelijke labwaarden en worden in geen enkel labsysteem gebruikt. Prefixen, subnetrelaties, gateways, DHCP-, NAT- en firewallrelaties, poorten en testuitkomsten zijn behouden. De werkelijke waarden en de vertaling blijven privé. Gesaneerde schermafbeeldingen tonen alleen aliassen of maskers, nooit synthetische adressen. Zie het [synthetische adresplan](#12-synthetisch-adresplan-sna).
 
 ## 0. In één oogopslag — eenvoudige topologie
 
-Een vereenvoudigd overzicht voor wie snel wil zien hoe het lab is opgebouwd: één labhost, pfSense als centrale firewall en de zones MGMT, LAB en OT, plus het losstaande GNS3-testnet. Het diagram toont officiële aliassen, geen werkelijke adressen; voor details en teststatus zie diagram A1–A3 hieronder.
+Een vereenvoudigd overzicht voor wie snel wil zien hoe het lab is opgebouwd: één labhost, pfSense als centrale firewall en de zones MGMT, LAB en OT, plus het losstaande GNS3-testnet. Het diagram toont synthetische adressen, geen werkelijke adressen; voor details en teststatus zie diagram A1–A3 hieronder.
 
 ![Hybrid-Theory — eenvoudige netwerktopologie: labhost, pfSense, zones MGMT, LAB en OT en het losstaande GNS3-testnet, stand 27 november 2026](diagrammen/HT-TOPOLOGIE-EENVOUDIG-PUBLIC-2026-11-27.svg)
 
@@ -14,11 +14,11 @@ Een vereenvoudigd overzicht voor wie snel wil zien hoe het lab is opgebouwd: é�
 
 ## 1. Diagram A — huidige geïmplementeerde architectuur (27 november 2026)
 
-Diagram A bestaat uit drie delen, zodat de tekst op schermbreedte leesbaar blijft. Alle drie zijn **architectuurillustraties**, geen testbewijs en geen live-meting, en bevatten geen werkelijke adressen.
+Diagram A bestaat uit drie delen, zodat de tekst op schermbreedte leesbaar blijft. Alle drie zijn **architectuurillustraties**, geen testbewijs en geen live-meting. Ze tonen synthetische adressen, geen werkelijke adressen.
 
 **A1 · Topologie en zones:** thuisnetwerk, labhost, pfSense-interfaces en de componenten per zone.
 
-![Hybrid-Theory — diagram A1: topologie en zones met officiële aliassen, stand 27 november 2026](diagrammen/HT-ARCHITECTUUR-A1-TOPOLOGIE-PUBLIC-2026-11-27.svg)
+![Hybrid-Theory — diagram A1: topologie en zones met synthetische adressen en officiële aliassen, stand 27 november 2026](diagrammen/HT-ARCHITECTUUR-A1-TOPOLOGIE-PUBLIC-2026-11-27.svg)
 
 *Figuur 1a.* [SVG](diagrammen/HT-ARCHITECTUUR-A1-TOPOLOGIE-PUBLIC-2026-11-27.svg) · [PNG, hoge resolutie](diagrammen/HT-ARCHITECTUUR-A1-TOPOLOGIE-PUBLIC-2026-11-27.png)
 
@@ -49,35 +49,57 @@ De verkeersstromen met hun teststatus staan in [Netwerkontwerp §1.1](NETWERKONT
 
 ### 1.1 Componenten, zones en officiële aliassen
 
-| Component | Zone / netwerk | IP-alias | MAC-alias | Status |
-|---|---|---|---|---|
-| pfSense WAN | WAN-SIM (VMware NAT) | `PFSENSE_WAN_IP` | `PFSENSE_WAN_MAC` | **IMPLEMENTED** |
-| pfSense LAN / MGMT | MGMT (host-only) | `PFSENSE_MGMT_IP` | `PFSENSE_MGMT_MAC` | **IMPLEMENTED**; webbeheer PASS binnen scope |
-| pfSense LAB | LAB | `PFSENSE_LAB_GW_IP` | `PFSENSE_LAB_GW_MAC` | **IMPLEMENTED**; Kea DHCPv4 TESTED (1 nov.) |
-| pfSense OT | OT | `PFSENSE_OT_IP` | `PFSENSE_OT_MAC` | **IMPLEMENTED** (8 nov.); geen upstream-gateway; gelogde OT-ingressblokkades F16–F19 scoped PASS (20 nov.) |
-| PLC01 (OpenPLC) | OT | `PLC01_OT_IP` | `PLC01_OT_MAC` | **IMPLEMENTED**; runtime en Modbus TCP/502 TESTED (15 nov.); RUN-autostart na correctie TESTED / scoped PASS (19 nov.) |
-| FUXA01 (SCADA/HMI) | OT | `FUXA01_OT_IP` | `FUXA01_OT_MAC` | **IMPLEMENTED**; HMI en Modbus-verbinding TESTED (15 nov.); START→STOP met PLC-readback TESTED / scoped PASS (19 nov.) |
-| Windows Server 2025 (DC01) | LAB | `DC01_LAB_IP` | geen alias | AD DS/DNS TESTED (1 nov.); adres **TWIJFEL** |
-| Windows 11 (CLIENT01) | LAB | `CLIENT01_DHCP_IP` | geen alias | DHCP-lease; domeinclient TESTED (1 nov.); LAB-testbron F09–F12 (20 nov.), leasebinding open |
-| Ubuntu(-beheer-VM), LAB-interface | LAB | `LAB_NET_IP` (IPv6: `LAB_NET_IPV6_LL`) | `LAB_NET_MAC` (PENDING_CAPTURE) | bronalias bij de LAN-proef waargenomen, identiteits- en overlapreview open |
-| Ubuntu(-beheer-VM), beheerinterface | MGMT | `MGMT_NET_IP` (IPv6: `MGMT_NET_IPV6_LL`) | `MGMT_NET_MAC` (PENDING_CAPTURE) | Cockpit PASS (25 okt.); 21 nov. bereikt pfSense-beheer, testbron F13–F15; identiteitsreview **open** |
-| Ubuntu(-beheer-VM), WAN-SIM-interface | WAN-SIM | `NET_02_IP` (IPv6: `NET_02_IPV6_LL`) | `NET_02_MAC` (PENDING_CAPTURE) | tijdens de managementtests los; daarna tijdelijke F24-testbron die pfSense WAN bereikt; bronalias tijdens de proef bevestigd, adaptereindstand open |
-| Wazuh SIEM | LAB | `WAZUH_CURRENT_IP` | `WAZUH_LAB_MAC` | Vaste adresreservering en gerichte HMI→SIEM-verbinding getest op 27 november. Eén HMI-agent geregistreerd en offline geïnstalleerd, service inactief. [P3/P4-uitvoeringslog](../Projectlogboeken/2026-11-27-m04-ac05-p3-p4-offline-agentinstallatie.md). |
-| GNS3-VM, beheer | MGMT | `GNS3_MGMT_IP` | geen alias | beheer bereikbaar |
-| GNS3 VPCS PC1 / PC2 | GNS3-testnet (losstaand) | `GNS3_PC1_IP` / `GNS3_PC2_IP` | `GNS3_PC1_MAC` / `GNS3_PC2_MAC` | ARP/ICMP PASS binnen het testnet |
-| Beheerbron | MGMT | `MGMT_CLIENT_IP` | `MGMT_CLIENT_MAC` | identiteit nog te bevestigen |
-| VMware NAT, DNS-peer en tweede peer | WAN-SIM | `NET_02_DNS_IP` / `NET_02_PEER_02_IP` | `NET_02_DNS_MAC` / `NET_02_PEER_02_MAC` | functie tweede peer onbekend |
-| Fysieke labhost | thuisnetwerk | `LENOVO_HOST_IP` (PENDING_CAPTURE) | geen alias | — |
-| Thuisrouter | thuisnetwerk | `HOME_ROUTER_IP` (PENDING_CAPTURE) | geen alias | identiteit niet bevestigd |
-| Recoveryserver (M02) | thuisnetwerk | `RECOVERY_MACBOOK_IP` (PENDING_CAPTURE) | geen alias | **PLANNED** |
+| Component | Zone / netwerk | Synthetisch IPv4 (SNA) | IP-alias | MAC-alias | Status |
+|---|---|---|---|---|---|
+| pfSense WAN | WAN-SIM (VMware NAT) | `10.84.20.141` | `PFSENSE_WAN_IP` | `PFSENSE_WAN_MAC` | **IMPLEMENTED** |
+| pfSense LAN / MGMT | MGMT (host-only) | `10.84.30.5` | `PFSENSE_MGMT_IP` | `PFSENSE_MGMT_MAC` | **IMPLEMENTED**; webbeheer PASS binnen scope |
+| pfSense LAB | LAB | `10.84.40.1` | `PFSENSE_LAB_GW_IP` | `PFSENSE_LAB_GW_MAC` | **IMPLEMENTED**; Kea DHCPv4 TESTED (1 nov.) |
+| pfSense OT | OT | `10.84.70.1/24` | `PFSENSE_OT_IP` | `PFSENSE_OT_MAC` | **IMPLEMENTED** (8 nov.); geen upstream-gateway; gelogde OT-ingressblokkades F16–F19 scoped PASS (20 nov.) |
+| PLC01 (OpenPLC) | OT | `10.84.70.13/24` | `PLC01_OT_IP` | `PLC01_OT_MAC` | **IMPLEMENTED**; runtime en Modbus TCP/502 TESTED (15 nov.); RUN-autostart na correctie TESTED / scoped PASS (19 nov.) |
+| FUXA01 (SCADA/HMI) | OT | `10.84.70.24/24` | `FUXA01_OT_IP` | `FUXA01_OT_MAC` | **IMPLEMENTED**; HMI en Modbus-verbinding TESTED (15 nov.); START→STOP met PLC-readback TESTED / scoped PASS (19 nov.) |
+| Windows Server 2025 (DC01) | LAB | `10.84.40.14/24` | `DC01_LAB_IP` | geen alias | AD DS/DNS TESTED (1 nov.); adres **TWIJFEL** |
+| Windows 11 (CLIENT01) | LAB | `10.84.40.120` | `CLIENT01_DHCP_IP` | geen alias | DHCP-lease; domeinclient TESTED (1 nov.); LAB-testbron F09–F12 (20 nov.), leasebinding open |
+| Ubuntu(-beheer-VM), LAB-interface | LAB | `10.84.40.14/24` | `LAB_NET_IP` (IPv6: `LAB_NET_IPV6_LL`) | `LAB_NET_MAC` (PENDING_CAPTURE) | bronalias bij de LAN-proef waargenomen, identiteits- en overlapreview open |
+| Ubuntu(-beheer-VM), beheerinterface | MGMT | `10.84.30.16/24` | `MGMT_NET_IP` (IPv6: `MGMT_NET_IPV6_LL`) | `MGMT_NET_MAC` (PENDING_CAPTURE) | Cockpit PASS (25 okt.); 21 nov. bereikt pfSense-beheer, testbron F13–F15; identiteitsreview **open** |
+| Ubuntu(-beheer-VM), WAN-SIM-interface | WAN-SIM | `10.84.20.140/24` | `NET_02_IP` (IPv6: `NET_02_IPV6_LL`) | `NET_02_MAC` (PENDING_CAPTURE) | tijdens de managementtests los; daarna tijdelijke F24-testbron die pfSense WAN bereikt; bronalias tijdens de proef bevestigd, adaptereindstand open |
+| Wazuh SIEM | LAB | `10.84.40.26/24` (vóór 27 nov.: DHCP `10.84.40.121/24`) | `WAZUH_CURRENT_IP` | `WAZUH_LAB_MAC` | Vaste adresreservering en gerichte HMI→SIEM-verbinding getest op 27 november. Eén HMI-agent geregistreerd en offline geïnstalleerd, service inactief. [P3/P4-uitvoeringslog](../Projectlogboeken/2026-11-27-m04-ac05-p3-p4-offline-agentinstallatie.md). |
+| GNS3-VM, beheer | MGMT | `10.84.30.141` | `GNS3_MGMT_IP` | geen alias | beheer bereikbaar |
+| GNS3 VPCS PC1 / PC2 | GNS3-testnet (losstaand) | `10.84.40.1/24` / `10.84.40.3` | `GNS3_PC1_IP` / `GNS3_PC2_IP` | `GNS3_PC1_MAC` / `GNS3_PC2_MAC` | ARP/ICMP PASS binnen het testnet |
+| Beheerbron | MGMT | `10.84.30.1` | `MGMT_CLIENT_IP` | `MGMT_CLIENT_MAC` | identiteit nog te bevestigen |
+| VMware NAT, DNS-peer en tweede peer | WAN-SIM | `10.84.20.3` / `10.84.20.250` | `NET_02_DNS_IP` / `NET_02_PEER_02_IP` | `NET_02_DNS_MAC` / `NET_02_PEER_02_MAC` | functie tweede peer onbekend |
+| Fysieke labhost | thuisnetwerk | geen (PENDING_CAPTURE) | `LENOVO_HOST_IP` (PENDING_CAPTURE) | geen alias | — |
+| Thuisrouter | thuisnetwerk | geen (PENDING_CAPTURE) | `HOME_ROUTER_IP` (PENDING_CAPTURE) | geen alias | identiteit niet bevestigd |
+| Recoveryserver (M02) | thuisnetwerk | geen (PENDING_CAPTURE) | `RECOVERY_MACBOOK_IP` (PENDING_CAPTURE) | geen alias | **PLANNED** |
 
 **Leesregels:**
 
-- De tabel bevat alleen aliasnamen. **PENDING_CAPTURE** betekent dat er geen bevestigde waarde is; er is niets ingevuld of geschat. Waar "geen alias" staat, bestaat geen officiële alias.
-- **TWIJFEL:** `LAB_NET_IP` en `DC01_LAB_IP` zijn op verschillende meetdatums met dezelfde waarde vastgelegd. Gelijktijdig gebruik is niet aangetoond; dit is geen bewezen conflict.
-- `PFSENSE_LAB_GW_IP` en `GNS3_PC1_IP` hebben dezelfde waarde in **gescheiden netwerken**. Dat wordt pas een conflict als die netwerken worden gekoppeld.
+- De tabel bevat synthetische adressen en aliasnamen, geen werkelijke waarden. **PENDING_CAPTURE** betekent dat er geen bevestigde waarde is; er is niets ingevuld of geschat en er is ook geen synthetisch adres. Waar "geen alias" staat, bestaat geen officiële alias.
+- **TWIJFEL:** `LAB_NET_IP` en `DC01_LAB_IP` zijn op verschillende meetdatums met dezelfde waarde vastgelegd; daarom delen ze ook het synthetische adres `10.84.40.14/24`. Gelijktijdig gebruik is niet aangetoond; dit is geen bewezen conflict.
+- `PFSENSE_LAB_GW_IP` en `GNS3_PC1_IP` hebben dezelfde waarde in **gescheiden netwerken** (synthetisch beide `10.84.40.1`). Dat wordt pas een conflict als die netwerken worden gekoppeld.
 - `PLC01_TEMP_NAT_IP` en `FUXA_TEMP_NAT_IP` zijn **historische** adressen van vóór de OT-migratie en geen actuele endpoints.
 - **TESTED** betekent: getest binnen de genoemde scope en vastgelegd in een gedateerd log. De primaire evidence is niet gepubliceerd.
+
+### 1.2 Synthetisch adresplan (SNA)
+
+Volgens Owner-besluit HT-025 (3 december 2026) gebruikt de publieke architectuur het documentaire blok `10.84.0.0/16`. Elk synthetisch prefix staat voor precies één werkelijk netwerk; de werkelijke prefixen en de vertaling blijven privé. Een synthetisch derde octet zegt niets over het werkelijke prefix.
+
+| Netwerk | Synthetisch prefix | Status |
+|---|---|---|
+| WAN-SIM (VMware NAT, pfSense WAN) | `10.84.20.0/24` | **IMPLEMENTED** |
+| MGMT (host-only, pfSense LAN) | `10.84.30.0/24` | **IMPLEMENTED** |
+| LAB (pfSense LAB, Kea DHCP) | `10.84.40.0/24`, DHCP-pool `10.84.40.120`–`10.84.40.170` | **IMPLEMENTED** |
+| GNS3-testnet LAB01 (losstaand) | `10.84.40.0/24`, bewust gelijk aan LAB (dezelfde overlap als werkelijk) | vastgelegd 30 okt.; isolatie **PENDING** |
+| OT (pfSense OT, eigen LAN Segment) | `10.84.70.0/24` | **IMPLEMENTED** |
+| Wi-Fi-upstream van de labhost (thuisnetwerk) | `10.84.12.x`, prefixlengte niet vastgelegd | buiten labscope |
+| IT-servers (HT-C-010) | `10.84.80.0/24` | **PLANNED** |
+| IT-clients (HT-C-010) | `10.84.90.0/24` | **PLANNED** |
+| Doelontwerpnetwerk zonder zonenaam | `10.84.100.0/24` | **PLANNED** |
+| Security (HT-C-010) | `10.84.130.0/24` | **PLANNED** |
+| GNS3-zone (HT-C-010) | `10.84.140.0/24` | **PLANNED** |
+| Azure `vnet-ht-mgmt` | `10.84.210.0/24` | **PLANNED** |
+| Azure `vnet-ht-pc` / `snet-pc-workload` | `10.84.220.0/24` / `10.84.220.0/26` | **PLANNED** |
+
+`PLC01_TEMP_NAT_IP` (`10.84.20.143`) en `FUXA_TEMP_NAT_IP` (`10.84.20.142`) zijn historische WAN-SIM-adressen van vóór de OT-migratie. IPv6 link-local, MAC-adressen en hostnamen blijven aliassen. Loopback, de Docker-standaardbridge en algemene RFC 1918-definities zijn ongewijzigd. De fictieve lesvoorbeelden van M05-MINI-01 gebruiken eigen, gemarkeerde RFC 5737-adressen.
 
 ## 2. Diagram B — doelarchitectuur HT-C-010
 
@@ -113,7 +135,7 @@ De doelverbindingen staan in [Netwerkontwerp §2](NETWERKONTWERP.md#2-ht-c-010-d
 
 De bestaande netwerken WAN-SIM, MGMT, LAB en OT worden uitdrukkelijk **gescheiden** van de geplande IT-, Security-, private-services- en GNS3-zones. De OT-zone is gebouwd, maar haar isolatie is **niet bewezen** zolang AC04 en AC07 openstaan. Een geslaagde verbinding binnen OT is geen bewijs van afscherming naar andere zones.
 
-[Netwerkontwerp](NETWERKONTWERP.md) beschrijft de huidige stromen, de doelverbindingen en de openstaande verificaties. De figuren bevatten geen werkelijke adressen. Ze tonen wel gesaneerde samenvattingen van firewallregels, NAT-forwards en beheerpaden met officiële aliassen, zonder ruwe configuratie, regel-ID's of logregels.
+[Netwerkontwerp](NETWERKONTWERP.md) beschrijft de huidige stromen, de doelverbindingen en de openstaande verificaties. De figuren bevatten geen werkelijke adressen. Ze tonen gesaneerde samenvattingen van firewallregels, NAT-forwards en beheerpaden met synthetische adressen en officiële aliassen, zonder ruwe configuratie, regel-ID's of logregels.
 
 ## 4.1. Regressie- en firewallobservaties (19–20 november 2026)
 

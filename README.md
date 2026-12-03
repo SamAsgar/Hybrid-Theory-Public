@@ -41,10 +41,20 @@ De vijf missies bestrijken de onderliggende systemen, herstel na uitval, identit
 
 ## Bewijs en logboeken
 
-Het [publieke Labs](Labs/README.md) koppelt tests aan gesaneerd bewijsmateriaal. De [M01-bewijsindex](Labs/M01-Hypervisor-Fortress/EVIDENCE-INDEX.md) bevat 82 screenshots. De [M04-galerij](Labs/M04-Network-Citadel/M04-GALERIJ.md) bevat 354 gepubliceerde beelden verdeeld over 22 fasen.
+Het [publieke Labs](Labs/README.md) koppelt tests aan gesaneerd bewijsmateriaal. De [M01-bewijsindex](Labs/M01-Hypervisor-Fortress/EVIDENCE-INDEX.md) registreert 82 screenshots, waarvan 46 gepubliceerd. De [M04-galerij](Labs/M04-Network-Citadel/M04-GALERIJ.md) bevat 350 gepubliceerde beelden verdeeld over 22 fasen.
 
 [Projectoverzicht 28–30 november](Projectlogboeken/2026-11-30-projectoverzicht-48uur.md) · [Alle projectlogboeken](Projectlogboeken/README.md) · [Roadmap](Projectlogboeken/ROADMAP.md) · [Statuslegenda](Governance/STATUSLEGENDA.md)
 
+
+## About addresses and evidence (English)
+
+**Synthetic infrastructure addresses.** The IPv4 addresses in the architecture diagrams, address plans and firewall and traffic-flow tables are **synthetic documentation addresses** from `10.84.0.0/16`. They keep the prefixes, subnet relationships, gateways, DHCP, NAT and firewall relationships, ports and test outcomes of the lab. They are not the real lab addresses, and no lab system uses them. The real addresses and their mapping stay private.
+
+This repository holds three kinds of material:
+
+- **Sanitized evidence:** screenshots from the real lab, marked *SANITIZED EVIDENCE*. Identifiers are irreversibly masked or replaced by official alias labels such as `PLC01_OT_IP`. Screenshots never show synthetic addresses.
+- **Synthetic architecture representations:** diagrams and tables that describe the real lab with synthetic addresses. They are illustrations, not test evidence.
+- **Fictional educational examples:** the M05-MINI-01 case reports describe a fictional organisation and use marked RFC 5737 example addresses. They do not describe this lab.
 
 ## Portfolio
 

@@ -12,7 +12,7 @@
 **Onderwerp:** Windows route- en adapterdiagnose  
 **Beschrijving:** PowerShell, Windows-versie/adapterinformatie en route-/bereikbaarheidstests via host/VMnet1.  
 **Bewijsgrens:** Diagnose host-routing, niet automatisch inter-VLAN-doorsturing.  
-**SHA-256 (gesaneerde publicatie):** `4825b9077a12589a296b612eaf2903b317e8ad1e65e56dc203980e69ad617db5`
+**SHA-256 (gesaneerde publicatie):** `c93e111f7738ca2e70fb1b8d698f862a82430099c696ffa08875048e95cdea83`
 
 ![M04-EV-114 — Windows route- en adapterdiagnose](<Screenshot 2026-11-08 181159.png>)
 
@@ -23,7 +23,7 @@
 **Onderwerp:** Windows route- en adapterdiagnose  
 **Beschrijving:** PowerShell, Windows-versie/adapterinformatie en route-/bereikbaarheidstests via host/VMnet1.  
 **Bewijsgrens:** Diagnose host-routing, niet automatisch inter-VLAN-doorsturing.  
-**SHA-256 (gesaneerde publicatie):** `03f41342e8269aae5b70f074350f5e9ff157c35acfba3acc7f513e7b4308ba65`
+**SHA-256 (gesaneerde publicatie):** `4a3d69e7da2e548d25877e5bfd7db60940b3fd49cc453515d8381516300739d3`
 
 ![M04-EV-115 — Windows route- en adapterdiagnose](<Screenshot 2026-11-08 181348.png>)
 
@@ -34,7 +34,7 @@
 **Onderwerp:** Windows route- en adapterdiagnose  
 **Beschrijving:** PowerShell, Windows-versie/adapterinformatie en route-/bereikbaarheidstests via host/VMnet1.  
 **Bewijsgrens:** Diagnose host-routing, niet automatisch inter-VLAN-doorsturing.  
-**SHA-256 (gesaneerde publicatie):** `b2e08e207541043124e5c90aa59857996f770b19e3eb014b9417122815c0be41`
+**SHA-256 (gesaneerde publicatie):** `df352f465cc72b4f6cc961ba4f760ffaaa20b6f043a4cb3a5146b415e9b1781c`
 
 ![M04-EV-116 — Windows route- en adapterdiagnose](<Screenshot 2026-11-08 181556.png>)
 
@@ -45,7 +45,7 @@
 **Onderwerp:** Windows route- en adapterdiagnose  
 **Beschrijving:** PowerShell, Windows-versie/adapterinformatie en route-/bereikbaarheidstests via host/VMnet1.  
 **Bewijsgrens:** Diagnose host-routing, niet automatisch inter-VLAN-doorsturing.  
-**SHA-256 (gesaneerde publicatie):** `46065339dd72ab4ac644b22aba91de2bc97e74b396680cdf7acaa25a3a3d08c3`
+**SHA-256 (gesaneerde publicatie):** `cdf2aec2c6620d6180bc4037911142b00137f2c9e65724947740dff427463a17`
 
 ![M04-EV-117 — Windows route- en adapterdiagnose](<Screenshot 2026-11-08 183111.png>)
 
@@ -56,7 +56,7 @@
 **Onderwerp:** Windows route- en adapterdiagnose  
 **Beschrijving:** PowerShell, Windows-versie/adapterinformatie en route-/bereikbaarheidstests via host/VMnet1.  
 **Bewijsgrens:** Diagnose host-routing, niet automatisch inter-VLAN-doorsturing.  
-**SHA-256 (gesaneerde publicatie):** `0d4fdc25bbd9462338dd52ea8cd0bb6961e42718d471eb89c5bae264ca2af30b`
+**SHA-256 (gesaneerde publicatie):** `2afd1b867d100ebc1b04b11f30356d212497f86a55734c5f46c3f08e92bb98e5`
 
 ![M04-EV-118 — Windows route- en adapterdiagnose](<Screenshot 2026-11-08 183139.png>)
 
@@ -67,7 +67,7 @@
 **Onderwerp:** Windows route- en adapterdiagnose  
 **Beschrijving:** PowerShell, Windows-versie/adapterinformatie en route-/bereikbaarheidstests via host/VMnet1.  
 **Bewijsgrens:** Diagnose host-routing, niet automatisch inter-VLAN-doorsturing.  
-**SHA-256 (gesaneerde publicatie):** `1288b5310a8f21225db0ef71fcb031d0f7ceabcac25167f0eb5353fc1aad82c2`
+**SHA-256 (gesaneerde publicatie):** `91e3f546d29a72390712ab500c51afd0a25ff15732306d686ead7c2f4c945a60`
 
 ![M04-EV-119 — Windows route- en adapterdiagnose](<Screenshot 2026-11-08 184333.png>)
 
@@ -78,7 +78,7 @@
 **Onderwerp:** Windows route- en adapterdiagnose  
 **Beschrijving:** PowerShell, Windows-versie/adapterinformatie en route-/bereikbaarheidstests via host/VMnet1.  
 **Bewijsgrens:** Diagnose host-routing, niet automatisch inter-VLAN-doorsturing.  
-**SHA-256 (gesaneerde publicatie):** `5a3332a565acd11995d540de05276857d28a4b2e6379b1b7872dc16a01d65995`
+**SHA-256 (gesaneerde publicatie):** `ec517e16af32562f83136adcb2f243614689d88872a64da3c1372556aab8e847`
 
 ![M04-EV-120 — Windows route- en adapterdiagnose](<Screenshot 2026-11-08 184619.png>)
 
@@ -89,7 +89,7 @@
 **Onderwerp:** Windows route- en adapterdiagnose  
 **Beschrijving:** PowerShell, Windows-versie/adapterinformatie en route-/bereikbaarheidstests via host/VMnet1.  
 **Bewijsgrens:** Diagnose host-routing, niet automatisch inter-VLAN-doorsturing.  
-**SHA-256 (gesaneerde publicatie):** `a5ed4415e8d694a28865486ac5f59db664886f65428c9f03c6fdaf12a0d1a3a5`
+**SHA-256 (gesaneerde publicatie):** `2e4cb8e3b3915d6c29a899274cc001de7935575d943686206ec1305917cea996`
 
 ![M04-EV-121 — Windows route- en adapterdiagnose](<Screenshot 2026-11-08 185423.png>)
 

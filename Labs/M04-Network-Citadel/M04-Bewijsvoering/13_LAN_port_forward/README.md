@@ -12,7 +12,7 @@
 **Onderwerp:** LAN NAT / portforward eerste poging  
 **Beschrijving:** pfSense NAT portforward instellen voor beheer- en OT-toegang: interface LAN, TCP, bronbeperking en destinations/poorten.  
 **Bewijsgrens:** Meerdere schermen tonen gedeeltelijk ingevulde of gewijzigde formulieren; verifieer uiteindelijke saved state.  
-**SHA-256 (gesaneerde publicatie):** `3d82445dfc4cdeae815b09f37cf58a909947e7d6a93e2d2bfa13beab91059352`
+**SHA-256 (gesaneerde publicatie):** `7af34fab10c47ed1f4d4c28bbdad85683a88897c14199bd01f1da2121df0d561`
 
 ![M04-EV-127 — LAN NAT / portforward eerste poging](<Screenshot 2026-11-08 211030.png>)
 
@@ -23,7 +23,7 @@
 **Onderwerp:** LAN NAT / portforward eerste poging  
 **Beschrijving:** pfSense NAT portforward instellen voor beheer- en OT-toegang: interface LAN, TCP, bronbeperking en destinations/poorten.  
 **Bewijsgrens:** Meerdere schermen tonen gedeeltelijk ingevulde of gewijzigde formulieren; verifieer uiteindelijke saved state.  
-**SHA-256 (gesaneerde publicatie):** `9e72ff95f5852293c76a1579aed6f433b7e8a08fbdb8a5237e6313dd41021749`
+**SHA-256 (gesaneerde publicatie):** `1119fb2e090de6c88af8da96e61f1c313b2593e081e67f9109776199838f20eb`
 
 ![M04-EV-128 — LAN NAT / portforward eerste poging](<Screenshot 2026-11-08 211116.png>)
 
@@ -34,7 +34,7 @@
 **Onderwerp:** LAN NAT / portforward eerste poging  
 **Beschrijving:** pfSense: Edit Redirect Entry op LAN, IPv4 TCP, bron MGMT_CLIENT_IP/32 en externe poort 8080; doelvelden op dit moment nog leeg.  
 **Bewijsgrens:** Onvolledig NAT-formulier: zeker geen operationele port-forward aangetoond.  
-**SHA-256 (gesaneerde publicatie):** `7661734317c6256309f8d19bf22c19b12855ebf2527e1eea3e72e4661eb8c646`
+**SHA-256 (gesaneerde publicatie):** `feaf169004e7942c00e1c03e41485bfc881b1fe500cb22a7f4a56f8960dce775`
 
 ![M04-EV-129 — LAN NAT / portforward eerste poging](<Screenshot 2026-11-08 213249.png>)
 
@@ -45,7 +45,7 @@
 **Onderwerp:** LAN NAT / portforward eerste poging  
 **Beschrijving:** pfSense NAT portforward instellen voor beheer- en OT-toegang: interface LAN, TCP, bronbeperking en destinations/poorten.  
 **Bewijsgrens:** Meerdere schermen tonen gedeeltelijk ingevulde of gewijzigde formulieren; verifieer uiteindelijke saved state.  
-**SHA-256 (gesaneerde publicatie):** `2ccaa9e34fb426dcb3189091f572ad205f4a96c8f30da447298ec87ff7e00ac4`
+**SHA-256 (gesaneerde publicatie):** `45890ef00ae9feb53b857baa1343591730968b3eb682a247683270753cf9b59e`
 
 ![M04-EV-130 — LAN NAT / portforward eerste poging](<Screenshot 2026-11-08 213723.png>)
 
@@ -56,7 +56,7 @@
 **Onderwerp:** LAN NAT / portforward eerste poging  
 **Beschrijving:** pfSense NAT portforward instellen voor beheer- en OT-toegang: interface LAN, TCP, bronbeperking en destinations/poorten.  
 **Bewijsgrens:** Meerdere schermen tonen gedeeltelijk ingevulde of gewijzigde formulieren; verifieer uiteindelijke saved state.  
-**SHA-256 (gesaneerde publicatie):** `2bd665628589d0f10850d0e01699abdd2d3521b8bad9f3bc93885f431b3a8645`
+**SHA-256 (gesaneerde publicatie):** `175f14285a03bc2620f81ca8966483141d69c714d0b3b871aea860f1679bf146`
 
 ![M04-EV-131 — LAN NAT / portforward eerste poging](<Screenshot 2026-11-08 214021.png>)
 
@@ -67,7 +67,7 @@
 **Onderwerp:** LAN NAT / portforward eerste poging  
 **Beschrijving:** pfSense NAT portforward instellen voor beheer- en OT-toegang: interface LAN, TCP, bronbeperking en destinations/poorten.  
 **Bewijsgrens:** Meerdere schermen tonen gedeeltelijk ingevulde of gewijzigde formulieren; verifieer uiteindelijke saved state.  
-**SHA-256 (gesaneerde publicatie):** `e853c4dfc0511934d62c7d58d6d6176b8119ff20cc6b25b20b3b220085ffbeef`
+**SHA-256 (gesaneerde publicatie):** `6f1ec1e5af79f9ab2ce3aaf7541f55e4ed9b93b541a67a1769a208c53c358736`
 
 ![M04-EV-132 — LAN NAT / portforward eerste poging](<Screenshot 2026-11-08 214610.png>)
 
@@ -78,7 +78,7 @@
 **Onderwerp:** LAN NAT / portforward eerste poging  
 **Beschrijving:** pfSense LAN-ruleoverzicht na wijzigingen aan firewallregels.  
 **Bewijsgrens:** Controleer bovenste statusbanner voor pending changes/Apply.  
-**SHA-256 (gesaneerde publicatie):** `5804ed4fab0752bad18d1f7c04918df97681ef51249645dedc0b54f9915b5213`
+**SHA-256 (gesaneerde publicatie):** `8ca2ba39e7cb8354091475e71f2374254ddb1aaec97b677e87292094e5a6b91f`
 
 ![M04-EV-133 — LAN NAT / portforward eerste poging](<Screenshot 2026-11-08 214957.png>)
 
@@ -89,7 +89,7 @@
 **Onderwerp:** LAN NAT / portforward eerste poging  
 **Beschrijving:** pfSense NAT portforward instellen voor beheer- en OT-toegang: interface LAN, TCP, bronbeperking en destinations/poorten.  
 **Bewijsgrens:** Meerdere schermen tonen gedeeltelijk ingevulde of gewijzigde formulieren; verifieer uiteindelijke saved state.  
-**SHA-256 (gesaneerde publicatie):** `f707e047e050c61afafad40a14eb3f92f7642ed0154332d9d71a26bd37f221b3`
+**SHA-256 (gesaneerde publicatie):** `5b7cb229b88aacfdd980768d9032fe9445c53c7b4e58c56d1b7b5f50354636ce`
 
 ![M04-EV-134 — LAN NAT / portforward eerste poging](<Screenshot 2026-11-08 215119.png>)
 
@@ -100,7 +100,7 @@
 **Onderwerp:** LAN NAT / portforward eerste poging  
 **Beschrijving:** pfSense NAT portforward instellen voor beheer- en OT-toegang: interface LAN, TCP, bronbeperking en destinations/poorten.  
 **Bewijsgrens:** Meerdere schermen tonen gedeeltelijk ingevulde of gewijzigde formulieren; verifieer uiteindelijke saved state.  
-**SHA-256 (gesaneerde publicatie):** `aab845713e40ffc9a1a24d211ae84251fad31ee2710ac290fd11f79c3021fc10`
+**SHA-256 (gesaneerde publicatie):** `132f250ad127f036f89d6a28b3ecbffcaeaca08b3558e30c3660eca9c742a887`
 
 ![M04-EV-135 — LAN NAT / portforward eerste poging](<Screenshot 2026-11-08 215900.png>)
 
@@ -111,7 +111,7 @@
 **Onderwerp:** LAN NAT / portforward eerste poging  
 **Beschrijving:** pfSense NAT portforward instellen voor beheer- en OT-toegang: interface LAN, TCP, bronbeperking en destinations/poorten.  
 **Bewijsgrens:** Meerdere schermen tonen gedeeltelijk ingevulde of gewijzigde formulieren; verifieer uiteindelijke saved state.  
-**SHA-256 (gesaneerde publicatie):** `b3686bdb26efc1aec5aa70bbf56eaf2720447f11f31da9ff6d8a47e04b32756f`
+**SHA-256 (gesaneerde publicatie):** `6cd92c3d3a7a2e085fade67048e5c84367bc0b8352f6f3ccfe0c9c1a0d9728d3`
 
 ![M04-EV-136 — LAN NAT / portforward eerste poging](<Screenshot 2026-11-08 220109.png>)
 

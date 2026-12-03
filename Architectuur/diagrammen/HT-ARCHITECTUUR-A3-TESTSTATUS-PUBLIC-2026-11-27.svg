@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1356" viewBox="0 0 1000 1356" role="img" aria-labelledby="t d">
 <title id="t">Hybrid-Theory — Diagram A3: teststatus, acceptatie en legenda (stand 27 november 2026)</title>
-<desc id="d">Deel 3 van 3 van diagram A. Tabel met verkeersstromen en gescopeerde teststatus van 20, 21 en 27 november (F09–F24, AC05-P2), missie- en acceptatiestatus (M04-CORE IN PROGRESS; AC01–AC03 historisch scoped PASS; AC04, AC05 en AC07 PENDING; AC06 en AC08 PLANNED) en legenda. Geen werkelijke adressen, geen testbewijs.</desc>
+<desc id="d">Deel 3 van 3 van diagram A. Tabel met verkeersstromen en gescopeerde teststatus van 20, 21 en 27 november (F09–F24, AC05-P2), missie- en acceptatiestatus (M04-CORE IN PROGRESS; AC01–AC03 historisch scoped PASS; AC04, AC05 en AC07 PENDING; AC06 en AC08 PLANNED) en legenda. Synthetische adressen (10.84.0.0/16), geen werkelijke adressen, geen testbewijs.</desc>
 <defs>
 <marker id="ah-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3fb950"/></marker>
 <marker id="ah-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#f85149"/></marker>
@@ -10,7 +10,7 @@
 <rect x="0" y="0" width="1000" height="1356" rx="0" fill="#0d1117" stroke="none" stroke-width="0"/>
 <g id="kop">
 <text x="24" y="44" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#e6edf3" text-anchor="start">Hybrid-Theory  |  Diagram A3 — Teststatus, acceptatie en legenda</text>
-<text x="24" y="70" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#9da7b4" text-anchor="start">Stand 27 november 2026 · bronpeildatum 30 november · officiële aliassen in plaats van adressen · illustratie, geen testbewijs</text>
+<text x="24" y="70" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#9da7b4" text-anchor="start">Stand 27 november 2026 · bronpeildatum 30 november · synthetische adressen (10.84.0.0/16) en officiële aliassen · illustratie, geen testbewijs</text>
 <rect x="24" y="84" width="184.74999999999994" height="22" rx="11" fill="#0d1117" stroke="#d29922" stroke-width="1"/>
 <text x="116.4" y="99.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#d29922" text-anchor="middle">M04-CORE IN PROGRESS</text>
 <rect x="216.74999999999994" y="84" width="171.24999999999994" height="22" rx="11" fill="#0d1117" stroke="#d29922" stroke-width="1"/>
@@ -33,13 +33,13 @@
 <path d="M34 256 L966 256" fill="none" stroke="#21262d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="38" y="280" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#9da7b4" text-anchor="start">—</text>
 <text x="132" y="280" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3" text-anchor="start">Beheerbron → OpenPLC-web · TCP/8080</text>
-<text x="132" y="299" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#9da7b4" text-anchor="start">host-only → PFSENSE_MGMT_IP → LAN-forward</text>
+<text x="132" y="299" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#9da7b4" text-anchor="start">host-only → 10.84.30.5 → LAN-forward</text>
 <text x="590" y="280" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#3fb950" text-anchor="start">TESTED</text>
 <text x="590" y="299" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#9da7b4" text-anchor="start">TCP herbevestigd 20 nov. · auth/TLS open</text>
 <path d="M34 306 L966 306" fill="none" stroke="#21262d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="38" y="330" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#9da7b4" text-anchor="start">—</text>
 <text x="132" y="330" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3" text-anchor="start">Beheerbron → FUXA-web · TCP/1881</text>
-<text x="132" y="349" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#9da7b4" text-anchor="start">host-only → PFSENSE_MGMT_IP → LAN-forward</text>
+<text x="132" y="349" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#9da7b4" text-anchor="start">host-only → 10.84.30.5 → LAN-forward</text>
 <text x="590" y="330" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#3fb950" text-anchor="start">TESTED (19 nov.)</text>
 <text x="590" y="349" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#9da7b4" text-anchor="start">forward geconfigureerd · auth/TLS open</text>
 <path d="M34 356 L966 356" fill="none" stroke="#21262d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
@@ -151,7 +151,7 @@
 <text x="422.2" y="1147.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#8b949e" text-anchor="middle">PLANNED</text>
 <text x="510" y="1148" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#e6edf3" text-anchor="start">ontwerp, niet operationeel</text>
 <text x="384" y="1174" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13.5" font-weight="400" fill="#79c0ff" text-anchor="start">ALIAS</text>
-<text x="510" y="1174" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#e6edf3" text-anchor="start">officiële alias</text>
+<text x="510" y="1174" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#e6edf3" text-anchor="start">synthetisch adres (10.84.0.0/16)</text>
 <text x="384" y="1200" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13.5" font-weight="400" fill="#d29922" text-anchor="start">ALIAS</text>
 <text x="510" y="1200" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#e6edf3" text-anchor="start">PENDING_CAPTURE</text>
 <text x="384" y="1226" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#f85149" text-anchor="start">Rood</text>

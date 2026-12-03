@@ -12,7 +12,7 @@
 **Onderwerp:** OpenPLC VM voorbereiden  
 **Beschrijving:** VMware aanmaak, netwerkadapter, OS-installatie en eerste console van PLC01/OpenPLC.  
 **Bewijsgrens:** Screenshot toont een momentopname; uitvoering en resultaat afzonderlijk verifiëren.  
-**SHA-256 (gesaneerde publicatie):** `762aaae23d533ab458eba8422754816131621ad128192eef9f54d44f428203ef`
+**SHA-256 (gesaneerde publicatie):** `f197646bfb826e64d05f81cf1ac575698ce2cd791fe89744a2a0c3e37dabd477`
 
 ![M04-EV-044 — OpenPLC VM voorbereiden](<Screenshot 2026-11-05 171843.png>)
 
@@ -23,7 +23,7 @@
 **Onderwerp:** OpenPLC VM voorbereiden  
 **Beschrijving:** VMware aanmaak, netwerkadapter, OS-installatie en eerste console van PLC01/OpenPLC.  
 **Bewijsgrens:** Screenshot toont een momentopname; uitvoering en resultaat afzonderlijk verifiëren.  
-**SHA-256 (gesaneerde publicatie):** `ceb667a1e30c187b20e82f7e13e0f236fcf5be05c415878664f5ba067a7d57f1`
+**SHA-256 (gesaneerde publicatie):** `0ec4cf5cc2c524da99ce8f03f708e4d6b99d297858cb2e696fd19c4cfffebe5c`
 
 ![M04-EV-045 — OpenPLC VM voorbereiden](<Screenshot 2026-11-05 172339.png>)
 
@@ -34,7 +34,7 @@
 **Onderwerp:** OpenPLC VM voorbereiden  
 **Beschrijving:** VMware aanmaak, netwerkadapter, OS-installatie en eerste console van PLC01/OpenPLC.  
 **Bewijsgrens:** Screenshot toont een momentopname; uitvoering en resultaat afzonderlijk verifiëren.  
-**SHA-256 (gesaneerde publicatie):** `65acde9cf1c1914390ea9c17bbf37ca77630a69c04f1e70b0db5f3051a2728fe`
+**SHA-256 (gesaneerde publicatie):** `a7c82a49f76b8aa8e79615a98ce316296e629fb587be5e37b55561774e4404b4`
 
 ![M04-EV-046 — OpenPLC VM voorbereiden](<Screenshot 2026-11-05 172958.png>)
 
@@ -45,7 +45,7 @@
 **Onderwerp:** OpenPLC VM voorbereiden  
 **Beschrijving:** VMware aanmaak, netwerkadapter, OS-installatie en eerste console van PLC01/OpenPLC.  
 **Bewijsgrens:** Screenshot toont een momentopname; uitvoering en resultaat afzonderlijk verifiëren.  
-**SHA-256 (gesaneerde publicatie):** `4973962edb1f259ebf958573a32ffcbea57a8b844a2e7c07230d3e3a112c92bb`
+**SHA-256 (gesaneerde publicatie):** `7e491d8004f069668a50d996c6da6f6d72ad7a4bd99c7936a193f4e68b8539ff`
 
 ![M04-EV-047 — OpenPLC VM voorbereiden](<Screenshot 2026-11-05 173102.png>)
 
@@ -56,7 +56,7 @@
 **Onderwerp:** OpenPLC VM voorbereiden  
 **Beschrijving:** VMware aanmaak, netwerkadapter, OS-installatie en eerste console van PLC01/OpenPLC.  
 **Bewijsgrens:** Screenshot toont een momentopname; uitvoering en resultaat afzonderlijk verifiëren.  
-**SHA-256 (gesaneerde publicatie):** `9f4f91921040cac1c31495902dfcb0caef7c520ad5cc1d0c6ae319d77a8426c8`
+**SHA-256 (gesaneerde publicatie):** `a804004e26a44f6c767e77e4c74cb419c7437ed78fd8d00635670f3a9f91a10f`
 
 ![M04-EV-048 — OpenPLC VM voorbereiden](<Screenshot 2026-11-05 173436.png>)
 
@@ -67,7 +67,7 @@
 **Onderwerp:** OpenPLC VM voorbereiden  
 **Beschrijving:** VMware aanmaak, netwerkadapter, OS-installatie en eerste console van PLC01/OpenPLC.  
 **Bewijsgrens:** Screenshot toont een momentopname; uitvoering en resultaat afzonderlijk verifiëren.  
-**SHA-256 (gesaneerde publicatie):** `367ca09f95e0542768758296a077085440fe425a2523ae4496317852fabc1c07`
+**SHA-256 (gesaneerde publicatie):** `ff834a3035961c5477934a73be74892183e795543dc4b5bc10359bcb24f813a3`
 
 ![M04-EV-049 — OpenPLC VM voorbereiden](<Screenshot 2026-11-05 173913.png>)
 
@@ -78,7 +78,7 @@
 **Onderwerp:** OpenPLC VM voorbereiden  
 **Beschrijving:** VMware aanmaak, netwerkadapter, OS-installatie en eerste console van PLC01/OpenPLC.  
 **Bewijsgrens:** Screenshot toont een momentopname; uitvoering en resultaat afzonderlijk verifiëren.  
-**SHA-256 (gesaneerde publicatie):** `32be0f403280799603eb5f1f327712a79d32775ed336f54a8402ba36bbc59f3a`
+**SHA-256 (gesaneerde publicatie):** `3854ab2f91b15b1c49a6be248a2d64351fd867651315778cdc2274743fc64b09`
 
 ![M04-EV-050 — OpenPLC VM voorbereiden](<Screenshot 2026-11-05 181906.png>)
 
@@ -89,7 +89,7 @@
 **Onderwerp:** OpenPLC VM voorbereiden  
 **Beschrijving:** VMware aanmaak, netwerkadapter, OS-installatie en eerste console van PLC01/OpenPLC.  
 **Bewijsgrens:** Screenshot toont een momentopname; uitvoering en resultaat afzonderlijk verifiëren.  
-**SHA-256 (gesaneerde publicatie):** `023eb070e27b6fd5a75371671661220cf643e14ac49420155b129a21c7657f7b`
+**SHA-256 (gesaneerde publicatie):** `db7f18fd6ac8f9d8a8411178313e99253460838e34a7068158416b7d6a2ef41c`
 
 ![M04-EV-051 — OpenPLC VM voorbereiden](<Screenshot 2026-11-05 182257.png>)
 
@@ -100,7 +100,7 @@
 **Onderwerp:** OpenPLC webinterface  
 **Beschrijving:** OpenPLC webinterface: startscherm, project-/programmabeheer en controllerinstellingen.  
 **Bewijsgrens:** Screenshot toont een momentopname; uitvoering en resultaat afzonderlijk verifiëren.  
-**SHA-256 (gesaneerde publicatie):** `00b773ce51e30b08ddaf4aee15ab6153f33db1dc8662c9b4b7ba296586667938`
+**SHA-256 (gesaneerde publicatie):** `6245b2ca4624e22587bc6ca2a601cbc052a00c5e670532b5111add6b05c887f1`
 
 ![M04-EV-052 — OpenPLC webinterface](<Screenshot 2026-11-05 183425.png>)
 
@@ -111,7 +111,7 @@
 **Onderwerp:** OpenPLC webinterface  
 **Beschrijving:** OpenPLC webinterface: startscherm, project-/programmabeheer en controllerinstellingen.  
 **Bewijsgrens:** Screenshot toont een momentopname; uitvoering en resultaat afzonderlijk verifiëren.  
-**SHA-256 (gesaneerde publicatie):** `da7bf5bb392deb64f74dc169e9e1be1466c14c7c794a3998ab615a5aa2708be7`
+**SHA-256 (gesaneerde publicatie):** `09a34703b805911df768248e6d0faa519f3bacd67eccf7ba1f0ae3701efd90b7`
 
 ![M04-EV-053 — OpenPLC webinterface](<Screenshot 2026-11-05 184501.png>)
 
@@ -122,7 +122,7 @@
 **Onderwerp:** OpenPLC webinterface  
 **Beschrijving:** OpenPLC webinterface: startscherm, project-/programmabeheer en controllerinstellingen.  
 **Bewijsgrens:** Screenshot toont een momentopname; uitvoering en resultaat afzonderlijk verifiëren.  
-**SHA-256 (gesaneerde publicatie):** `e01814147bb3729a6027405083c4be8210a9cc4fdfade26c5f75498029288cc7`
+**SHA-256 (gesaneerde publicatie):** `42a42dc3d413d969ac523777f13f05738b7c34428dbab3cfb4bba17f5675eafc`
 
 ![M04-EV-054 — OpenPLC webinterface](<Screenshot 2026-11-05 184537.png>)
 
