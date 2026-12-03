@@ -31,7 +31,7 @@ De datum is ontleend aan de bestandsnaam. De aanduidingen `CONFIG`, `TROUBLESHOO
 | Portforward en regressietests | 27 | [Bekijk beelden](M04-Bewijsvoering/18_Forward_and_regression/README.md) |
 | FUXA-vervolgcontrole 15 november | 7 geregistreerd, 6 gepubliceerd | [Bekijk beelden](M04-Bewijsvoering/19_FUXA_followup/README.md) |
 | OT-segmentatie en regressietests 19 november | 55 geregistreerd, 53 gepubliceerd | [Bekijk beelden](M04-Bewijsvoering/20_OT_segmentation_and_regression/README.md) |
-| CORE C2 firewall- en isolatietests, 20 november | 52 geregistreerd, 51 gepubliceerd | [Bekijk beelden](M04-Bewijsvoering/21_CORE_C2_firewall_and_isolation/README.md) |
+| CORE C2 firewall- en isolatietests, 20 november | 52 geregistreerd, 51 gepubliceerd als *CONTEXT EVIDENCE* | [Bekijk beelden](M04-Bewijsvoering/21_CORE_C2_firewall_and_isolation/README.md) |
 | CORE C3 LAN- en WAN-proeven, 21 november | 38 | [Bekijk beelden](M04-Bewijsvoering/22_CORE_C3_LAN_WAN_OT/README.md) |
 
 ## Individueel evidence-register
@@ -292,7 +292,7 @@ De datum is ontleend aan de bestandsnaam. De aanduidingen `CONFIG`, `TROUBLESHOO
 | M04-20261119-041 | 2026-11-19 | CONFIG | [image(20261119-193838).png](M04-Bewijsvoering/20_OT_segmentation_and_regression/image(20261119-193838).png) | pfSense Backup & Restore toont opties voor een versleutelde configuratie-export. **Nuance:** De aanwezigheid van opties bewijst niet dat een geldige back-up is gedownload. |
 | M04-20261119-042 | 2026-11-19 | TROUBLESHOOT | `image(20261119-193933).png` — niet meer gepubliceerd (curatie 3-12-2026: byte-identiek aan image(20261119-193838).png; het origineel blijft privé bewaard) | Een tweede pfSense Backup & Restore-weergave toont versleutelingsopties en een validatie-/invoerwaarschuwing. **Nuance:** Geen geslaagde, herstelde back-up aangetoond. |
 | M04-20261119-043 | 2026-11-19 | FIX | [image(20261119-194117).png](M04-Bewijsvoering/20_OT_segmentation_and_regression/image(20261119-194117).png) | pfSense LAB-regeloverzicht toont de tijdelijke uitgaande regel uitgeschakeld en dat de wijziging is toegepast. **Nuance:** Configuratiewijziging zichtbaar; effect toetsen met regressieproeven. |
-| M04-20261119-044 | 2026-11-19 | TEST | [image(20261119-194505).png](M04-Bewijsvoering/20_OT_segmentation_and_regression/image(20261119-194505).png) | CLIENT01 toont geslaagde DNS-resolutie en daarnaast eerdere mislukte verbindingsproeven. **Nuance:** DNS-succes betekent niet dat OT-connectiviteit is toegestaan; historische regels apart beoordelen. |
+| M04-20261119-044 | 2026-11-19 | TEST | [image(20261119-194505).png](M04-Bewijsvoering/20_OT_segmentation_and_regression/image(20261119-194505).png) | Volledig afgeschermde weergave (volgens de registratie van CLIENT01); netwerkgegevens en testuitkomsten zijn in het gepubliceerde beeld niet zichtbaar. **Nuance:** Geen zichtbaar bewijs van DNS-resolutie of connectiviteit; die uitkomst is uit dit beeld niet af te leiden en wordt hier niet geclaimd. Bestaande teststatussen zijn ongewijzigd. |
 | M04-20261119-045 | 2026-11-19 | TEST | [image(20261119-194856).png](M04-Bewijsvoering/20_OT_segmentation_and_regression/image(20261119-194856).png) | Na uitschakelen van de tijdelijke regel toont CLIENT01 opnieuw mislukte verbindingen richting PLC01/FUXA01. **Nuance:** Beperkte negatieve regressietest; vergelijken met de firewalllogs. |
 | M04-20261119-046 | 2026-11-19 | CONFIG | [image(20261119-195238).png](M04-Bewijsvoering/20_OT_segmentation_and_regression/image(20261119-195238).png) | pfSense OT-regeloverzicht toont een uitgeschakelde tijdelijke firewallregel. **Nuance:** Regelstatus zichtbaar, geen volledige OT-policy-review. |
 | M04-20261119-047 | 2026-11-19 | CONFIG | [image(20261119-195351).png](M04-Bewijsvoering/20_OT_segmentation_and_regression/image(20261119-195351).png) | pfSense Floating-regeloverzicht meldt dat er geen floating firewallregels zijn geconfigureerd. **Nuance:** Momentopname, geen bewijs van alle mogelijke verkeerspaden. |
@@ -306,6 +306,8 @@ De datum is ontleend aan de bestandsnaam. De aanduidingen `CONFIG`, `TROUBLESHOO
 | M04-20261119-055 | 2026-11-19 | TEST | [image(20261119-200554).png](M04-Bewijsvoering/20_OT_segmentation_and_regression/image(20261119-200554).png) | FUXA01-terminal toont IPv6-adressen en routetabel zonder zichtbare bruikbare globale IPv6-route. **Nuance:** Momentopname; link-local IPv6 is niet hetzelfde als extern IPv6-bereik. |
 
 ### Fase 21 · 20 november
+
+*CONTEXT EVIDENCE:* deze weergaven zijn gereconstrueerde tekstweergaven van private originelen, geen authentieke screenshots, en gelden uitsluitend als contextbewijs.
 
 | ID | Type | Publieke PNG | Beschrijving |
 |---|---|---|---|

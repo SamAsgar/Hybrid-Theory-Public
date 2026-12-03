@@ -22,7 +22,7 @@ Deze galerij is bewust in **22 pagina's** verdeeld. GitHub hoeft niet alle 350 a
 - **27× Portforward en regressietests:** [Bekijk galerij](M04-Bewijsvoering/18_Forward_and_regression/README.md)
 - **FUXA-vervolgcontrole 15 november (7 geregistreerd, 6 PNG's):** [Bekijk galerij](M04-Bewijsvoering/19_FUXA_followup/README.md)
 - **OT-segmentatie en regressietests, 19 november (55 geregistreerd, 53 PNG's):** [Bekijk galerij](M04-Bewijsvoering/20_OT_segmentation_and_regression/README.md)
-- **CORE C2 firewall- en isolatietests, 20 november (52 geregistreerd, 51 PNG's):** [Bekijk galerij](M04-Bewijsvoering/21_CORE_C2_firewall_and_isolation/README.md)
+- **CORE C2 firewall- en isolatietests, 20 november (52 geregistreerd, 51 gereconstrueerde contextweergaven, *CONTEXT EVIDENCE*):** [Bekijk galerij](M04-Bewijsvoering/21_CORE_C2_firewall_and_isolation/README.md)
 
 - **38× LAN- en WAN-proeven (21 november)** · [Bekijk galerij en OT-pcap](M04-Bewijsvoering/22_CORE_C3_LAN_WAN_OT/README.md)
 

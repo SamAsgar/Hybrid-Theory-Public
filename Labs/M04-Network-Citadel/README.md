@@ -4,7 +4,7 @@
 **Missie:** M04 Network Citadel  
 **Periode van de evidence:** 30 oktober t/m 21 november 2026  
 **Status:** uitvoering en verificatie deels open (`M04-CORE = IN PROGRESS`)  
-**Evidence:** **261 aanwezige gesaneerde PNG-afgeleiden** in fasen 01–20; 265 geregistreerd. Eén beeld ontbreekt sinds de oorspronkelijke publicatie; drie dubbele of laagwaardige beelden zijn bij de curatie van 3 december 2026 uit publicatie gehaald. Fase 21 voegt 51 beelden toe (52 geregistreerd) en fase 22 nog eens 38. Totaal **350 publieke PNG’s en één OT-pcap**.  
+**Evidence:** **261 aanwezige gesaneerde PNG-afgeleiden** in fasen 01–20; 265 geregistreerd. Eén beeld ontbreekt sinds de oorspronkelijke publicatie; drie dubbele of laagwaardige beelden zijn bij de curatie van 3 december 2026 uit publicatie gehaald. Fase 21 voegt 51 gereconstrueerde contextweergaven (*CONTEXT EVIDENCE*) toe (52 geregistreerd) en fase 22 nog eens 38. Totaal **350 publieke PNG’s en één OT-pcap**.  
 **Classificatie:** PUBLIC · gesaneerde afgeleiden · de originelen blijven uitsluitend privé
 
 > Dit is een gecontroleerde, gesaneerde migratie van de private M04-bewijsset. Elk beeld is onomkeerbaar pixelgemaskeerd: IP-, MAC- en IPv6-adressen, hostnames, gebruikersnamen, lokale paden, sessiecookies, VM- en segmentnamen en apparaat-ID's zijn verwijderd. Waar een officiële alias bestaat, staat die in de maskering, zoals `PFSENSE_MGMT_IP` of `PLC01_OT_IP`. Overige waarden zijn als `REDACTED_*` gemarkeerd. Zie het [saneringsrapport](M04-SANITIZATION-REPORT.md).
@@ -59,8 +59,8 @@ De netwerkarchitectuur en IT/OT-segmentatie van Hybrid-Theory documenteren en ve
 - De gepubliceerde PNG's zijn **afgeleiden**, geen originelen. Ze zijn uitsluitend gemaakt door pixels te maskeren en opnieuw op te slaan als RGB-PNG zonder metadata (geen EXIF- of tekst-chunks).
 - De SHA-256-waarden in de index, de fase-README's, de CSV en het [manifest](M04-SHA256SUMS.txt) horen bij deze **publieke afgeleiden**. Hashes van de private originelen worden bewust niet gepubliceerd.
 - De oorspronkelijke bestandsnamen (datum en tijd van de opname) en de indeling in 20 fasen zijn behouden. Daardoor blijft de chronologische samenhang met de private bron traceerbaar zonder die bron bloot te geven.
-- **Hersanering 3 december 2026:** alle publieke PNG's zijn opnieuw afgeleid. Twaalf fase-20-beelden kregen extra maskers op browsertabbladen, adresbalken, firewalllogregels en regelrijen. Elk beeld kreeg onderaan een zichtbare strook *SANITIZED EVIDENCE* die geen technische inhoud bedekt. Daardoor zijn alle SHA-256-waarden en bestandsgroottes vernieuwd.
-- Maskeringen bevatten alleen aliassen of `REDACTED_*`-labels. De koppeling tussen echte waarden en aliassen blijft privé, zoals het [publicatiebeleid](../../Governance/PUBLICATIEBELEID.md) voorschrijft.
+- **Hersanering 3 december 2026:** alle publieke PNG's zijn opnieuw afgeleid. Twaalf fase-20-beelden kregen extra maskers op browsertabbladen, adresbalken, firewalllogregels en regelrijen. Elk authentiek screenshot kreeg onderaan een zichtbare strook *SANITIZED EVIDENCE* die geen technische inhoud bedekt. De 51 fase-21-weergaven zijn gereconstrueerde tekstweergaven en dragen in plaats daarvan het label *CONTEXT EVIDENCE*; zij gelden uitsluitend als contextbewijs. Daardoor zijn alle SHA-256-waarden en bestandsgroottes vernieuwd.
+- Maskeringen bevatten alleen aliassen of `REDACTED_*`-labels. Waar een eerdere publieke versie de waarde nog toonde, is een neutraal `REDACTED_*`-masker gebruikt in plaats van een assetalias. De koppeling tussen echte waarden en aliassen blijft privé, zoals het [publicatiebeleid](../../Governance/PUBLICATIEBELEID.md) voorschrijft.
 
 ## 7. Evidence-aanvulling 19 november 2026
 

@@ -64,7 +64,7 @@ Een screenshot, een firewallregel en een connectiviteitstimeout zijn ieder afzon
 **Onderwerp:** `image(20261119-180132).png`  
 **Beschrijving:** OpenPLC-webinterface toont de runtime in gestopte toestand.  
 **Bewijsgrens:** Startstatus van de PLC, geen actief proces.  
-**SHA-256 (alleen publiek gesaneerde afgeleide):** `6c26b0ebbd6f7ed3ffbb348f38ae495bbdc6c29dc7ef28eedb5cf2fe0e5304c9`
+**SHA-256 (alleen publiek gesaneerde afgeleide):** `5cf6b27038cfe9f4dd23c639a7facdd47ed899a62c6c80f850930a1a77e2445b`
 
 ![M04-20261119-005 | CONFIG](<image(20261119-180132).png>)
 
@@ -75,7 +75,7 @@ Een screenshot, een firewallregel en een connectiviteitstimeout zijn ieder afzon
 **Onderwerp:** `image(20261119-180210).png`  
 **Beschrijving:** OpenPLC-dashboard toont de runtime na starten met een draaiende status.  
 **Bewijsgrens:** Runtime draait; HMI-verkeer is daarmee nog niet bewezen.  
-**SHA-256 (alleen publiek gesaneerde afgeleide):** `623dac05174950eaa2b0a20d638c9941c3822ec0deda32bcded946d96d045be6`
+**SHA-256 (alleen publiek gesaneerde afgeleide):** `3cf242713d305007cd7b004fa5993b97bb97b31b1e548a9e8ea13cb858487432`
 
 ![M04-20261119-006 | CONFIG](<image(20261119-180210).png>)
 
@@ -86,7 +86,7 @@ Een screenshot, een firewallregel en een connectiviteitstimeout zijn ieder afzon
 **Onderwerp:** `image(20261119-180325).png`  
 **Beschrijving:** FUXA toont de tags Motor_Start en Motor_Running met de op dat moment uitgelezen waarden.  
 **Bewijsgrens:** Een tagoverzicht bewijst niet automatisch een succesvol schrijfactiepad.  
-**SHA-256 (alleen publiek gesaneerde afgeleide):** `754aadfd7afc18d54b1cae7a91a2f169b7ba0ec1b845d93a9924b0c93b14e065`
+**SHA-256 (alleen publiek gesaneerde afgeleide):** `d070081262e941b2d8b3ac630207e6ffb43be185f2c3f3655784313bc40cacbc`
 
 ![M04-20261119-007 | TEST](<image(20261119-180325).png>)
 
@@ -97,7 +97,7 @@ Een screenshot, een firewallregel en een connectiviteitstimeout zijn ieder afzon
 **Onderwerp:** `image(20261119-180434).png`  
 **Beschrijving:** De FUXA-Home/Motor_Control-weergave is geopend.  
 **Bewijsgrens:** Navigatie naar het motorscherm; geen functietest.  
-**SHA-256 (alleen publiek gesaneerde afgeleide):** `6024407a7e8ceceb0bb0b0378adad206a00cd7bc23a8cb04ad62d1b909a13142`
+**SHA-256 (alleen publiek gesaneerde afgeleide):** `fd514e40df0e53459022c3d3ee4d5bcb1604f5b8a3d20dc56aab2731af06c798`
 
 ![M04-20261119-008 | CONFIG](<image(20261119-180434).png>)
 
@@ -108,7 +108,7 @@ Een screenshot, een firewallregel en een connectiviteitstimeout zijn ieder afzon
 **Onderwerp:** `image(20261119-180617).png`  
 **Beschrijving:** FUXA-editor toont de MainView-ontwerpruimte.  
 **Bewijsgrens:** Werkzaamheden aan HMI-visualisatie.  
-**SHA-256 (alleen publiek gesaneerde afgeleide):** `dc217be3b2a36d918a20c0b7564c4510f52f0d6c7c3af54c1d120d59fdb3add2`
+**SHA-256 (alleen publiek gesaneerde afgeleide):** `30ca2e2f26748819e2700f2c3c2b64b7e3472a3ea7c5dbaa837854406aa9ae28`
 
 ![M04-20261119-009 | CONFIG](<image(20261119-180617).png>)
 
@@ -119,7 +119,7 @@ Een screenshot, een firewallregel en een connectiviteitstimeout zijn ieder afzon
 **Onderwerp:** `image(20261119-180732).png`  
 **Beschrijving:** De Motor_Control-component is geselecteerd in de HMI-editor.  
 **Bewijsgrens:** Selectie van een UI-element, geen ingestelde actie aangetoond.  
-**SHA-256 (alleen publiek gesaneerde afgeleide):** `d63aa459c148a6a38d65fdc4c1761ea85c5f3c13d55a73faaf5b264590f7f5fc`
+**SHA-256 (alleen publiek gesaneerde afgeleide):** `c4b5c8ff693fe8e04a097b1e8326c2c42ae51aa581918ba3de3e83c7b44e2766`
 
 ![M04-20261119-010 | CONFIG](<image(20261119-180732).png>)
 
@@ -174,7 +174,7 @@ Een screenshot, een firewallregel en een connectiviteitstimeout zijn ieder afzon
 **Onderwerp:** `image(20261119-181536).png`  
 **Beschrijving:** FUXA leest Motor_Start en Motor_Running beide als 0 terug.  
 **Bewijsgrens:** Beperkte leesbackcontrole; end-to-end schrijf- en netwerkpad niet volledig bewezen.  
-**SHA-256 (alleen publiek gesaneerde afgeleide):** `50bdb7fc72800d65bb22f03dd886fd2b6d9fdd96fd2557664a33d61b73d26fda`
+**SHA-256 (alleen publiek gesaneerde afgeleide):** `eb639f11273f401dc44816314c4fe312de6563b1b9377c567e78d4e3b27cbe01`
 
 ![M04-20261119-015 | TEST](<image(20261119-181536).png>)
 
@@ -196,7 +196,7 @@ Een screenshot, een firewallregel en een connectiviteitstimeout zijn ieder afzon
 **Onderwerp:** `image(20261119-182004).png`  
 **Beschrijving:** PowerShell op de Lenovo-beheerhost test TCP/502 naar PLC01 en meldt een mislukte verbinding.  
 **Bewijsgrens:** Negatief testresultaat, maar de bronroute maakt de segmentatieclaim beperkt.  
-**SHA-256 (alleen publiek gesaneerde afgeleide):** `edfe9abc1bba469a5316ff5ec52a2ab0cedeeb8743a7372c4836b519ed16ba9c`
+**SHA-256 (alleen publiek gesaneerde afgeleide):** `65bacc1186869914635e5632c72b80f2301001964db4557cbc4c096adb034401`
 
 ![M04-20261119-017 | TEST](<image(20261119-182004).png>)
 
@@ -306,7 +306,7 @@ Een screenshot, een firewallregel en een connectiviteitstimeout zijn ieder afzon
 **Onderwerp:** `image(20261119-185019).png`  
 **Beschrijving:** pfSense-logs tonen geblokkeerde ICMP-pakketten van PLC01 richting LAB.  
 **Bewijsgrens:** Correlatie bij de mislukte PLC01→LAB-ping.  
-**SHA-256 (alleen publiek gesaneerde afgeleide):** `f43a21a543ef7ebe110e07439bea6f52bdfb24120dc611101122988b2f6197cf`
+**SHA-256 (alleen publiek gesaneerde afgeleide):** `70a94a0788c091eec13238c2a56852e9e60e232fad92a2475b6cc6d84c20a7f4`
 
 ![M04-20261119-027 | LOG](<image(20261119-185019).png>)
 
@@ -328,7 +328,7 @@ Een screenshot, een firewallregel en een connectiviteitstimeout zijn ieder afzon
 **Onderwerp:** `image(20261119-185239).png`  
 **Beschrijving:** pfSense registreert geblokkeerde ICMP-pakketten van PLC01 richting internet.  
 **Bewijsgrens:** Bevestigt blokkade van dit ICMP-verkeer.  
-**SHA-256 (alleen publiek gesaneerde afgeleide):** `ae7dd94131f2b598a994b34e0f1357590820d117fc6b8c77e4c27278e938e3ca`
+**SHA-256 (alleen publiek gesaneerde afgeleide):** `2984f2929068471fb9aea66a13325884d7e1c92b856a97220a9cbf7edde43267`
 
 ![M04-20261119-029 | LOG](<image(20261119-185239).png>)
 
@@ -483,7 +483,7 @@ Een screenshot, een firewallregel en een connectiviteitstimeout zijn ieder afzon
 **Onderwerp:** `image(20261119-194117).png`  
 **Beschrijving:** pfSense LAB-regeloverzicht toont de tijdelijke uitgaande regel uitgeschakeld en dat de wijziging is toegepast.  
 **Bewijsgrens:** Configuratiewijziging zichtbaar; effect toetsen met regressieproeven.  
-**SHA-256 (alleen publiek gesaneerde afgeleide):** `7dac29e09972f9cdef8c13cee5698c6443d6fdde8456858b8cb18e9df1392272`
+**SHA-256 (alleen publiek gesaneerde afgeleide):** `4ed523544372a80301f7e48440ca716e69df0361103336a56a12eb07f814f469`
 
 ![M04-20261119-043 | FIX](<image(20261119-194117).png>)
 
@@ -492,8 +492,8 @@ Een screenshot, een firewallregel en een connectiviteitstimeout zijn ieder afzon
 ### M04-20261119-044 | 2026-11-19 · TEST
 
 **Onderwerp:** `image(20261119-194505).png`  
-**Beschrijving:** CLIENT01 toont geslaagde DNS-resolutie en daarnaast eerdere mislukte verbindingsproeven.  
-**Bewijsgrens:** DNS-succes betekent niet dat OT-connectiviteit is toegestaan; historische regels apart beoordelen.  
+**Beschrijving:** Volledig afgeschermde weergave (volgens de registratie van CLIENT01); netwerkgegevens en testuitkomsten zijn in het gepubliceerde beeld niet zichtbaar.  
+**Bewijsgrens:** Geen zichtbaar bewijs van DNS-resolutie of connectiviteit; die uitkomst is uit dit beeld niet af te leiden en wordt hier niet geclaimd. Bestaande teststatussen zijn ongewijzigd.  
 **SHA-256 (alleen publiek gesaneerde afgeleide):** `977cf87f81c8374cf8a1ab138ea1c2e4c89d4aaaa358ce0ce42449c4e4501499`
 
 ![M04-20261119-044 | TEST](<image(20261119-194505).png>)
@@ -516,7 +516,7 @@ Een screenshot, een firewallregel en een connectiviteitstimeout zijn ieder afzon
 **Onderwerp:** `image(20261119-195238).png`  
 **Beschrijving:** pfSense OT-regeloverzicht toont een uitgeschakelde tijdelijke firewallregel.  
 **Bewijsgrens:** Regelstatus zichtbaar, geen volledige OT-policy-review.  
-**SHA-256 (alleen publiek gesaneerde afgeleide):** `1b455c00b75c0b7f6cb60d6325aab8de7ba654245690e54bd31bd9649f63f767`
+**SHA-256 (alleen publiek gesaneerde afgeleide):** `1db21b8935556be72a329f2d67117fefea462bf5f24b7dbbec7316edc3c39bb5`
 
 ![M04-20261119-046 | CONFIG](<image(20261119-195238).png>)
 

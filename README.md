@@ -50,11 +50,15 @@ Het [publieke Labs](Labs/README.md) koppelt tests aan gesaneerd bewijsmateriaal.
 
 **Synthetic infrastructure addresses.** The IPv4 addresses in the architecture diagrams, address plans and firewall and traffic-flow tables are **synthetic documentation addresses** from `10.84.0.0/16`. They keep the prefixes, subnet relationships, gateways, DHCP, NAT and firewall relationships, ports and test outcomes of the lab. They are not the real lab addresses, and no lab system uses them. The real addresses and their mapping stay private.
 
-This repository holds three kinds of material:
+This repository holds four kinds of material:
 
-- **Sanitized evidence:** screenshots from the real lab, marked *SANITIZED EVIDENCE*. Identifiers are irreversibly masked or replaced by official alias labels such as `PLC01_OT_IP`. Screenshots never show synthetic addresses.
+- **Sanitized evidence:** authentic screenshots from the real lab, marked *SANITIZED EVIDENCE*. Identifiers are irreversibly masked, replaced by official alias labels such as `PLC01_OT_IP`, or covered by neutral `REDACTED_*` masks. Screenshots never show synthetic addresses.
+- **Context evidence:** reconstructed text renderings of private originals, marked *CONTEXT EVIDENCE*. This applies to the 51 published M04 phase-21 renderings. They are not authentic screenshots and only provide context for the test results recorded in the evidence descriptions.
 - **Synthetic architecture representations:** diagrams and tables that describe the real lab with synthetic addresses. They are illustrations, not test evidence.
-- **Fictional educational examples:** the M05-MINI-01 case reports describe a fictional organisation and use marked RFC 5737 example addresses. They do not describe this lab.
+- **M05-MINI-01 case reports (PDF):** these reports combine three parts that must be read separately:
+  - a **fictional business case** (a fictional distribution centre), whose scenario and impact are hypothetical;
+  - **fictional example addressing**: marked RFC 5737 TEST-NET-1 addresses and locally administered MAC addresses. They are documentation examples, neither the real lab addresses nor the synthetic `10.84.0.0/16` addresses;
+  - **real M04 test results** from this lab, assessed within their recorded test scope. No new live tests were performed for the reports.
 
 ## Portfolio
 
