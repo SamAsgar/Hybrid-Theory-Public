@@ -16,7 +16,7 @@ De SIEM-agent op de HMI (Ubuntu 24.04.5) was na P4 geïnstalleerd maar inactief.
 | A.2 Rollback | Configuratieback-up met gelijke SHA-256 als het origineel | Scoped PASS; restore niet uitgevoerd |
 | A.3 Configuratie | Managerendpoint gezet op de bestaande agentpoort TCP/1514; automatische enrollment uitgeschakeld | Scoped PASS |
 | A.4 Validatie | Native configuratievalidator zonder fouten (exitcode 0) | Scoped PASS |
-| A.5 Managerstatus | Vier managerdiensten actief; de HMI-agent staat geregistreerd als *never connected* | Scoped PASS |
+| A.6 Managerstatus | Vier managerdiensten actief; de HMI-agent staat geregistreerd als *never connected* | Scoped PASS |
 
 Correctie: de manager draait op Amazon Linux 2023 (de OVA-basis), niet op Ubuntu. De [hardwarebaseline](../Governance/HARDWARE_BASELINE.md) is daarop aangepast.
 
