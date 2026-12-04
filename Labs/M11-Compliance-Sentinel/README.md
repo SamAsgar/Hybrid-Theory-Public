@@ -143,7 +143,7 @@ M11-Compliance-Sentinel/
 | <a id="idx-m05-mini-09"></a>M05-MINI-09 | [C04](C04_Network_Segmentation_OT/README.md) | Zones and Conduits | PLANNED | Sam | [Netwerkontwerp](../../Architectuur/NETWERKONTWERP.md) | — |
 | <a id="idx-m05-mini-15"></a>M05-MINI-15 | [C05](C05_Logging_Detection_Incident/README.md) | Log Coverage and Time Sync | PLANNED | Sam | privé daglog (niet publiek) | — |
 | <a id="idx-m05-mini-08"></a>M05-MINI-08 | [C05](C05_Logging_Detection_Incident/README.md) | Reporting Timeline Exercise | PLANNED | Sam | [Wet- en regelgevingskaders](../../Governance/WET_EN_REGELGEVING.md) | — |
-| <a id="idx-m05-mini-07"></a>M05-MINI-07 | [C06](C06_Backup_Recovery_Continuity/README.md) | Restore Evidence Review | PLANNED | Sam | [M02-herstelontwerp](../../Governance/M02-Phoenix-Recovery/README.md) | — |
+| <a id="idx-m05-mini-07"></a>M05-MINI-07 | [C06](C06_Backup_Recovery_Continuity/README.md) | Restore Evidence Review | PLANNED | Sam | [M02-herstelontwerp — Foundation V1.0](../M02-Phoenix-Recovery/README.md) | — |
 | <a id="idx-m05-mini-13"></a>M05-MINI-13 | [C07](C07_Hardening_Config_Change/README.md) | Baseline vs Reality | PLANNED | Sam | [Hardwarebaseline](../../Governance/HARDWARE_BASELINE.md) | — |
 | <a id="idx-m05-mini-16"></a>M05-MINI-16 | [C07](C07_Hardening_Config_Change/README.md) | Hypervisor Hardening Review | PLANNED | Sam | [M01-dossier](../M01-Hypervisor-Fortress/README.md) | — |
 | <a id="idx-m05-mini-06"></a>M05-MINI-06 | [C08](C08_Suppliers_Cloud_Third_Parties/README.md) | ICT Third-Party Register | PLANNED | Sam | [Hardwarebaseline](../../Governance/HARDWARE_BASELINE.md) | — |
@@ -237,7 +237,7 @@ Per casus, proportioneel en zonder verplichte volledige audit:
 | Missie | Wat M11 ervan gebruikt | Grens |
 |---|---|---|
 | [M01 Hypervisor Fortress](../M01-Hypervisor-Fortress/README.md) | VM-isolatie, de vastgelegde EXCEPTION, de hypervisor als gedeelde afhankelijkheid | M11 verandert geen HV-verdicts |
-| [M02 Phoenix Recovery](../../Governance/M02-Phoenix-Recovery/README.md) | Herstelbaarheid als voorwaarde voor betrouwbare controls | M11 claimt geen herstel; status volgt het M02-dossier |
+| [M02 Phoenix Recovery](../M02-Phoenix-Recovery/README.md) | Herstelbaarheid als voorwaarde voor betrouwbare controls | M11 claimt geen herstel; status volgt het M02-dossier |
 | [M03 Identity Dominion](../../Projectlogboeken/2026-11-01-ad-dns-domainjoin-gpo-samenvatting.md) | Identiteit en DNS als gedeelde afhankelijkheid, eigenaarschap van accounts | AD-basis alleen binnen de geteste scope PASS |
 | [M04 Network Citadel](../M04-Network-Citadel/README.md) | IT/OT-segmentatie als **eerste casus** (MINI-01) | M04 blijft **IN PROGRESS**; M11 accepteert geen M04-acceptatiecriteria |
 

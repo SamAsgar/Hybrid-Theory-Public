@@ -4,7 +4,7 @@
 |---|---|
 | **Sam** | **Sam & Lead Architect (mens)**; eindverantwoordelijk voor ontwerp, scope, toestemming, bewijs en risicoacceptatie |
 | **ChatGPT** | **Engineering Orchestrator (AI)**; implementatiebegeleiding, samenhang, troubleshooting en testbare documentatie |
-| **Claude** | **Critical Security Auditor & Chaos Engineer (AI)**; gerichte tweede securitybeoordeling waar passend, afhankelijkheden en weerbaarheid; geen formeel onafhankelijke audit |
+| **Claude** | **Critical Security Auditor & Chaos Engineer (AI)**; gerichte tweede securitybeoordeling waar passend, afhankelijkheden en weerbaarheid; geen formeel onafhankelijke audit — een onafhankelijke audit volgt uitsluitend op expliciet bevel van Sam ([PUB-DEC-004](../Governance/BESLUITENLOG.md#pub-dec-004)) |
 | **Microsoft Copilot** | **Microsoft Specialist & Automation Engineer (AI)**; Windows Server, Active Directory, Entra, Azure, PowerShell |
 | **GitHub Copilot** | **Coding & Automation Assistant (AI)**; scripts, IaC, code-review en testautomatisering |
 

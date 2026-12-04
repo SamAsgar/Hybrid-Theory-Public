@@ -1,6 +1,6 @@
 # Architectuur | Hybrid-Theory
 
-**Bijgewerkt:** 3 december 2026 (synthetische adressen, HT-025); diagrammen stand 27 november 2026 · **Bron:** private architectuur en M04-testmatrix (stand 27 november; diagram A van 15, 20 en 21 november als momentopname bewaard; ontwerp diagram B: 5 november) · **Weergave:** gesaneerd, met synthetische adressen en officiële aliassen.
+**Bijgewerkt:** 3 december 2026 (synthetische adressen, [PUB-DEC-004](../Governance/BESLUITENLOG.md#pub-dec-004)); diagrammen stand 27 november 2026 · **Bron:** private architectuur en M04-testmatrix (stand 27 november; diagram A van 15, 20 en 21 november als momentopname bewaard; ontwerp diagram B: 5 november) · **Weergave:** gesaneerd, met synthetische adressen en officiële aliassen.
 
 Deze map beschrijft de netwerkarchitectuur van het Hybrid-Theory-lab in twee lagen: wat er nu staat (diagram A) en waar het ontwerp naartoe gaat (diagram B). Adressen worden getoond als **synthetische adressen** uit het documentaire blok `10.84.0.0/16`, met de **officiële alias** als aanvullende naam, bijvoorbeeld `10.84.70.13/24` (`PLC01_OT_IP`). Synthetische adressen zijn geen werkelijke labwaarden en worden in geen enkel labsysteem gebruikt. Prefixen, subnetrelaties, gateways, DHCP-, NAT- en firewallrelaties, poorten en testuitkomsten zijn behouden. De werkelijke waarden en de vertaling blijven privé. Gesaneerde schermafbeeldingen tonen alleen aliassen of maskers, nooit synthetische adressen. Zie het [synthetische adresplan](#12-synthetisch-adresplan-sna).
 
@@ -69,7 +69,7 @@ De verkeersstromen met hun teststatus staan in [Netwerkontwerp §1.1](NETWERKONT
 | VMware NAT, DNS-peer en tweede peer | WAN-SIM | `10.84.20.3` / `10.84.20.250` | `NET_02_DNS_IP` / `NET_02_PEER_02_IP` | `NET_02_DNS_MAC` / `NET_02_PEER_02_MAC` | functie tweede peer onbekend |
 | Fysieke labhost | thuisnetwerk | geen (PENDING_CAPTURE) | `LENOVO_HOST_IP` (PENDING_CAPTURE) | geen alias | — |
 | Thuisrouter | thuisnetwerk | geen (PENDING_CAPTURE) | `HOME_ROUTER_IP` (PENDING_CAPTURE) | geen alias | identiteit niet bevestigd |
-| Recoveryserver (M02) | thuisnetwerk | geen (PENDING_CAPTURE) | `RECOVERY_MACBOOK_IP` (PENDING_CAPTURE) | geen alias | **PLANNED** |
+| Recoveryserver (M02, historisch ontwerp v0.5.1) | thuisnetwerk | geen (PENDING_CAPTURE) | `RECOVERY_MACBOOK_IP` (PENDING_CAPTURE) | geen alias | **PLANNED** |
 
 **Leesregels:**
 
@@ -81,7 +81,7 @@ De verkeersstromen met hun teststatus staan in [Netwerkontwerp §1.1](NETWERKONT
 
 ### 1.2 Synthetisch adresplan (SNA)
 
-Volgens Owner-besluit HT-025 (3 december 2026) gebruikt de publieke architectuur het documentaire blok `10.84.0.0/16`. Elk synthetisch prefix staat voor precies één werkelijk netwerk; de werkelijke prefixen en de vertaling blijven privé. Een synthetisch derde octet zegt niets over het werkelijke prefix.
+Volgens eigenaarbesluit [PUB-DEC-004](../Governance/BESLUITENLOG.md#pub-dec-004) (3 december 2026) gebruikt de publieke architectuur het documentaire blok `10.84.0.0/16`. Elk synthetisch prefix staat voor precies één werkelijk netwerk; de werkelijke prefixen en de vertaling blijven privé. Een synthetisch derde octet zegt niets over het werkelijke prefix.
 
 | Netwerk | Synthetisch prefix | Status |
 |---|---|---|
@@ -112,7 +112,7 @@ Volgens Owner-besluit HT-025 (3 december 2026) gebruikt de publieke architectuur
 - **Bestaande netwerken (diagram A):** WAN-SIM, MGMT, LAB en OT zijn **IMPLEMENTED**.
 - **HT-C-010-doelzones:** van de zes doelzones bestaat alleen OT al als eigen segment. IT-servers, IT-clients, Security, private services en GNS3 zijn als afzonderlijke zones **PLANNED**; hun systemen staan nu in het LAB of in het losstaande GNS3-testnet.
 - **Azure:** de ontwerpbaseline bevat **twee** voorgestelde subscriptions, elk met een eigen VNet. Niets is gedeployed. **PLANNED.**
-- **M02 Phoenix Recovery:** recoveryserver buiten de labzones en een onafhankelijk offsite-pad. Geen restore getest. **PLANNED.**
+- **M02 Phoenix Recovery:** de actuele leidende architectuur is [Foundation V1.0](../Labs/M02-Phoenix-Recovery/README.md): herstel van maximaal vier assets uit twee onafhankelijke, versleutelde providers. De recoveryserver buiten de labzones in diagram B komt uit het historische ontwerp v0.5.1. Geen restore getest. **PLANNED / NOT BASELINED.**
 
 De doelverbindingen staan in [Netwerkontwerp §2](NETWERKONTWERP.md#2-ht-c-010-doelarchitectuur-en-toekomstige-netwerkgrenzen).
 
@@ -126,7 +126,7 @@ De doelverbindingen staan in [Netwerkontwerp §2](NETWERKONTWERP.md#2-ht-c-010-d
 | Wazuh SIEM | Manager/indexer/dashboard gestart, dashboardlogin bereikt | Actieve agentverbinding, agentingestie, detectie en een eigen Security-zone (vóór P3 0 geregistreerde remote agents) |
 | GNS3 en Wireshark | Gescheiden VPCS-switch-test met ARP/ICMP | Uitgebreid netwerk, isolatie en routevalidatie |
 | FUXA01 en PLC01 (OT) | Beide in OT; na correctie start OpenPLC bij een tweede PLC01-reboot automatisch in RUN-modus; FUXA herverbindt en een START→STOP-cyclus met PLC-readback is op 19 november **TESTED / scoped PASS** | Formele eigenaarreview AC01–AC03, authenticatie/TLS, integrale OT-segmentatie (AC04/AC07) en hersteltest |
-| Phoenix Recovery M02 | Architectuur B ontworpen | Onafhankelijke recoveryhost, offsite en restoretest |
+| Phoenix Recovery M02 | Foundation V1.0: herstel uit twee onafhankelijke providers ontworpen | Herstelvalidatie, provideronafhankelijkheid en restoretest; **PLANNED / NOT BASELINED** |
 | Azure / Entra / Arc | Architectuurvoorstel | Twee afzonderlijke subscriptions/VNets, kostenreview en deployment |
 
 **Bewijsregel:** een geïnstalleerde VM of werkend dashboard is niet automatisch een voltooide securitycontrole. Losse tests gelden alleen binnen hun gedocumenteerde scope.
@@ -158,7 +158,8 @@ De versies van 15 november, [diagram A](diagrammen/HT-ARCHITECTUUR-A-HUIDIG-PUBL
 - [pfSense-plan](PFSENSE_PLAN.md)
 - [Linux/Cockpit](LINUX_COCKPIT_SERVICE.md)
 - [Azure free-first doelontwerp](VOORBEELDMODEL-HYBRIDE-TOPOLOGIE-AZURE-GRATIS.md)
-- [M02 Phoenix Recovery](../Governance/M02-Phoenix-Recovery/README.md)
+- [M02 Phoenix Recovery — Foundation V1.0](../Labs/M02-Phoenix-Recovery/README.md)
+- [Historisch M02-ontwerp v0.5.1](../Governance/M02-Phoenix-Recovery/README.md)
 
 **Publicatiegrens:** deze figuren en tabellen zijn gesaneerd; een volledige review van repo-historie, issues en alle artifacts blijft een aparte controle. Zie het [publicatiebeleid](../Governance/PUBLICATIEBELEID.md).
 

@@ -8,6 +8,8 @@
 **Onderzoeksmethode:** CAT/ACE v0.4  
 **Bewijsstatus:** Ontwerpbeoordeling uitgevoerd; **geen uitgevoerde of geslaagde M02-hersteltests aangetoond**
 
+> **Historische ontwerpstand.** Dit document blijft ongewijzigd bewaard. De actuele leidende publieke M02-architectuur is [Foundation V1.0](../../Labs/M02-Phoenix-Recovery/README.md) (**PLANNED / NOT BASELINED**).
+
 > **Leeswijzer voor stakeholders:** Dit document beschrijft het gekozen *ontwerp*, de te onderzoeken beveiligingsmaatregelen en het geplande bewijs. Woorden zoals "voorzien", "beoogd" en "te valideren" betekenen nadrukkelijk **niet** dat een maatregel al is geïmplementeerd. Een AI-ontwerpreview is geen onafhankelijke audit, ISO-certificering of technisch herstelbewijs.
 
 ## 1. Doel en besluit
