@@ -25,6 +25,8 @@ Bestaande, valide PASS-tests worden hergebruikt zolang configuratie en scope ong
 
 Sam: **Sam & Lead Architect (mens)**. ChatGPT: **Engineering Orchestrator (AI)**. Claude: **Critical Security Auditor & Chaos Engineer (AI)**. Microsoft Copilot: **Microsoft Specialist & Automation Engineer (AI)**. GitHub Copilot: **Coding & Automation Assistant (AI)**. De rollen zijn ondersteunend; Sam beslist over scope en risicoacceptatie. Een gerichte tweede AI-beoordeling is geen formele onafhankelijke audit.
 
+Sinds [PUB-DEC-004](BESLUITENLOG.md#pub-dec-004) geldt bovendien (OCAP): een onafhankelijke audit vindt uitsluitend plaats op expliciet bevel van Sam, door een ander AI-systeem dan de uitvoerder. De auditor adviseert **PASS**, **CONDITIONAL PASS** of **FAIL** en wijzigt, commit of merget niets zonder afzonderlijke opdracht. Sam beslist over acceptatie en merge. Er zijn geen autonome reviewrondes of procedurele stop-gates.
+
 ## 5. Technische scope en publicatie
 
 - Geen ongeautoriseerde toegang tot andermans systemen of het privé-thuisnetwerk.

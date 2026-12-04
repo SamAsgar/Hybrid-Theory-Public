@@ -71,3 +71,16 @@ M05-uitvoering **PENDING**, MS01 **NOT ACHIEVED**, exitcriteria **DRAFT**, CAT/A
 5. De bestaande mapstructuur blijft behouden; aanvullende inhoud is in bestaande documenten opgenomen. Het [Mission Dashboard](../Labs/README.md) is het centrale overzicht.
 
 **Status:** dit besluit wijzigt geen testverdicts en promoveert geen status. Geen missie heeft een baseline of milestone bereikt. Een onafhankelijke review is niet uitgevoerd.
+
+<a name="pub-dec-004"></a>
+
+## PUB-DEC-004 | 03-12-2026 | Synthetische adressering, selectieve gesaneerde bewijsbeelden en onafhankelijke audit op eigenaarbevel (OCAP)
+
+**Besluit van Sam (03-12-2026), hier gesaneerd weergegeven:**
+
+1. **Synthetische adressering (SNA).** `10.84.0.0/16` is het enige synthetische IPv4-blok voor afgeleide labdocumentatie. De mapping per asset en interface blijft uitsluitend privaat. De live configuratie wijzigt niet.
+2. **Bewijsbeelden.** De eerdere screenshotvrije richting is vervangen door selectieve publicatie van gesaneerde afgeleide kopieën met technische meerwaarde, conform het [publicatiebeleid](PUBLICATIEBELEID.md). Originelen blijven privaat; de Git-geschiedenis wordt niet herschreven. Bewijsbeelden blijven als categorie **LOCKED** tot een afzonderlijk eigenaarbesluit.
+3. **Twee repositories.** De private en de publieke repository blijven beide bestaan; er volgt geen rebuild, verwijdering of nieuwe repository.
+4. **OCAP — onafhankelijke audit op eigenaarbevel.** Een onafhankelijke audit vindt uitsluitend plaats op expliciet bevel van Sam, door een ander AI-systeem dan de uitvoerder. De auditor adviseert **PASS**, **CONDITIONAL PASS** of **FAIL** en wijzigt, commit of merget niets zonder afzonderlijke opdracht. Sam beslist over acceptatie en merge. Er zijn geen autonome reviewrondes of procedurele stop-gates.
+
+**Status:** dit besluit is geen publicatieautorisatie en wijzigt geen testverdicts, acceptatiecriteria, live configuratie of repository-instellingen. Eerdere publicatiebesluiten en het open restrisico rond historische publicaties blijven ongewijzigd.

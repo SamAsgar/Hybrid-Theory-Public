@@ -37,7 +37,7 @@ Alle criteria staan ook als AC-rij in de [mastertestmatrix](../MASTER-TEST-MATRI
 
 ## Bewijs en projectlogs
 
-[Herstelarchitectuur en status](../../Governance/M02-Phoenix-Recovery/README.md) · [Onderzoeksdag 4 november](../../Projectlogboeken/2026-11-04-onderzoeksdag-phoenix-recovery-private-cloud.md) · [AD-herstelgrens](../../Projectlogboeken/2026-11-01-ad-dns-domainjoin-gpo-samenvatting.md)
+[Historisch ontwerp v0.5.1 en beoordelingsstatus](../../Governance/M02-Phoenix-Recovery/README.md) · [Onderzoeksdag 4 november](../../Projectlogboeken/2026-11-04-onderzoeksdag-phoenix-recovery-private-cloud.md) · [AD-herstelgrens](../../Projectlogboeken/2026-11-01-ad-dns-domainjoin-gpo-samenvatting.md)
 
 ## Lessons learned
 

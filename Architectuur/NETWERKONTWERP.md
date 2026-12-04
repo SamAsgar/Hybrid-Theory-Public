@@ -1,6 +1,6 @@
 # Netwerkontwerp en beveiligingsgrenzen | Hybrid-Theory
 
-**Bijgewerkt:** 3 december 2026 (synthetische adressen, HT-025); inhoud 21 november 2026 (managementtests en F24-eindmeting van 21 november; diagram A gedateerd 21 november, versie van 20 november als momentopname bewaard; 19-november-regressie, CORE C2-deeltests en statusnotities van diagram B: 20 november) · **Classificatie:** gesaneerde architectuurpublicatie · **Herkomst:** private architectuur en HT-C-010.
+**Bijgewerkt:** 3 december 2026 (synthetische adressen, [PUB-DEC-004](../Governance/BESLUITENLOG.md#pub-dec-004)); inhoud 21 november 2026 (managementtests en F24-eindmeting van 21 november; diagram A gedateerd 21 november, versie van 20 november als momentopname bewaard; 19-november-regressie, CORE C2-deeltests en statusnotities van diagram B: 20 november) · **Classificatie:** gesaneerde architectuurpublicatie · **Herkomst:** private architectuur en HT-C-010.
 
 Dit document heeft twee lagen die niet door elkaar mogen lopen: de **geobserveerde situatie** (§1) en de **doelarchitectuur HT-C-010** (§2–§3). Adressen staan als synthetisch adres uit `10.84.0.0/16` met de officiële alias erbij; de [componenttabel](README.md#11-componenten-zones-en-officiële-aliassen) en het [synthetische adresplan](README.md#12-synthetisch-adresplan-sna) staan in Architecture.
 
@@ -19,7 +19,7 @@ Dit document heeft twee lagen die niet door elkaar mogen lopen: de **geobserveer
 | Recovery | M02 Phoenix Recovery | **PLANNED**; onafhankelijke restore niet aangetoond |
 | Azure | Arc/Entra/VNets | **PLANNED**; niet gedeployed |
 
-Deze gegevens komen uit gedateerde sessielogs en zijn **geen nieuwe live-meting**. pfSense heeft vier interfaces: WAN, LAN/MGMT, LAB en OT. Werkelijke adressen en hun vertaling worden niet gepubliceerd; de getoonde adressen zijn synthetisch (HT-025).
+Deze gegevens komen uit gedateerde sessielogs en zijn **geen nieuwe live-meting**. pfSense heeft vier interfaces: WAN, LAN/MGMT, LAB en OT. Werkelijke adressen en hun vertaling worden niet gepubliceerd; de getoonde adressen zijn synthetisch ([PUB-DEC-004](../Governance/BESLUITENLOG.md#pub-dec-004)).
 
 ### 1.1 Huidige verkeersstromen (stand 21 november 2026)
 
@@ -59,11 +59,11 @@ De doelarchitectuur scheidt IT-servers, clients, private services, Security/Wazu
 | IT- en OT-agents | Wazuh | Alleen toegestaan agentverkeer; end-to-end ingestie nog te testen |
 | FUXA01 | PLC01 | Strikt begrensde Modbus-communicatie (TCP/502) binnen de OT-zone; verkeer binnen hetzelfde segment loopt niet via de firewall. Deeltest **TESTED** (15 nov.) |
 | IT-services | Azure | Alleen compatibele en toegestane uitgaande HTTPS-/proxyverbindingen |
-| Labhost | Recovery-host/offsite | Onafhankelijke M02-back-uproutes volgens goedgekeurd herstelontwerp |
+| Labhost | Twee onafhankelijke providers (M02) | Versleutelde back-uproutes volgens [M02 Foundation V1.0](../Labs/M02-Phoenix-Recovery/README.md); de recovery-host in figuur B komt uit het historische ontwerp v0.5.1 |
 
 ## 3. Recovery en Azure
 
-De M02-doelarchitectuur houdt een toekomstige recoveryhost **buiten de virtuele labzones** en voorziet in een zelfstandig offsite-back-uppad. Geen restore-PASS of werkende immutable retentie wordt geclaimd.
+De actuele leidende M02-architectuur is [Foundation V1.0](../Labs/M02-Phoenix-Recovery/README.md): herstel van maximaal vier assets uit twee onafhankelijke, versleutelde providers (**PLANNED / NOT BASELINED**). Het [historische ontwerp v0.5.1](../Governance/M02-Phoenix-Recovery/README.md), zichtbaar in figuur B, plaatste een toekomstige recoveryhost **buiten de virtuele labzones** met een zelfstandig offsite-back-uppad. Geen restore-PASS of werkende immutable retentie wordt geclaimd.
 
 De HT-C-010-baseline gebruikt **twee** voorgestelde subscriptions, elk met een eigen VNet: één voor management en één voor private-cloudoefeningen. Azure Arc vereist **op zichzelf geen VNet**. Geen cloudresource of kosten zijn op basis van deze afbeelding geautoriseerd of geïmplementeerd.
 
