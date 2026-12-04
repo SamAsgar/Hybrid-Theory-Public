@@ -37,6 +37,7 @@ De oorspronkelijke logs vormen **historische momentopnamen of later afgeleide ra
 | 28–30 november | [Architectuur, technische documentatie en assurance](2026-11-30-projectoverzicht-48uur.md) | Gesaneerd 48-uursvoortgangslog; documentaire migratie, assurance en onderhoud; technische gates blijven open |
 | 30 november | [M04 · AC05 P5-A preflight en agentconfiguratie](2026-11-30-m04-ac05-p5a-preflight-agentconfiguratie.md) | Preflight en configuratie scoped PASS; geen activatie |
 | 30 november–1 december | [M04 · AC05 P5: agentregistratie, agentverbinding en gezondheid](2026-12-01-m04-ac05-p5-agentverbinding-en-gezondheid.md) | Geauthenticeerde agentverbinding, resources en regressie scoped PASS volgens log; autostart CONFIGURED; registratie P5 in de matrix PENDING; P6 en AC05 PENDING |
+| 4 december | [Governance en architectuurharmonisatie](2026-12-04-governance-en-architectuurharmonisatie.md) | Documentaire afstemming PUB-DEC-004 en M02 Foundation; geen nieuwe technische acceptatie |
 
 **Actueel overzicht:** [roadmap en missies M01–M11](ROADMAP.md) · [Mission Dashboard](../Labs/README.md) · [mastertestmatrix](../Labs/MASTER-TEST-MATRIX.csv). De volledige oorspronkelijke engineeringdiscussie is niet overgenomen; dit overzicht bevat uitsluitend bestaande bestanden.
 
