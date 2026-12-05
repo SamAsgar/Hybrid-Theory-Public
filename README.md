@@ -43,7 +43,7 @@ Elf missies bestrijken de onderliggende systemen, herstel, identiteit, netwerkbe
 | [M08 · Socially Awkward Engineering](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/91) | Gepland: een tabletop over misbruik van gezag, met fictieve rollen. |
 | [M09 · Process Flows](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/92) | Gepland: een uitdienstproces tot en met het intrekken van alle toegang. |
 | [M10 · When Shit Hits the Fan](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/93) | Gepland: één omkeerbare crisis als integratietest van detectie en herstel. |
-| [M11 · Compliance Sentinel](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/46) | Beoordeelt het bewijs van de andere missies. Vier frameworkpilots op M04 staan op review open; de eerste casus (M05-MINI-01) is IN PROGRESS. [Educatief dossier](Labs/M11-Compliance-Sentinel/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/README.md). |
+| [M11 · Compliance Sentinel](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/46) | Beoordeelt het bewijs van de andere missies. Vier frameworkpilots op M04 staan op review open; de eerste casus (M05-MINI-01) is IN PROGRESS. [Educatief dossier](Labs/M11-Compliance-Sentinel/Assessment-Labs/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/README.md). |
 
 [Mission Dashboard](Labs/README.md) · [Mastertestmatrix](Labs/MASTER-TEST-MATRIX.csv) (56 acceptatiecriteria, 40 geregistreerde tests) · [Roadmap](Projectlogboeken/ROADMAP.md)
 
@@ -75,7 +75,7 @@ Alleen competenties met gepubliceerd bewijs staan hier; geplande onderwerpen sta
 | Identiteit en groepsbeleid | [AD/DNS/GPO](Projectlogboeken/2026-11-01-ad-dns-domainjoin-gpo-samenvatting.md) | Basistests binnen scope |
 | Hypervisorhardening | [M01-bewijsindex](Labs/M01-Hypervisor-Fortress/EVIDENCE-INDEX.md) | Deelcontroles; één EXCEPTION |
 | Bewijsdiscipline en sanering | [Statuslegenda](Governance/STATUSLEGENDA.md), [saneringsrapport M04](Labs/M04-Network-Citadel/M04-SANITIZATION-REPORT.md) | Methodiek, geen externe audit |
-| Control-assessment (ISO/IEC 27001) | [M05-MINI-01](Labs/M11-Compliance-Sentinel/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/README.md) | Educatief; formele acceptatie PENDING |
+| Control-assessment (ISO/IEC 27001) | [M05-MINI-01](Labs/M11-Compliance-Sentinel/Assessment-Labs/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/README.md) | Educatief; formele acceptatie PENDING |
 
 ## Bewijs en logboeken
 

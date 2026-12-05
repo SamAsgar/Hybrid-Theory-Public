@@ -51,7 +51,7 @@ De gesaneerde matrix is de bron; ruwe logs en interface-identifiers zijn niet pu
 
 ## Bronnen
 - [Gesaneerde M04-testmatrix, peilcommit 24-11-2026](https://github.com/SamAsgar/Hybrid-Theory-Public/blob/8989e267225aa3075a6534772e14041eb6d1b83f/Portfolio/M04-Network-Citadel/M04-AC04-AC07-TESTMATRIX.csv)
-- [M04-overzicht](../../../M04-Network-Citadel/README.md)
-- [M05-methodiek en kaderselectie](../../README.md)
+- [M04-overzicht](../../../../M04-Network-Citadel/README.md)
+- [M05-methodiek en kaderselectie](../../../README.md)
 - [ISO/IEC 27001:2022 (catalogus)](https://www.iso.org/standard/27001)
 

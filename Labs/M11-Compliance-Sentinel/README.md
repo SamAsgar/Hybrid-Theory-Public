@@ -52,7 +52,7 @@ Tussen "er staat een firewallregel" en "het risico is aantoonbaar beheerst en de
 
 > Hoe maken we de stap van een technische observatie naar een controleerbare uitspraak over risico, verantwoordelijkheid, werking en eventuele resterende afwijkingen, zonder compliance te verwarren met bewezen veiligheid?
 
-Controlgerichte assessments beoordelen maatregelen vaak één voor één. M11 onderzoekt daarnaast wat er gebeurt als meerdere controls van dezelfde component afhangen ([05.7 Systemic Risk](Methodiek/05.7_Systemic_Risk/README.md)). De [academische achtergrond](../../Onderzoek/Academische-Referenties/README.md) over systemisch risico en spillover is daarbij een **inspiratiebron, geen gevalideerde methode**.
+Controlgerichte assessments beoordelen maatregelen vaak één voor één. M11 onderzoekt daarnaast wat er gebeurt als meerdere controls van dezelfde component afhangen ([05.7 Systemic Risk](Research/Methodiek/05.7_Systemic_Risk/README.md)). De [academische achtergrond](../../Onderzoek/Academische-Referenties/README.md) over systemisch risico en spillover is daarbij een **inspiratiebron, geen gevalideerde methode**.
 
 ## 3. Permanente mission lifecycle
 
@@ -85,15 +85,15 @@ De naam chapter is voorbehouden aan C01–C10. Onderzoekshoofdstukken 05.1–05.
 
 | # | Methodiek | Kernvraag |
 |---|---|---|
-| 05.1 | [Scope & Applicability](Methodiek/05.1_Scope_and_Applicability/README.md) | Welke eisen en kaders zijn voor deze casus van toepassing, voor wie, en waarom? |
-| 05.2 | [Risk-to-Control Traceability](Methodiek/05.2_Risk_to_Control_Traceability/README.md) | Is de keten asset → dreiging → risico → eigenaar → control → bewijs → besluit herleidbaar? |
-| 05.3 | [Control Effectiveness](Methodiek/05.3_Control_Effectiveness/README.md) | Is de control goed ontworpen, aantoonbaar geïmplementeerd én werkend? |
-| 05.4 | [Gaps & Exceptions](Methodiek/05.4_Gaps_and_Exceptions/README.md) | Welke afwijkingen, uitzonderingen en restrisico's bestaan er, en wie draagt ze? |
-| 05.5 | [Assurance & Independence](Methodiek/05.5_Assurance_and_Independence/README.md) | Wat mag een interne, externe, hybride of AI-ondersteunde review wél en níét claimen? |
-| 05.6 | [Cost & Efficiency](Methodiek/05.6_Cost_and_Efficiency/README.md) | Wat kost beheersing en beoordeling, en bestaat er een even veilig, goedkoper alternatief? |
-| 05.7 | [Systemic Risk](Methodiek/05.7_Systemic_Risk/README.md) | Welke gedeelde afhankelijkheden laten één falende component meerdere controls tegelijk raken? |
+| 05.1 | [Scope & Applicability](Research/Methodiek/05.1_Scope_and_Applicability/README.md) | Welke eisen en kaders zijn voor deze casus van toepassing, voor wie, en waarom? |
+| 05.2 | [Risk-to-Control Traceability](Research/Methodiek/05.2_Risk_to_Control_Traceability/README.md) | Is de keten asset → dreiging → risico → eigenaar → control → bewijs → besluit herleidbaar? |
+| 05.3 | [Control Effectiveness](Research/Methodiek/05.3_Control_Effectiveness/README.md) | Is de control goed ontworpen, aantoonbaar geïmplementeerd én werkend? |
+| 05.4 | [Gaps & Exceptions](Research/Methodiek/05.4_Gaps_and_Exceptions/README.md) | Welke afwijkingen, uitzonderingen en restrisico's bestaan er, en wie draagt ze? |
+| 05.5 | [Assurance & Independence](Research/Methodiek/05.5_Assurance_and_Independence/README.md) | Wat mag een interne, externe, hybride of AI-ondersteunde review wél en níét claimen? |
+| 05.6 | [Cost & Efficiency](Research/Methodiek/05.6_Cost_and_Efficiency/README.md) | Wat kost beheersing en beoordeling, en bestaat er een even veilig, goedkoper alternatief? |
+| 05.7 | [Systemic Risk](Research/Methodiek/05.7_Systemic_Risk/README.md) | Welke gedeelde afhankelijkheden laten één falende component meerdere controls tegelijk raken? |
 
-**Navigatie:** [05.1](Methodiek/05.1_Scope_and_Applicability/README.md) · [05.2](Methodiek/05.2_Risk_to_Control_Traceability/README.md) · [05.3](Methodiek/05.3_Control_Effectiveness/README.md) · [05.4](Methodiek/05.4_Gaps_and_Exceptions/README.md) · [05.5](Methodiek/05.5_Assurance_and_Independence/README.md) · [05.6](Methodiek/05.6_Cost_and_Efficiency/README.md) · [05.7](Methodiek/05.7_Systemic_Risk/README.md) · [CAT/ACE v0.4](../../Governance/CAT_ACE_v0.4.md) · [Wet- en regelgevingskaders](../../Governance/WET_EN_REGELGEVING.md) · [Statuslegenda](../../Governance/STATUSLEGENDA.md) · [M04-dossier (eerste casus)](../M04-Network-Citadel/README.md) · [Roadmap](../../Projectlogboeken/ROADMAP.md)
+**Navigatie:** [05.1](Research/Methodiek/05.1_Scope_and_Applicability/README.md) · [05.2](Research/Methodiek/05.2_Risk_to_Control_Traceability/README.md) · [05.3](Research/Methodiek/05.3_Control_Effectiveness/README.md) · [05.4](Research/Methodiek/05.4_Gaps_and_Exceptions/README.md) · [05.5](Research/Methodiek/05.5_Assurance_and_Independence/README.md) · [05.6](Research/Methodiek/05.6_Cost_and_Efficiency/README.md) · [05.7](Research/Methodiek/05.7_Systemic_Risk/README.md) · [CAT/ACE v0.4](../../Governance/CAT_ACE_v0.4.md) · [Wet- en regelgevingskaders](../../Governance/WET_EN_REGELGEVING.md) · [Statuslegenda](../../Governance/STATUSLEGENDA.md) · [M04-dossier (eerste casus)](../M04-Network-Citadel/README.md) · [Roadmap](../../Projectlogboeken/ROADMAP.md)
 
 ### Mapstructuur
 
@@ -116,16 +116,16 @@ M11-Compliance-Sentinel/
 
 | Chapter | Onderzoeksvraag |
 |---|---|
-| [C01 · Governance, scope en ISMS](C01_Governance_Scope_ISMS/README.md) | Voor welke organisatie, activiteit en periode geldt een eis, wie beslist over uitzonderingen en hoe hangen de ISMS-eisen samen? |
-| [C02 · Risicomanagement](C02_Risk_Management/README.md) | Is één geregistreerd risico te volgen tot eigenaar, behandeling, besluit en herbeoordeling? |
-| [C03 · Identiteit en toegang](C03_Identity_and_Access/README.md) | Welke toegang is toegekend, welke toegang is nodig en wie heeft het verschil beoordeeld? |
-| [C04 · OT-netwerksegmentatie](C04_Network_Segmentation_OT/README.md) | Welke uitspraak over de gekozen OT-grens dragen het ontwerp, de testbron en de waarnemingen? |
-| [C05 · Logging, detectie en incidenten](C05_Logging_Detection_Incident/README.md) | Zijn een detectie en het daaropvolgende meldbesluit met betrouwbare tijdstippen te reconstrueren? |
-| [C06 · Back-up, herstel en continuïteit](C06_Backup_Recovery_Continuity/README.md) | Welke herstelclaim draagt een gedocumenteerde herstelproef? |
-| [C07 · Hardening en configuratiewijzigingen](C07_Hardening_Config_Change/README.md) | Hoe verhoudt de waargenomen configuratie zich tot de gekozen baseline? |
-| [C08 · Leveranciers, cloud en ICT-derden](C08_Suppliers_Cloud_Third_Parties/README.md) | Welke externe ICT-diensten en contractuele relaties vallen binnen de afgebakende inventaris? |
-| [C09 · Privacy en publicatie](C09_Privacy_Publication/README.md) | Wat is vrijgegeven, door wie, en wat kunnen afzonderlijke openbare passages samen onthullen? |
-| [C10 · CAT/ACE](C10_CAT_ACE/README.md) | Welke claims, afhankelijkheden en kosten van de eigen methode zijn aantoonbaar? |
+| [C01 · Governance, scope en ISMS](Assessment-Labs/C01_Governance_Scope_ISMS/README.md) | Voor welke organisatie, activiteit en periode geldt een eis, wie beslist over uitzonderingen en hoe hangen de ISMS-eisen samen? |
+| [C02 · Risicomanagement](Assessment-Labs/C02_Risk_Management/README.md) | Is één geregistreerd risico te volgen tot eigenaar, behandeling, besluit en herbeoordeling? |
+| [C03 · Identiteit en toegang](Assessment-Labs/C03_Identity_and_Access/README.md) | Welke toegang is toegekend, welke toegang is nodig en wie heeft het verschil beoordeeld? |
+| [C04 · OT-netwerksegmentatie](Assessment-Labs/C04_Network_Segmentation_OT/README.md) | Welke uitspraak over de gekozen OT-grens dragen het ontwerp, de testbron en de waarnemingen? |
+| [C05 · Logging, detectie en incidenten](Assessment-Labs/C05_Logging_Detection_Incident/README.md) | Zijn een detectie en het daaropvolgende meldbesluit met betrouwbare tijdstippen te reconstrueren? |
+| [C06 · Back-up, herstel en continuïteit](Assessment-Labs/C06_Backup_Recovery_Continuity/README.md) | Welke herstelclaim draagt een gedocumenteerde herstelproef? |
+| [C07 · Hardening en configuratiewijzigingen](Assessment-Labs/C07_Hardening_Config_Change/README.md) | Hoe verhoudt de waargenomen configuratie zich tot de gekozen baseline? |
+| [C08 · Leveranciers, cloud en ICT-derden](Assessment-Labs/C08_Suppliers_Cloud_Third_Parties/README.md) | Welke externe ICT-diensten en contractuele relaties vallen binnen de afgebakende inventaris? |
+| [C09 · Privacy en publicatie](Assessment-Labs/C09_Privacy_Publication/README.md) | Wat is vrijgegeven, door wie, en wat kunnen afzonderlijke openbare passages samen onthullen? |
+| [C10 · CAT/ACE](Research/C10_CAT_ACE/README.md) | Welke claims, afhankelijkheden en kosten van de eigen methode zijn aantoonbaar? |
 
 
 <a name="mini-exercise-index"></a>
@@ -134,23 +134,23 @@ M11-Compliance-Sentinel/
 
 | Mini-ID | Chapter | Onderwerp | Status | Owner | Primary Source | Last Review |
 |---|---|---|---|---|---|---|
-| <a id="idx-m05-mini-11"></a>M05-MINI-11 | [C01](C01_Governance_Scope_ISMS/README.md) | Applicability Matrix | PLANNED | Sam | [Labkader](../../Governance/LAB_KADER.md) | — |
-| <a id="idx-m05-mini-03"></a>M05-MINI-03 | [C01](C01_Governance_Scope_ISMS/README.md) | Decisions and Exceptions | PLANNED | Sam | [Besluitenlog](../../Governance/BESLUITENLOG.md) | — |
-| <a id="idx-m05-mini-10"></a>M05-MINI-10 | [C01](C01_Governance_Scope_ISMS/README.md) | ISMS Clauses 4–10 (oefencasus) | PLANNED | Sam | [Governance](../../Governance/README.md) | — |
-| <a id="idx-m05-mini-12"></a>M05-MINI-12 | [C02](C02_Risk_Management/README.md) | Risk Register Review | PLANNED | Sam | privé risicoregister (niet publiek) | — |
-| <a id="idx-m05-mini-14"></a>M05-MINI-14 | [C03](C03_Identity_and_Access/README.md) | AD Access Review | PLANNED | Sam | [AD-baselinelog](../../Projectlogboeken/2026-11-01-ad-dns-domainjoin-gpo-samenvatting.md) | — |
-| <a id="idx-m05-mini-01"></a>M05-MINI-01 | [C04](C04_Network_Segmentation_OT/README.md) | [A.8.22 Risk-to-Control](C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/README.md) | IN PROGRESS | Sam | [Mastertestmatrix, M04-rijen](../MASTER-TEST-MATRIX.csv) | 24-11-2026 (didactische review) |
-| <a id="idx-m05-mini-09"></a>M05-MINI-09 | [C04](C04_Network_Segmentation_OT/README.md) | Zones and Conduits | PLANNED | Sam | [Netwerkontwerp](../../Architectuur/NETWERKONTWERP.md) | — |
-| <a id="idx-m05-mini-15"></a>M05-MINI-15 | [C05](C05_Logging_Detection_Incident/README.md) | Log Coverage and Time Sync | PLANNED | Sam | privé daglog (niet publiek) | — |
-| <a id="idx-m05-mini-08"></a>M05-MINI-08 | [C05](C05_Logging_Detection_Incident/README.md) | Reporting Timeline Exercise | PLANNED | Sam | [Wet- en regelgevingskaders](../../Governance/WET_EN_REGELGEVING.md) | — |
-| <a id="idx-m05-mini-07"></a>M05-MINI-07 | [C06](C06_Backup_Recovery_Continuity/README.md) | Restore Evidence Review | PLANNED | Sam | [M02-herstelontwerp — Foundation V1.0](../M02-Phoenix-Recovery/README.md) | — |
-| <a id="idx-m05-mini-13"></a>M05-MINI-13 | [C07](C07_Hardening_Config_Change/README.md) | Baseline vs Reality | PLANNED | Sam | [Hardwarebaseline](../../Governance/HARDWARE_BASELINE.md) | — |
-| <a id="idx-m05-mini-16"></a>M05-MINI-16 | [C07](C07_Hardening_Config_Change/README.md) | Hypervisor Hardening Review | PLANNED | Sam | [M01-dossier](../M01-Hypervisor-Fortress/README.md) | — |
-| <a id="idx-m05-mini-06"></a>M05-MINI-06 | [C08](C08_Suppliers_Cloud_Third_Parties/README.md) | ICT Third-Party Register | PLANNED | Sam | [Hardwarebaseline](../../Governance/HARDWARE_BASELINE.md) | — |
-| <a id="idx-m05-mini-04"></a>M05-MINI-04 | [C09](C09_Privacy_Publication/README.md) | Publication Gates | PLANNED | Sam | [Publicatiebeleid](../../Governance/PUBLICATIEBELEID.md) | — |
-| <a id="idx-m05-mini-02"></a>M05-MINI-02 | [C10](C10_CAT_ACE/README.md) | Claims Audit | PLANNED | Sam | [CAT/ACE v0.4](../../Governance/CAT_ACE_v0.4.md) | — |
-| <a id="idx-m05-mini-05"></a>M05-MINI-05 | [C10](C10_CAT_ACE/README.md) | Dependency Atlas | PLANNED | Sam | [CAT/ACE §8](../../Governance/CAT_ACE_v0.4.md#8-dependency-analyse-relaties-kwetsbaarheid-en-causale-voorzichtigheid) | — |
-| <a id="idx-m05-mini-17"></a>M05-MINI-17 | [C10](C10_CAT_ACE/README.md) | Measured Cost Baseline | PLANNED | Sam | [Methodiek 05.6](Methodiek/05.6_Cost_and_Efficiency/README.md) | — |
+| <a id="idx-m05-mini-11"></a>M05-MINI-11 | [C01](Assessment-Labs/C01_Governance_Scope_ISMS/README.md) | Applicability Matrix | PLANNED | Sam | [Labkader](../../Governance/LAB_KADER.md) | — |
+| <a id="idx-m05-mini-03"></a>M05-MINI-03 | [C01](Assessment-Labs/C01_Governance_Scope_ISMS/README.md) | Decisions and Exceptions | PLANNED | Sam | [Besluitenlog](../../Governance/BESLUITENLOG.md) | — |
+| <a id="idx-m05-mini-10"></a>M05-MINI-10 | [C01](Assessment-Labs/C01_Governance_Scope_ISMS/README.md) | ISMS Clauses 4–10 (oefencasus) | PLANNED | Sam | [Governance](../../Governance/README.md) | — |
+| <a id="idx-m05-mini-12"></a>M05-MINI-12 | [C02](Assessment-Labs/C02_Risk_Management/README.md) | Risk Register Review | PLANNED | Sam | privé risicoregister (niet publiek) | — |
+| <a id="idx-m05-mini-14"></a>M05-MINI-14 | [C03](Assessment-Labs/C03_Identity_and_Access/README.md) | AD Access Review | PLANNED | Sam | [AD-baselinelog](../../Projectlogboeken/2026-11-01-ad-dns-domainjoin-gpo-samenvatting.md) | — |
+| <a id="idx-m05-mini-01"></a>M05-MINI-01 | [C04](Assessment-Labs/C04_Network_Segmentation_OT/README.md) | [A.8.22 Risk-to-Control](Assessment-Labs/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/README.md) | IN PROGRESS | Sam | [Mastertestmatrix, M04-rijen](../MASTER-TEST-MATRIX.csv) | 24-11-2026 (didactische review) |
+| <a id="idx-m05-mini-09"></a>M05-MINI-09 | [C04](Assessment-Labs/C04_Network_Segmentation_OT/README.md) | Zones and Conduits | PLANNED | Sam | [Netwerkontwerp](../../Architectuur/NETWERKONTWERP.md) | — |
+| <a id="idx-m05-mini-15"></a>M05-MINI-15 | [C05](Assessment-Labs/C05_Logging_Detection_Incident/README.md) | Log Coverage and Time Sync | PLANNED | Sam | privé daglog (niet publiek) | — |
+| <a id="idx-m05-mini-08"></a>M05-MINI-08 | [C05](Assessment-Labs/C05_Logging_Detection_Incident/README.md) | Reporting Timeline Exercise | PLANNED | Sam | [Wet- en regelgevingskaders](../../Governance/WET_EN_REGELGEVING.md) | — |
+| <a id="idx-m05-mini-07"></a>M05-MINI-07 | [C06](Assessment-Labs/C06_Backup_Recovery_Continuity/README.md) | Restore Evidence Review | PLANNED | Sam | [M02-herstelontwerp — Foundation V1.0](../M02-Phoenix-Recovery/README.md) | — |
+| <a id="idx-m05-mini-13"></a>M05-MINI-13 | [C07](Assessment-Labs/C07_Hardening_Config_Change/README.md) | Baseline vs Reality | PLANNED | Sam | [Hardwarebaseline](../../Governance/HARDWARE_BASELINE.md) | — |
+| <a id="idx-m05-mini-16"></a>M05-MINI-16 | [C07](Assessment-Labs/C07_Hardening_Config_Change/README.md) | Hypervisor Hardening Review | PLANNED | Sam | [M01-dossier](../M01-Hypervisor-Fortress/README.md) | — |
+| <a id="idx-m05-mini-06"></a>M05-MINI-06 | [C08](Assessment-Labs/C08_Suppliers_Cloud_Third_Parties/README.md) | ICT Third-Party Register | PLANNED | Sam | [Hardwarebaseline](../../Governance/HARDWARE_BASELINE.md) | — |
+| <a id="idx-m05-mini-04"></a>M05-MINI-04 | [C09](Assessment-Labs/C09_Privacy_Publication/README.md) | Publication Gates | PLANNED | Sam | [Publicatiebeleid](../../Governance/PUBLICATIEBELEID.md) | — |
+| <a id="idx-m05-mini-02"></a>M05-MINI-02 | [C10](Research/C10_CAT_ACE/README.md) | Claims Audit | PLANNED | Sam | [CAT/ACE v0.4](../../Governance/CAT_ACE_v0.4.md) | — |
+| <a id="idx-m05-mini-05"></a>M05-MINI-05 | [C10](Research/C10_CAT_ACE/README.md) | Dependency Atlas | PLANNED | Sam | [CAT/ACE §8](../../Governance/CAT_ACE_v0.4.md#8-dependency-analyse-relaties-kwetsbaarheid-en-causale-voorzichtigheid) | — |
+| <a id="idx-m05-mini-17"></a>M05-MINI-17 | [C10](Research/C10_CAT_ACE/README.md) | Measured Cost Baseline | PLANNED | Sam | [Methodiek 05.6](Research/Methodiek/05.6_Cost_and_Efficiency/README.md) | — |
 
 
 Primary Source is het vertrekdossier. De technische missie beheert het bewijs. Het Framework Register onderbouwt de kaderkeuze. Last Review betreft alleen een inhoudelijke review. MINI-01 is IN PROGRESS (kennistraining afgerond); de overige oefeningen blijven volgens hun afzonderlijke indexstatus. Bij start krijgt de oefening een eigen map in het betreffende chapter.
@@ -192,8 +192,8 @@ Dit is het **enige** M11-overzicht van referentiekaders. Het legt per kader vast
 
 [CAT/ACE v0.4](../../Governance/CAT_ACE_v0.4.md) blijft de **actuele experimentele methodiekbaseline** (`CONCEPT / NOT VALIDATED`). In M11 wordt het gebruikt als onderzoekslens, niet als auditnorm:
 
-- **CAT-C / CAT-A / CAT-T** ordenen eisen, eigenaarschap en techniek → vooral [05.1](Methodiek/05.1_Scope_and_Applicability/README.md) en [05.2](Methodiek/05.2_Risk_to_Control_Traceability/README.md).
-- **ACE-Audit** → [05.3](Methodiek/05.3_Control_Effectiveness/README.md), [05.4](Methodiek/05.4_Gaps_and_Exceptions/README.md) en [05.5](Methodiek/05.5_Assurance_and_Independence/README.md); **ACE-Cost / ACE-Efficiency** → [05.6](Methodiek/05.6_Cost_and_Efficiency/README.md); de dependency-analyse (§8 van CAT/ACE) → [05.7](Methodiek/05.7_Systemic_Risk/README.md).
+- **CAT-C / CAT-A / CAT-T** ordenen eisen, eigenaarschap en techniek → vooral [05.1](Research/Methodiek/05.1_Scope_and_Applicability/README.md) en [05.2](Research/Methodiek/05.2_Risk_to_Control_Traceability/README.md).
+- **ACE-Audit** → [05.3](Research/Methodiek/05.3_Control_Effectiveness/README.md), [05.4](Research/Methodiek/05.4_Gaps_and_Exceptions/README.md) en [05.5](Research/Methodiek/05.5_Assurance_and_Independence/README.md); **ACE-Cost / ACE-Efficiency** → [05.6](Research/Methodiek/05.6_Cost_and_Efficiency/README.md); de dependency-analyse (§8 van CAT/ACE) → [05.7](Research/Methodiek/05.7_Systemic_Risk/README.md).
 - M11 kan CAT/ACE **bevestigen, nuanceren of weerleggen**. Negatieve uitkomsten worden bewaard.
 
 ## 8. Praktische onderzoekscyclus
@@ -227,7 +227,7 @@ Per casus, proportioneel en zonder verplichte volledige audit:
 
 - Er is nog **geen** M05-casus uitgevoerd. Deze map bevat structuur, methodiek en planning, geen M05-bevindingen.
 - De organisatielaag (directie, risico-eigenaar, CISO) is grotendeels **SIMULATED**; een gesimuleerd acceptatiebesluit is geen werkelijke bevoegdheid.
-- Eén persoon ontwerpt, bouwt en beoordeelt, met AI-ondersteuning: **geen formele onafhankelijkheid** ([05.5](Methodiek/05.5_Assurance_and_Independence/README.md)).
+- Eén persoon ontwerpt, bouwt en beoordeelt, met AI-ondersteuning: **geen formele onafhankelijkheid** ([05.5](Research/Methodiek/05.5_Assurance_and_Independence/README.md)).
 - Normteksten van ISO/IEC zijn auteursrechtelijk beschermd; M11 noemt controltitels en ID's, niet de volledige normtekst.
 - Kleine steekproef, één lab, risico op overfitting aan een bekende omgeving ([CAT/ACE §13](../../Governance/CAT_ACE_v0.4.md#13-evidence-veiligheid-validiteit-en-beperkingen)).
 - Het M04-bronbewijs is zelf nog in review (AC04/AC07 integraal **PENDING**); M11 erft die beperking.
@@ -263,7 +263,7 @@ Latere milestones (MS02+) zijn niet gedefinieerd. De mini-index bevat de zestien
 
 ## 13. M05-MINI-01 — ISO 27001 Risk-to-Control Assessment (EERSTE CASUS IN UITVOERING)
 
-De [indexrij](#idx-m05-mini-01) geeft de planning. In [C04 · casus en historische traceabilitymatrix](C04_Network_Segmentation_OT/README.md#m05-mini-01) staan de oorspronkelijke zeven vragen en de gedateerde verwijzing naar M04.
+De [indexrij](#idx-m05-mini-01) geeft de planning. In [C04 · casus en historische traceabilitymatrix](Assessment-Labs/C04_Network_Segmentation_OT/README.md#m05-mini-01) staan de oorspronkelijke zeven vragen en de gedateerde verwijzing naar M04.
 
 ## 14. Beperkingen van het publieke bewijs
 
@@ -286,9 +286,9 @@ De publieke chapterstructuur is opgenomen in [PR #69](https://github.com/SamAsga
 
 ### Overdracht van inhoudelijke chapters naar C10
 
-De formele afspraak voor C01–C09 → C10 staat in [C10 · Overdrachtscontract](C10_CAT_ACE/README.md#overdrachtscontract-c01c09--c10-ontwerpafspraak). C10 gebruikt bronverwijzingen naar claims en bevindingen voor methodiekonderzoek; technische verdicts, bewijs en eigenaarbesluiten blijven bij de bronmissies. Dit is een procesafspraak, geen gestart assessment of centraal duplicaatregister.
+De formele afspraak voor C01–C09 → C10 staat in [C10 · Overdrachtscontract](Research/C10_CAT_ACE/README.md#overdrachtscontract-c01c09--c10-ontwerpafspraak). C10 gebruikt bronverwijzingen naar claims en bevindingen voor methodiekonderzoek; technische verdicts, bewijs en eigenaarbesluiten blijven bij de bronmissies. Dit is een procesafspraak, geen gestart assessment of centraal duplicaatregister.
 
 
 ## Educatieve afsluiting · 24 november 2026
 
-[MINI-01 dossier](C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/README.md) · [Herbruikbare afsluitstructuur (voorstel)](EDUCATIEVE-AFSLUITSTRUCTUUR.md). Kennistraining 5/5; formele beoordeling, 05.6/05.7 en owneracceptatie PENDING. Geen M05-MS01- of M04-acceptatie.
+[MINI-01 dossier](Assessment-Labs/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/README.md) · [Herbruikbare afsluitstructuur (voorstel)](EDUCATIEVE-AFSLUITSTRUCTUUR.md). Kennistraining 5/5; formele beoordeling, 05.6/05.7 en owneracceptatie PENDING. Geen M05-MS01- of M04-acceptatie.
