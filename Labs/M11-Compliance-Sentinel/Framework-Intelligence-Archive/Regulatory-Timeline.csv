@@ -1,0 +1,6 @@
+event,framework,datum,soort,betekenis,bron
+FIA-001,NIST-CSF,2024-02-26,PUBLICATIE,CSF 2.0 gepubliceerd inclusief de Govern-functie,https://doi.org/10.6028/NIST.CSWP.29
+FIA-002,DORA,2025-01-17,TOEPASSING,Toepassingsdatum volgens art. 64. Casustoepasselijkheid open.,https://eur-lex.europa.eu/eli/reg/2022/2554/oj
+FIA-003,IEC-62443,2013-08-07,PUBLICATIE,Deel 3-3 introduceert de systeemeisen waarop de OT-pilot teruggrijpt.,https://webstore.iec.ch/en/publication/7033
+FIA-004,CIS-Controls,2024-06-24,PUBLICATIE,Publicatie van de geselecteerde editie 8.1.,https://www.cisecurity.org/insights/white-papers/cis-critical-security-controls-v8-1
+FIA-005,ISO-27001,2024-02,AMENDEMENT,Amd 1 behandelt klimaatcontext van het managementsysteem. Datum op maandprecisie.,https://www.iso.org/standard/88435.html

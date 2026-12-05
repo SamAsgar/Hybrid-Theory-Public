@@ -18,7 +18,7 @@ Bewijsbestanden tonen uitsluitend de daarin beschreven observaties; ze bewijzen 
 | [M08 · Socially Awkward Engineering](M08-Socially-Awkward-Engineering/README.md) | [#91](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/91) | PLANNED · NOT BASELINED | 6 (1) | — | Nog geen uitvoering |
 | [M09 · Process Flows](M09-Process-Flows/README.md) | [#92](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/92) | PLANNED · NOT BASELINED | 3 (1) | — | Nog geen uitvoering |
 | [M10 · When Shit Hits the Fan](M10-When-Shit-Hits-the-Fan/README.md) | [#93](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/93) | PLANNED · NOT BASELINED | 5 (2) | — | Nog geen uitvoering |
-| [M11 · Compliance Sentinel](M11-Compliance-Sentinel/README.md) | [#46](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/46) | Assurancemissie | — | — | Vier frameworkpilots op M04: review open, hertest vereist; [M05-MINI-01](M11-Compliance-Sentinel/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/README.md) IN PROGRESS |
+| [M11 · Compliance Sentinel](M11-Compliance-Sentinel/README.md) | [#46](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/46) | Assurancemissie | — | — | Vier frameworkpilots op M04: review open, hertest vereist; [M05-MINI-01](M11-Compliance-Sentinel/Assessment-Labs/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/README.md) IN PROGRESS |
 
 **Totaal:** 56 acceptatiecriteria (22 KO) en 40 geregistreerde tests in één [mastertestmatrix](MASTER-TEST-MATRIX.csv). Geen criterium is formeel geaccepteerd; geen missie heeft een vastgestelde baseline of Milestone 01.
 
@@ -34,7 +34,7 @@ Bewijsbestanden tonen uitsluitend de daarin beschreven observaties; ze bewijzen 
 
 ### Missienummering
 
-De missienummering M01–M11 is op 3 december 2026 formeel vastgesteld. Tot die datum toonde Public de indeling M01–M05, waarin **M05 Compliance Sentinel** de assurancemissie was. Die missie is nu **M11** (map en issue [#46](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/46) hernoemd); **M05** is nu AI Cadence. De historische ID's M05-MINI-01 en M05-MS01 blijven behouden. De PDF's verwijzen rechtstreeks naar het [casusdossier onder M11](M11-Compliance-Sentinel/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/README.md).
+De missienummering M01–M11 is op 3 december 2026 formeel vastgesteld. Tot die datum toonde Public de indeling M01–M05, waarin **M05 Compliance Sentinel** de assurancemissie was. Die missie is nu **M11** (map en issue [#46](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/46) hernoemd); **M05** is nu AI Cadence. De historische ID's M05-MINI-01 en M05-MS01 blijven behouden. De PDF's verwijzen rechtstreeks naar het [casusdossier onder M11](M11-Compliance-Sentinel/Assessment-Labs/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/README.md).
 
 ## Onderzoeksrapporten (PDF) / Research reports
 
@@ -44,9 +44,9 @@ Gesaneerde rapporten voor stakeholders en IT-professionals. Netwerkadressen in d
 
 | Casus | Nederlands | English |
 |---|---|---|
-| **M05-MINI-01 — IT/OT-netwerksegmentatie en risicobeheersing** | [Lees rapport (PDF)](M11-Compliance-Sentinel/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/M05-MINI-01-Educatief-Afsluitdossier.pdf) | [Read report (PDF)](M11-Compliance-Sentinel/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/M05-MINI-01-IT-OT-Network-Segmentation-EN.pdf) |
+| **M05-MINI-01 — IT/OT-netwerksegmentatie en risicobeheersing** | [Lees rapport (PDF)](M11-Compliance-Sentinel/Assessment-Labs/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/M05-MINI-01-Educatief-Afsluitdossier.pdf) | [Read report (PDF)](M11-Compliance-Sentinel/Assessment-Labs/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/M05-MINI-01-IT-OT-Network-Segmentation-EN.pdf) |
 
-De rapporten beschrijven een fictieve bedrijfscasus, controlinterpretatie (ISO/IEC 27001:2022), technische bewijsgrenzen en managementaanbevelingen. Het formele assessment en de eigenaarreview blijven PENDING; de rapporten vormen geen onafhankelijke audit of certificering. [Casusdossier](M11-Compliance-Sentinel/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/README.md).
+De rapporten beschrijven een fictieve bedrijfscasus, controlinterpretatie (ISO/IEC 27001:2022), technische bewijsgrenzen en managementaanbevelingen. Het formele assessment en de eigenaarreview blijven PENDING; de rapporten vormen geen onafhankelijke audit of certificering. [Casusdossier](M11-Compliance-Sentinel/Assessment-Labs/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/README.md).
 
 ## Componentdocumentatie
 
