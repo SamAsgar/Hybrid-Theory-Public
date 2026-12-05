@@ -8,7 +8,7 @@ NIST · M04 pilot. De casus betreft geselecteerde requirements voor de gesimulee
 
 ## Current Assurance Status
 
-Review open · NOT RUN / hertest vereist. De beschreven technische implementatie heeft afgebakende waarnemingen. Onafhankelijke controlverificatie en beoordeling van de volledige requirements staan open.
+Review open · hertest vereist. Voor DE.CM-09 is P6 nog niet uitgevoerd. De beschreven technische implementatie heeft afgebakende waarnemingen. Onafhankelijke controlverificatie en beoordeling van de volledige requirements staan open.
 
 | Control | Requirement | Mapping | Onderbouwing en gap |
 | --- | --- | --- | --- |
@@ -34,7 +34,7 @@ De bronverdicts hieronder volgen de publieke [mastertestmatrix](../../../MASTER-
 | Missie | Onderbouwde bijdrage | Control | Status |
 | --- | --- | --- | --- |
 | M04 | Handhaaf toegestane zonegrenzen voor OT-verkeer | privé (niet publiek) | Review open · hertest vereist |
-| M04 | Correlatie van gebeurtenissen van de OT-agent tot in de SIEM | privé (niet publiek) | Review open · NOT RUN / hertest vereist |
+| M04 | Correlatie van gebeurtenissen van de OT-agent tot in de SIEM | privé (niet publiek) | Review open · P5 PENDING · P6 niet uitgevoerd |
 
 ## Risks, Findings & Remediation
 
@@ -46,6 +46,6 @@ Herbeoordeel de getroffen isolatieproeven na de AC05-firewallwijziging. M04 heef
 
 ## Evidence & Traceability
 
-[Framework Intelligence Archive](../../Framework-Intelligence-Archive/README.md) · [Frameworkregister](../../Framework-Intelligence-Archive/Master-Framework-Registry.csv) · [Crosswalk](../../Matrices/Framework-Crosswalk.csv) · [Mastertestmatrix](../../../MASTER-TEST-MATRIX.csv) · [M04-dossier](../../../M04-Network-Citadel/README.md) · [Projectlogboeken](../../../../Projectlogboeken/README.md).
+[Framework Intelligence Archive](../../Framework-Intelligence-Archive/README.md) · [Crosswalk](../../Matrices/README.md) · [Mastertestmatrix](../../../MASTER-TEST-MATRIX.csv) · [M04-dossier](../../../M04-Network-Citadel/README.md) · [Projectlogboeken](../../../../Projectlogboeken/README.md).
 
 Controlbibliotheek, configuratiebronnen, runregistratie en bewijsidentiteiten: privé (niet publiek). Publicatie volgt het [publicatiebeleid](../../../../Governance/PUBLICATIEBELEID.md); de publicatiegates staan **OPEN**.

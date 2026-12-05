@@ -2,6 +2,8 @@
 
 **M05-MINI-11 · PLANNED / NOT EXECUTED** · Vul na de beoordeling één pagina in. Verwijs naar de record-ID’s uit het [assessment](ASSESSMENT-TEMPLATE.md).
 
+> **Publiek sjabloon.** Leeg en herbruikbaar. Vul een eigen werkkopie in; een ingevulde versie wordt alleen gepubliceerd na sanering en vrijgave volgens het [publicatiebeleid](../../../../../Governance/PUBLICATIEBELEID.md).
+
 **Aan:** directie Polderlicht Beheer BV (SIMULATED)  
 **Van / datum / peildatum:** […]
 

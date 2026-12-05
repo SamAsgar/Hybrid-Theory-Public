@@ -28,7 +28,7 @@
 | [IEC 62443-3-3](Frameworks/IEC-62443/README.md) | M04-pilot | Review open · hertest vereist |
 | ISO 22301, NIS2, DORA, Cloud Controls Matrix, ISO/IEC 42001, AI RMF, AI Act, AVG, Cyber Resilience Act | — | NOT ASSESSED |
 
-De pilot koppelt de geregistreerde M04-netwerkproeven aan controls. Na de AC05-firewallwijziging moeten de getroffen isolatieproeven opnieuw worden beoordeeld; daarom staat elke pilot op *hertest vereist*. M11 heeft geen eigen foundation-AC's of tests; zij beoordeelt de TEST- en AC-rijen van de technische missies in de [mastertestmatrix](../MASTER-TEST-MATRIX.csv). De assurancetooling en interne registers blijven privé; Public toont methodiek en gesaneerde uitkomsten. Elk pilotframework heeft een gesaneerd dossier onder [Frameworks](Frameworks/ISO-27001/README.md). Het [Framework Intelligence Archive](Framework-Intelligence-Archive/README.md) verbindt de publicatie van CSF 2.0 en de toepassingsdatum van DORA aan hun beoordeelde projectimpact. Zie ook het [frameworkregister](Framework-Intelligence-Archive/Master-Framework-Registry.csv), de [crosswalk](Matrices/Framework-Crosswalk.csv) en het [Integrated Management System met drie annexen](Integrated-Management-System/README.md).
+De pilot koppelt de geregistreerde M04-netwerkproeven aan controls. Na de AC05-firewallwijziging moeten de getroffen isolatieproeven opnieuw worden beoordeeld; daarom staat elke pilot op *hertest vereist*. M11 heeft geen eigen foundation-AC's of tests; zij beoordeelt de TEST- en AC-rijen van de technische missies in de [mastertestmatrix](../MASTER-TEST-MATRIX.csv). De assurancetooling en interne registers blijven privé; Public toont methodiek en gesaneerde uitkomsten. Elk pilotframework heeft een gesaneerd dossier onder [Frameworks](Frameworks/ISO-27001/README.md). Het [Framework Intelligence Archive](Framework-Intelligence-Archive/README.md) verbindt de publicatie van CSF 2.0 en de toepassingsdatum van DORA aan hun beoordeelde projectimpact. Zie ook het [overzicht van edities](Framework-Intelligence-Archive/README.md#gebruikte-edities-m04-pilot), de [crosswalk](Matrices/README.md) en het [Integrated Management System met drie annexen](Integrated-Management-System/README.md).
 
 ---
 
@@ -99,17 +99,22 @@ De naam chapter is voorbehouden aan C01–C10. Onderzoekshoofdstukken 05.1–05.
 
 ```text
 M11-Compliance-Sentinel/
-├── Frameworks/ (ISO-27001, CIS-Controls, NIST-CSF, IEC-62443)
-├── Assessment-Labs/ (C01–C09)
-├── Research/ (C10_CAT_ACE en Methodiek 05.1–05.7)
-├── Framework-Intelligence-Archive/
-├── Integrated-Management-System/
-├── Matrices/ (Framework-Crosswalk.csv)
+├── Frameworks/ (ISO-27001, CIS-Controls, NIST-CSF, IEC-62443)   gesaneerde statusdossiers
+├── Assessment-Labs/ (C01–C09)                                  chapters en mini-oefeningen
+├── Research/ (C10_CAT_ACE, Methodiek 05.1–05.7)                methodiekonderzoek
+├── Framework-Intelligence-Archive/                             uitleg + openbare edities en mijlpalen
+├── Integrated-Management-System/                               uitleg van het gesimuleerde IMS
+├── Matrices/                                                   publieke crosswalk-samenvatting
+├── MTM/                                                        inhoud privé · uitleg-README
+├── Registers/                                                  inhoud privé · uitleg-README
+├── Remediation-Campaigns/                                      inhoud privé · uitleg-README
+├── Reporting/                                                  inhoud privé · uitleg-README
+├── Evidence-Index.csv                                          privé (niet publiek), niet aanwezig in Public
 ├── EDUCATIEVE-AFSLUITSTRUCTUUR.md
 └── README.md
 ```
 
-Structuur V1.1 (5 december 2026). Public toont alleen gesaneerde mappen; interne registers, runregistratie, campagnes, rapportagetooling en de bewijsindex blijven privé (niet publiek).
+Structuur V1.1 (5 december 2026). Public en Private delen dezelfde canonieke mappenstructuur, naamgeving en navigatie, maar **niet** dezelfde inhoud. Public bevat selectieve, gesaneerde afgeleiden; interne registers, assurance-tooling, runregistratie, campagnes en bewijsidentiteiten blijven privé (niet publiek). Er is geen automatische synchronisatie.
 
 ### Inhoudelijke chapters
 
@@ -156,7 +161,7 @@ Primary Source is het vertrekdossier. De technische missie beheert het bewijs. H
 
 ## 6. Framework Register
 
-Dit is het M11-overzicht van referentiekaders. Het legt per kader vast **of en hoe M11 het toepast**. De inhoudelijke beschrijving staat in de canonieke documenten: [CAT/ACE v0.4 §4–§6](../../Governance/CAT_ACE_v0.4.md#4-taxonomie-van-referentiekaders-niet-alles-is-een-regulatory-framework) voor de frameworktaxonomie en [Wet- en regelgevingskaders](../../Governance/WET_EN_REGELGEVING.md) voor wetgeving en assurancestandaarden. Alleen de vier M04-pilotframeworks hebben een gesaneerd statusdossier onder [Frameworks](Frameworks/ISO-27001/README.md); de pilot gebruikt het [frameworkregister](Framework-Intelligence-Archive/Master-Framework-Registry.csv). Er komt **geen** automatische volledige frameworkimplementatie.
+Dit is het M11-overzicht van referentiekaders. Het legt per kader vast **of en hoe M11 het toepast**. De inhoudelijke beschrijving staat in de canonieke documenten: [CAT/ACE v0.4 §4–§6](../../Governance/CAT_ACE_v0.4.md#4-taxonomie-van-referentiekaders-niet-alles-is-een-regulatory-framework) voor de frameworktaxonomie en [Wet- en regelgevingskaders](../../Governance/WET_EN_REGELGEVING.md) voor wetgeving en assurancestandaarden. Alleen de vier M04-pilotframeworks hebben een gesaneerd statusdossier onder [Frameworks](Frameworks/ISO-27001/README.md); de pilot gebruikt het [overzicht van edities](Framework-Intelligence-Archive/README.md#gebruikte-edities-m04-pilot). Er komt **geen** automatische volledige frameworkimplementatie.
 
 **Toepassingsstatus in dit register** (beschrijft het gebruik binnen M11, geen engineeringverdict en geen nalevingsniveau):
 
@@ -267,7 +272,7 @@ De [indexrij](#idx-m05-mini-01) geeft de planning. In [C04 · casus en historisc
 ## 14. Beperkingen van het publieke bewijs
 
 - Deze publieke versie is een **gesaneerde tegenhanger** van de interne M05-documentatie. Deze documentatie beschrijft de onderwerpen, methodiekvragen en status aan de hand van publieke bronnen. De uiteindelijke vergelijking van inhoud en governance hoort bij de publicatiereview.
-- De frameworkdossiers, de crosswalk, het Framework Intelligence Archive en het Integrated Management System zijn gesaneerde afgeleiden. Interne control-ID's, registers, runregistratie en bewijsidentiteiten staan publiek als "privé (niet publiek)".
+- De frameworkdossiers, de crosswalk, het Framework Intelligence Archive en het Integrated Management System zijn publieke, gesaneerde afgeleiden; de onderliggende werkregisters zijn niet gepubliceerd. Interne control-ID's, registers, runregistratie en bewijsidentiteiten staan publiek als "privé (niet publiek)".
 - Waar het onderliggende bewijs niet publiek is, staat dat erbij; zulke uitspraken zijn voor een externe lezer **niet onafhankelijk verifieerbaar**.
 - De gesaneerde M04-beelden ondersteunen alleen de daarbij beschreven observaties ([saneringsrapport](../M04-Network-Citadel/M04-SANITIZATION-REPORT.md)).
 - Publicatie volgt het [publicatiebeleid](../../Governance/PUBLICATIEBELEID.md); de daarin genoemde publicatiegates staan nog **OPEN**. Publieke zichtbaarheid is geen publicatie- of security-PASS.

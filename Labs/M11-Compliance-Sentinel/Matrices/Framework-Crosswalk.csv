@@ -1,6 +1,0 @@
-control,framework,editie,requirement,mapping,onderbouwing
-privé (niet publiek),ISO-27001,2022,A.8.22,PARTIAL,ISMS en scheiding van netwerken. De historische WAN-proef dekt twee bestemmingspoorten. Overige zones en actuele werking vereisen beoordeling.
-privé (niet publiek),CIS-Controls,8.1,12.2,PARTIAL,Veilig ontwerp van de netwerkinfrastructuur. De historische WAN-proef dekt twee bestemmingspoorten. Overige zones en actuele werking vereisen beoordeling.
-privé (niet publiek),NIST-CSF,2.0,PR.IR-01,PARTIAL,Bescherming tegen ongeautoriseerde logische toegang. De historische WAN-proef dekt twee bestemmingspoorten. Overige zones en actuele werking vereisen beoordeling.
-privé (niet publiek),IEC-62443,2013,SR 5.1,PARTIAL,Segmentatie van industriële systemen. De historische WAN-proef dekt twee bestemmingspoorten. Overige zones en actuele werking vereisen beoordeling.
-privé (niet publiek),NIST-CSF,2.0,DE.CM-09,NONE,Transportproef aanwezig. Registratie van agentauthenticatie (P5) staat op PENDING; end-to-end eventcorrelatie (P6) is nog niet uitgevoerd. Zie de mastertestmatrix.
