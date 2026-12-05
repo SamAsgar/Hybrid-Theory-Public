@@ -39,6 +39,7 @@ De oorspronkelijke logs vormen **historische momentopnamen of later afgeleide ra
 | 30 november–1 december | [M04 · AC05 P5: agentregistratie, agentverbinding en gezondheid](2026-12-01-m04-ac05-p5-agentverbinding-en-gezondheid.md) | Geauthenticeerde agentverbinding, resources en regressie scoped PASS volgens log; autostart CONFIGURED; registratie P5 in de matrix PENDING; P6 en AC05 PENDING |
 | 4 december | [Governance en architectuurharmonisatie](2026-12-04-governance-en-architectuurharmonisatie.md) | Documentaire afstemming PUB-DEC-004 en M02 Foundation; geen nieuwe technische acceptatie |
 | 5 december | [AC09-herstelproef naar Phoenix Recovery](2026-12-05-ac09-overdracht-phoenix-recovery.md) | M02 voert de geïsoleerde herstelproef uit. Terugkoppeling aan M04 staat open. |
+| 5 december | [M11-documentatie en hersteloverdracht](2026-12-05-m11-inhoudsscheiding-en-ac09-overdracht.md) | Structurele harmonisatie en educatieve documentatie; hersteloverdracht aan M02; geen technische acceptatie. |
 
 **Actueel overzicht:** [roadmap en missies M01–M11](ROADMAP.md) · [Mission Dashboard](../Labs/README.md) · [mastertestmatrix](../Labs/MASTER-TEST-MATRIX.csv). De volledige oorspronkelijke engineeringdiscussie is niet overgenomen; dit overzicht bevat uitsluitend bestaande bestanden.
 
