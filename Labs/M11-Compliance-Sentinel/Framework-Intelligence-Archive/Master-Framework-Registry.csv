@@ -1,0 +1,14 @@
+framework,naam,referentie_editie,uitgever,officiele_bron,toepassing,volgende_actie
+ISO-27001,ISO/IEC 27001 + 27002,2022,ISO/IEC,https://www.iso.org/standard/27001,M04 pilot,Review de geselecteerde requirement en casusgrens
+CIS-Controls,CIS Controls,8.1,CIS,https://www.cisecurity.org/controls/v8-1,M04 pilot,Review de geselecteerde requirement en casusgrens
+NIST-CSF,NIST Cybersecurity Framework,2.0,NIST,https://doi.org/10.6028/NIST.CSWP.29,M04 pilot,Review de geselecteerde requirement en casusgrens
+IEC-62443,IEC 62443-3-3,2013,IEC,https://webstore.iec.ch/en/publication/7033,M04 pilot,Review de geselecteerde requirement en casusgrens
+ISO-22301,ISO 22301,2019,ISO,https://www.iso.org/standard/75106.html,NOT ASSESSED,Bepaal toepasselijkheid bij eerste relevante casus
+NIS2,NIS2,EU 2022/2555,EU,https://eur-lex.europa.eu/eli/dir/2022/2555/oj,NOT ASSESSED,Bepaal toepasselijkheid bij eerste relevante casus
+DORA,DORA,EU 2022/2554,EU,https://eur-lex.europa.eu/eli/reg/2022/2554/oj,NOT ASSESSED,Bepaal toepasselijkheid bij eerste relevante casus
+CSA-CCM,Cloud Controls Matrix,editie te selecteren,CSA,https://cloudsecurityalliance.org/research/cloud-controls-matrix,NOT ASSESSED,Bepaal toepasselijkheid bij eerste relevante casus
+ISO-42001,ISO/IEC 42001,2023,ISO/IEC,https://www.iso.org/standard/81230.html,NOT ASSESSED,Bepaal toepasselijkheid bij eerste relevante casus
+NIST-AI-RMF,AI Risk Management Framework,1.0,NIST,https://doi.org/10.6028/NIST.AI.100-1,NOT ASSESSED,Bepaal toepasselijkheid bij eerste relevante casus
+EU-AI-Act,AI Act,EU 2024/1689,EU,https://eur-lex.europa.eu/eli/reg/2024/1689/oj,NOT ASSESSED,Bepaal toepasselijkheid bij eerste relevante casus
+GDPR,AVG,EU 2016/679,EU,https://eur-lex.europa.eu/eli/reg/2016/679/oj,NOT ASSESSED,Bepaal toepasselijkheid bij eerste relevante casus
+Cyber-Resilience-Act,Cyber Resilience Act,EU 2024/2847,EU,https://eur-lex.europa.eu/eli/reg/2024/2847/oj,NOT ASSESSED,Bepaal toepasselijkheid bij eerste relevante casus

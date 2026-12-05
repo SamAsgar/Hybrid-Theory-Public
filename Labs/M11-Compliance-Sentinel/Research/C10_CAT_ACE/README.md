@@ -1,5 +1,7 @@
 # C10 · CAT/ACE
 
+[M11 · dossier en mini-index](../../README.md). De M05-codes verwijzen naar de oorspronkelijke mini-oefeningen. De gedateerde bronpassage hieronder behoudt haar eigen pad, termen en verdict.
+
 Welke claims, afhankelijkheden en kosten van de eigen methode zijn aantoonbaar?
 
 Dit chapter onderzoekt de eigen methode. De inhoudelijke chapters en bronmissies houden hun eigen bewijsketens en besluiten.

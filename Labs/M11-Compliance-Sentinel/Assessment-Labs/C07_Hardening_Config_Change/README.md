@@ -1,5 +1,7 @@
 # C07 · Hardening en configuratiewijzigingen
 
+[M11 · dossier en mini-index](../../README.md). De M05-codes verwijzen naar de oorspronkelijke mini-oefeningen. De gedateerde bronpassage hieronder behoudt haar eigen pad, termen en verdict.
+
 Hoe verhoudt de waargenomen configuratie zich tot de gekozen baseline?
 
 Kies één asset en versie. Leg de gewenste waarde, de waarneming, een eventuele uitzondering en de geldigheidsdatum naast elkaar.

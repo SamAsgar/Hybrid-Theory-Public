@@ -1,5 +1,7 @@
 # C04 · OT-netwerksegmentatie
 
+[M11 · dossier en mini-index](../../README.md). De M05-codes verwijzen naar de oorspronkelijke mini-oefeningen. De gedateerde bronpassage hieronder behoudt haar eigen pad, termen en verdict.
+
 Welke uitspraak over de gekozen OT-grens dragen het ontwerp, de testbron en de waarnemingen?
 
 Leg bij elke technische uitslag de bronmissie, datum, testbron, toegestane richting en bewijsgrens vast. Richt een aanvullende technische proef aan de eigenaar van M04.
@@ -7,6 +9,7 @@ Leg bij elke technische uitslag de bronmissie, datum, testbron, toegestane richt
 **Mini-oefeningen**
 
 - [M05-MINI-01 · A.8.22 Risk-to-Control](../../README.md#idx-m05-mini-01)
+  - [ISO 27001 Control Assessment — M04 Network Segmentation · draaiboek en templates](M05-MINI-01_ISO27001_Control_Assessment/README.md) · 90 minuten (planning) · IN PROGRESS. Deze oefening eindigt bij het managementadvies. C10 valt buiten de opdracht.
 - [M05-MINI-09 · Zones and Conduits](../../README.md#idx-m05-mini-09)
 
 **C10-overdracht:** Documenteer bij een uitgevoerde mini herleidbare claim- en bronverwijzingen volgens het [C01–C09 → C10-overdrachtscontract](../../Research/C10_CAT_ACE/README.md#overdrachtscontract-c01c09--c10-ontwerpafspraak). De bronmissie behoudt evidence, technische verdicts en eigenaarbesluiten; C10 beoordeelt uitsluitend de methodiekclaims. Een geplande mini levert nog geen overdrachtsrecord op.

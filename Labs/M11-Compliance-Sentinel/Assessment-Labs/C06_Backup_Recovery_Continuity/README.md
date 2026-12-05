@@ -1,5 +1,7 @@
 # C06 · Back-up, herstel en continuïteit
 
+[M11 · dossier en mini-index](../../README.md). De M05-codes verwijzen naar de oorspronkelijke mini-oefeningen. De gedateerde bronpassage hieronder behoudt haar eigen pad, termen en verdict.
+
 Welke herstelclaim draagt een gedocumenteerde herstelproef?
 
 Vergelijk één gekozen hersteldoel met de uitvoering en uitkomst van een herleidbare restore. Een ontwerp levert het criterium. Een restoreverslag levert het werkingsbewijs.

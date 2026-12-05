@@ -1,0 +1,6 @@
+event,scope,control,gap,actie,hertest,status
+FIA-001,M04 pilot PR.IR-01,privé (niet publiek),Integrale beoordeling CSF 2.0 ontbreekt,Beoordeel scope en uitkomst in onafhankelijke review,Bij wijziging van controlecriterium,OPEN
+FIA-002,Entiteit en ICT-diensten te bepalen,,Geen DORA-casus geselecteerd,Beoordeel toepasselijkheid vóór mapping,Na toepasselijkheidsbesluit,NOT ASSESSED
+FIA-003,OT-systeemgrens,privé (niet publiek),Volledige toetsing SR 5.1 open,Controleer editie en zonegrens in technische review,Na wijziging van de zonegrens,OPEN
+FIA-004,M04 infrastructuur,privé (niet publiek),Organisatiebrede scope 12.2 onbeoordeeld,Beoordeel netwerkontwerp en aanvullende populatie,Na ontwerpwijziging,OPEN
+FIA-005,ISMS-context,,Toepassing op managementsysteem nog open,Beoordeel in ISMS-annex bij vaststelling van de scope,Geen technische hertest geïdentificeerd voor deze wijziging,NOT ASSESSED

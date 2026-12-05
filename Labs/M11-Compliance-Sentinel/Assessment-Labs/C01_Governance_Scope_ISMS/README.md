@@ -7,6 +7,7 @@ Baken eerst de casus en de bevoegdheden af. Volg één uitzondering terug naar d
 **Mini-oefeningen**
 
 - [M05-MINI-11 · Applicability Matrix](../../README.md#idx-m05-mini-11)
+  - [NIS2 Applicability & Gap Assessment · draaiboek en templates](M05-MINI-11_NIS2_Applicability_Gap_Assessment/README.md) · 90 minuten · PLANNED. Deze oefening eindigt bij het managementadvies. C10 valt buiten de opdracht.
 - [M05-MINI-03 · Decisions and Exceptions](../../README.md#idx-m05-mini-03)
 - [M05-MINI-10 · ISMS Clauses 4–10 (oefencasus)](../../README.md#idx-m05-mini-10)
 

@@ -1,5 +1,7 @@
 # C03 · Identiteit en toegang
 
+[M11 · dossier en mini-index](../../README.md). De M05-codes verwijzen naar de oorspronkelijke mini-oefeningen. De gedateerde bronpassage hieronder behoudt haar eigen pad, termen en verdict.
+
 Welke toegang is toegekend, welke toegang is nodig en wie heeft het verschil beoordeeld?
 
 Kies één identiteit, systeem en peildatum. Verbind het recht, de zakelijke noodzaak, de reviewer en het besluit. De oefening betreft AD. Entra valt buiten de scope tot implementatie.

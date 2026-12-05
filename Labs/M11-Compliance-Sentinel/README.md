@@ -22,13 +22,13 @@
 
 | Kader | Toepassing | Stand |
 |---|---|---|
-| ISO/IEC 27001 + 27002 | M04-pilot | Review open · hertest vereist |
-| CIS Controls | M04-pilot | Review open · hertest vereist |
-| NIST Cybersecurity Framework | M04-pilot | Review open · hertest vereist |
-| IEC 62443-3-3 | M04-pilot | Review open · hertest vereist |
+| [ISO/IEC 27001 + 27002](Frameworks/ISO-27001/README.md) | M04-pilot | Review open · hertest vereist |
+| [CIS Controls](Frameworks/CIS-Controls/README.md) | M04-pilot | Review open · hertest vereist |
+| [NIST Cybersecurity Framework](Frameworks/NIST-CSF/README.md) | M04-pilot | Review open · hertest vereist |
+| [IEC 62443-3-3](Frameworks/IEC-62443/README.md) | M04-pilot | Review open · hertest vereist |
 | ISO 22301, NIS2, DORA, Cloud Controls Matrix, ISO/IEC 42001, AI RMF, AI Act, AVG, Cyber Resilience Act | — | NOT ASSESSED |
 
-De pilot koppelt de geregistreerde M04-netwerkproeven aan controls. Na de AC05-firewallwijziging moeten de getroffen isolatieproeven opnieuw worden beoordeeld; daarom staat elke pilot op *hertest vereist*. M11 heeft geen eigen foundation-AC's of tests; zij beoordeelt de TEST- en AC-rijen van de technische missies in de [mastertestmatrix](../MASTER-TEST-MATRIX.csv). De assurancetooling en interne registers blijven privé; Public toont methodiek en gesaneerde uitkomsten.
+De pilot koppelt de geregistreerde M04-netwerkproeven aan controls. Na de AC05-firewallwijziging moeten de getroffen isolatieproeven opnieuw worden beoordeeld; daarom staat elke pilot op *hertest vereist*. M11 heeft geen eigen foundation-AC's of tests; zij beoordeelt de TEST- en AC-rijen van de technische missies in de [mastertestmatrix](../MASTER-TEST-MATRIX.csv). De assurancetooling en interne registers blijven privé; Public toont methodiek en gesaneerde uitkomsten. Elk pilotframework heeft een gesaneerd dossier onder [Frameworks](Frameworks/ISO-27001/README.md). Het [Framework Intelligence Archive](Framework-Intelligence-Archive/README.md) verbindt de publicatie van CSF 2.0 en de toepassingsdatum van DORA aan hun beoordeelde projectimpact. Zie ook het [frameworkregister](Framework-Intelligence-Archive/Master-Framework-Registry.csv), de [crosswalk](Matrices/Framework-Crosswalk.csv) en het [Integrated Management System met drie annexen](Integrated-Management-System/README.md).
 
 ---
 
@@ -99,18 +99,17 @@ De naam chapter is voorbehouden aan C01–C10. Onderzoekshoofdstukken 05.1–05.
 
 ```text
 M11-Compliance-Sentinel/
-├── Methodiek/
-├── C01_Governance_Scope_ISMS/
-├── C02_Risk_Management/
-├── C03_Identity_and_Access/
-├── C04_Network_Segmentation_OT/
-├── C05_Logging_Detection_Incident/
-├── C06_Backup_Recovery_Continuity/
-├── C07_Hardening_Config_Change/
-├── C08_Suppliers_Cloud_Third_Parties/
-├── C09_Privacy_Publication/
-└── C10_CAT_ACE/
+├── Frameworks/ (ISO-27001, CIS-Controls, NIST-CSF, IEC-62443)
+├── Assessment-Labs/ (C01–C09)
+├── Research/ (C10_CAT_ACE en Methodiek 05.1–05.7)
+├── Framework-Intelligence-Archive/
+├── Integrated-Management-System/
+├── Matrices/ (Framework-Crosswalk.csv)
+├── EDUCATIEVE-AFSLUITSTRUCTUUR.md
+└── README.md
 ```
+
+Structuur V1.1 (5 december 2026). Public toont alleen gesaneerde mappen; interne registers, runregistratie, campagnes, rapportagetooling en de bewijsindex blijven privé (niet publiek).
 
 ### Inhoudelijke chapters
 
@@ -134,12 +133,12 @@ M11-Compliance-Sentinel/
 
 | Mini-ID | Chapter | Onderwerp | Status | Owner | Primary Source | Last Review |
 |---|---|---|---|---|---|---|
-| <a id="idx-m05-mini-11"></a>M05-MINI-11 | [C01](Assessment-Labs/C01_Governance_Scope_ISMS/README.md) | Applicability Matrix | PLANNED | Sam | [Labkader](../../Governance/LAB_KADER.md) | — |
+| <a id="idx-m05-mini-11"></a>M05-MINI-11 | [C01](Assessment-Labs/C01_Governance_Scope_ISMS/README.md) | [NIS2 Applicability & Gap Assessment](Assessment-Labs/C01_Governance_Scope_ISMS/M05-MINI-11_NIS2_Applicability_Gap_Assessment/README.md) · 90 min | PLANNED | Sam | [Labkader](../../Governance/LAB_KADER.md) | — |
 | <a id="idx-m05-mini-03"></a>M05-MINI-03 | [C01](Assessment-Labs/C01_Governance_Scope_ISMS/README.md) | Decisions and Exceptions | PLANNED | Sam | [Besluitenlog](../../Governance/BESLUITENLOG.md) | — |
 | <a id="idx-m05-mini-10"></a>M05-MINI-10 | [C01](Assessment-Labs/C01_Governance_Scope_ISMS/README.md) | ISMS Clauses 4–10 (oefencasus) | PLANNED | Sam | [Governance](../../Governance/README.md) | — |
 | <a id="idx-m05-mini-12"></a>M05-MINI-12 | [C02](Assessment-Labs/C02_Risk_Management/README.md) | Risk Register Review | PLANNED | Sam | privé risicoregister (niet publiek) | — |
 | <a id="idx-m05-mini-14"></a>M05-MINI-14 | [C03](Assessment-Labs/C03_Identity_and_Access/README.md) | AD Access Review | PLANNED | Sam | [AD-baselinelog](../../Projectlogboeken/2026-11-01-ad-dns-domainjoin-gpo-samenvatting.md) | — |
-| <a id="idx-m05-mini-01"></a>M05-MINI-01 | [C04](Assessment-Labs/C04_Network_Segmentation_OT/README.md) | [A.8.22 Risk-to-Control](Assessment-Labs/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/README.md) | IN PROGRESS | Sam | [Mastertestmatrix, M04-rijen](../MASTER-TEST-MATRIX.csv) | 24-11-2026 (didactische review) |
+| <a id="idx-m05-mini-01"></a>M05-MINI-01 | [C04](Assessment-Labs/C04_Network_Segmentation_OT/README.md) | [ISO 27001 Control Assessment — M04 Network Segmentation](Assessment-Labs/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/README.md) · 90 min | IN PROGRESS | Sam | [Mastertestmatrix, M04-rijen](../MASTER-TEST-MATRIX.csv) | 24-11-2026 (didactische review) |
 | <a id="idx-m05-mini-09"></a>M05-MINI-09 | [C04](Assessment-Labs/C04_Network_Segmentation_OT/README.md) | Zones and Conduits | PLANNED | Sam | [Netwerkontwerp](../../Architectuur/NETWERKONTWERP.md) | — |
 | <a id="idx-m05-mini-15"></a>M05-MINI-15 | [C05](Assessment-Labs/C05_Logging_Detection_Incident/README.md) | Log Coverage and Time Sync | PLANNED | Sam | privé daglog (niet publiek) | — |
 | <a id="idx-m05-mini-08"></a>M05-MINI-08 | [C05](Assessment-Labs/C05_Logging_Detection_Incident/README.md) | Reporting Timeline Exercise | PLANNED | Sam | [Wet- en regelgevingskaders](../../Governance/WET_EN_REGELGEVING.md) | — |
@@ -157,7 +156,7 @@ Primary Source is het vertrekdossier. De technische missie beheert het bewijs. H
 
 ## 6. Framework Register
 
-Dit is het **enige** M11-overzicht van referentiekaders. Het legt per kader vast **of en hoe M11 het toepast**. De inhoudelijke beschrijving staat in de canonieke documenten: [CAT/ACE v0.4 §4–§6](../../Governance/CAT_ACE_v0.4.md#4-taxonomie-van-referentiekaders-niet-alles-is-een-regulatory-framework) voor de frameworktaxonomie en [Wet- en regelgevingskaders](../../Governance/WET_EN_REGELGEVING.md) voor wetgeving en assurancestandaarden. Er komt **geen map per framework** en geen automatische volledige frameworkimplementatie.
+Dit is het M11-overzicht van referentiekaders. Het legt per kader vast **of en hoe M11 het toepast**. De inhoudelijke beschrijving staat in de canonieke documenten: [CAT/ACE v0.4 §4–§6](../../Governance/CAT_ACE_v0.4.md#4-taxonomie-van-referentiekaders-niet-alles-is-een-regulatory-framework) voor de frameworktaxonomie en [Wet- en regelgevingskaders](../../Governance/WET_EN_REGELGEVING.md) voor wetgeving en assurancestandaarden. Alleen de vier M04-pilotframeworks hebben een gesaneerd statusdossier onder [Frameworks](Frameworks/ISO-27001/README.md); de pilot gebruikt het [frameworkregister](Framework-Intelligence-Archive/Master-Framework-Registry.csv). Er komt **geen** automatische volledige frameworkimplementatie.
 
 **Toepassingsstatus in dit register** (beschrijft het gebruik binnen M11, geen engineeringverdict en geen nalevingsniveau):
 
@@ -171,7 +170,7 @@ Dit is het **enige** M11-overzicht van referentiekaders. Het legt per kader vast
 
 | Framework | Type kader | Primaire relevantie voor M11 | Wanneer toepasselijk | Beperkingen | Toepassingsstatus | Casus, rol en criterium |
 |---|---|---|---|---|---| --- |
-| **ISO/IEC 27001:2022** | Managementsysteemnorm (certificeerbaar) | ISMS-eisen, risicogestuurd management, Annex A als control-sleutel (05.1–05.4) | Primair startkader; Annex A **A.8.22** in MINI-01 | Hoofdstukken 4–10 zijn de **ISMS-eisen**; Annex A is een referentielijst van controls. Een Annex A-controlassessment bewijst op zichzelf **geen ISO 27001-conformiteit**. Het lab heeft geen operationeel ISMS. | **SELECTED** voor MINI-01 (casusgebonden, geen volledige SoA); uitvoering **IN PROGRESS** | 01 · A.8.22 voor de M04-casus. [Editie](https://www.iso.org/standard/27001) gecontroleerd, precieze normtekst NOT VERIFIED. Kandidaten: 11 · scope, 10 · clausules 4–10, 14 · afgebakende toegangsreview, 15 · logging en tijd. Bepaling en bewijs per nieuwe casus bij start verifiëren. |
+| **ISO/IEC 27001:2022** | Managementsysteemnorm (certificeerbaar) | ISMS-eisen, risicogestuurd management, Annex A als control-sleutel (05.1–05.4) | Primair startkader; Annex A **A.8.20–A.8.22** in MINI-01 (segmentatie als kernvraag) | Hoofdstukken 4–10 zijn de **ISMS-eisen**; Annex A is een referentielijst van controls. Een Annex A-controlassessment bewijst op zichzelf **geen ISO 27001-conformiteit**. Het lab heeft geen operationeel ISMS. | **SELECTED** voor MINI-01 (casusgebonden, geen volledige SoA); uitvoering **IN PROGRESS** | 01 · A.8.22 voor de M04-casus. [Editie](https://www.iso.org/standard/27001) gecontroleerd, precieze normtekst NOT VERIFIED. Kandidaten: 11 · scope, 10 · clausules 4–10, 14 · afgebakende toegangsreview, 15 · logging en tijd. Bepaling en bewijs per nieuwe casus bij start verifiëren. |
 | **ISO/IEC 27002:2022** | Guidance bij controls | Interpretatie en implementatierichtlijn per control (05.3) | Bij het beoordelen van controlontwerp, o.a. 8.22 | Guidance, geen eis; geen testprocedure | **PLANNED** — ondersteunend bij MINI-01 | — |
 | **ISO/IEC 27005:2022** | Risicomanagementguidance | Risico-identificatie, -analyse, -evaluatie en -behandeling (05.2, 05.4) | Bij elk risicorecord | Geen voorgeschreven kans/impact-schaal; methodiekkeuze moet expliciet zijn | **PLANNED** — ondersteunend bij MINI-01 | 12 · kandidaat voor de beoordeling van één risicorecord. Bij 01 uitsluitend ondersteunend. |
 | **NIST CSF 2.0** | Uitkomstgericht cybersecuritykader | Outcome-taal, Current/Target Profile, governance (05.1) | Wanneer een casus een outcome- of profielvergelijking vraagt | Schrijft geen concrete configuratie voor; Tiers zijn geen hostscore | **REFERENCE** — niet geselecteerd voor MINI-01; de actieve controlmapping is PARKED | — |
@@ -181,12 +180,12 @@ Dit is het **enige** M11-overzicht van referentiekaders. Het legt per kader vast
 | **ISO 19011:2026** | Auditguidance voor managementsystemen | Auditprogramma, bewijsbetrouwbaarheid, onafhankelijkheid, auditorcompetentie (05.5) | Alleen bij passende auditvragen | Geen cybersecuritycontrolcatalogus. 4e editie, gepubliceerd mei 2026; vervangt de ingetrokken 2018-editie (geverifieerd via de iso.org-catalogus, 20-11-2026) | **REFERENCE**; **NOT APPLICABLE** voor MINI-01 | — |
 | **ISA/IEC 62443** | Industriële IT/OT-beveiligingsreeks | Zones & conduits, OT-risicoanalyse, systeemeisen (05.1, 05.7) | Alleen bij relevante OT-verdieping | Geen Security Level-claim zonder volledig 62443-assessment; de lab-OT is een simulatie | **REFERENCE** — in MINI-01 hooguit terminologisch (zones/conduits) | 09 · kandidaat [IEC 62443-3-2:2020](https://webstore.iec.ch/en/publication/30727) voor één zones-en-conduitsvraag. Bij 01 alleen aanvullend als een specifieke interpretatievraag open is. |
 | **CAT/ACE v0.4** | Eigen experimenteel onderzoeksmodel | Koppeling governance–management–techniek met Audit, Cost & Efficiency en dependency-analyse (alle hoofdstukken) | Als onderzoekslens per casus | **CONCEPT / NOT VALIDATED**; geen auditnorm, geen certificering, geen bewezen meerwaarde | **NOT VALIDATED** — actuele experimentele methodiekbaseline | 05 · §8 als intern onderzoeksmodel. Benoem bij iedere gedeelde afhankelijkheid of die is waargenomen of verondersteld. |
-| NIS2 | Richtlijn | Meldtijdlijn | Gesimuleerd meldscenario | Normadressaat, peildatum en nationale uitwerking bij start afbakenen | Onderzoeksreferentie | 08 · kandidaat [Richtlijn (EU) 2022/2555, art. 23](https://eur-lex.europa.eu/eli/dir/2022/2555/oj). |
+| NIS2 | Richtlijn | Meldtijdlijn | Gesimuleerd meldscenario | Normadressaat, peildatum en nationale uitwerking bij start afbakenen | Onderzoeksreferentie | 11 · toepasselijkheid en gap-analyse (PLANNED). 08 · kandidaat [Richtlijn (EU) 2022/2555, art. 23](https://eur-lex.europa.eu/eli/dir/2022/2555/oj). |
 | DORA | Verordening | ICT-derdenregister | Gesimuleerde financiële entiteit | Afbakening van de fictieve entiteit en haar contracten vereist | Onderzoeksreferentie | 06 · kandidaat [Verordening (EU) 2022/2554, art. 28 lid 3](https://eur-lex.europa.eu/eli/reg/2022/2554/oj). |
 | Interne criteria | Projectbeleid of meetcriterium | Een toetsbaar intern criterium per vraag | Versie en relevante passage bij start vastleggen | Een projectbesluit draagt een interne conclusie | Kandidaten | 03 · herleidbaar besluit. 07 · M02-herstelcriterium. 16 · hypervisorbeleid. 04 · publicatieprocedure. 02 · toegestane claim volgens statuslegenda. 17 · gemeten tijd volgens 05.6. |
 | Leveranciersbaseline | Productguidance | Vergelijking met waarneming | Exact asset, product en versie kiezen | Afwijking vraagt context en bewijs | Kandidaat | 13 · één toepasselijke leveranciersbaseline voor het gekozen asset. |
 
-**Selectieregel.** Kies per mini maximaal één primair kader of één intern toetscriterium. Leg in deze tabel de vraag, rol, editie, precieze vindplaats, toepasselijkheid en bronbeperking vast. Een secundaire bron vraagt een concrete onbeantwoorde vraag. Voor 01 is A.8.22 de primaire keuze en zijn ISO/IEC 27002 en 27005 ondersteunend. De overige casuskoppelingen zijn **CANDIDATE**. MINI-08 is een gesimuleerde NIS2-referentie. Nationale omzetting (Cbw) bepaalt de verplichtingen. Toepasselijkheid is open. Bij wetgeving vraagt de casus een normadressaat, jurisdictie en peildatum. Gedetailleerde ISO-/SOC-mappings en de Nederlandse uitwerking zijn **NOT VERIFIED** waar de toepasselijke brontekst ontbreekt. [Wet- en regelgevingskaders](../../Governance/WET_EN_REGELGEVING.md).
+**Selectieregel.** Kies per mini maximaal één primair kader of één intern toetscriterium. Leg in deze tabel de vraag, rol, editie, precieze vindplaats, toepasselijkheid en bronbeperking vast. Een secundaire bron vraagt een concrete onbeantwoorde vraag. Voor 01 is A.8.22 de primaire keuze en zijn ISO/IEC 27002 en 27005 ondersteunend. Voor MINI-11 is de Cyberbeveiligingswet (Cbw) het primaire Nederlandse toetskader. NIS2 en toepasselijke uitvoeringsregels onderbouwen de kwalificatie per verplichting. Andere onbevestigde casuskoppelingen blijven **CANDIDATE**. MINI-08 is een gesimuleerde NIS2-referentie. Nationale omzetting (Cbw) bepaalt de verplichtingen. Toepasselijkheid is open. Bij wetgeving vraagt de casus een normadressaat, jurisdictie en peildatum. Gedetailleerde ISO-/SOC-mappings en de Nederlandse uitwerking zijn **NOT VERIFIED** waar de toepasselijke brontekst ontbreekt. [Wet- en regelgevingskaders](../../Governance/WET_EN_REGELGEVING.md).
 
 ## 7. CAT/ACE v0.4 als experimentele methode
 
@@ -268,6 +267,7 @@ De [indexrij](#idx-m05-mini-01) geeft de planning. In [C04 · casus en historisc
 ## 14. Beperkingen van het publieke bewijs
 
 - Deze publieke versie is een **gesaneerde tegenhanger** van de interne M05-documentatie. Deze documentatie beschrijft de onderwerpen, methodiekvragen en status aan de hand van publieke bronnen. De uiteindelijke vergelijking van inhoud en governance hoort bij de publicatiereview.
+- De frameworkdossiers, de crosswalk, het Framework Intelligence Archive en het Integrated Management System zijn gesaneerde afgeleiden. Interne control-ID's, registers, runregistratie en bewijsidentiteiten staan publiek als "privé (niet publiek)".
 - Waar het onderliggende bewijs niet publiek is, staat dat erbij; zulke uitspraken zijn voor een externe lezer **niet onafhankelijk verifieerbaar**.
 - De gesaneerde M04-beelden ondersteunen alleen de daarbij beschreven observaties ([saneringsrapport](../M04-Network-Citadel/M04-SANITIZATION-REPORT.md)).
 - Publicatie volgt het [publicatiebeleid](../../Governance/PUBLICATIEBELEID.md); de daarin genoemde publicatiegates staan nog **OPEN**. Publieke zichtbaarheid is geen publicatie- of security-PASS.
