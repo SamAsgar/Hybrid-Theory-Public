@@ -2,6 +2,8 @@
 
 **PLANNED / NOT EXECUTED** · Gebruik een werkkopie. Ontleen SIMULATED feiten aan de [casuskaart](README.md). Registreer nieuwe aannames apart. Vul beoordelaar en peildatum in.
 
+> **Publiek sjabloon.** Leeg en herbruikbaar. Vul een eigen werkkopie in; een ingevulde versie wordt alleen gepubliceerd na sanering en vrijgave volgens het [publicatiebeleid](../../../../../Governance/PUBLICATIEBELEID.md).
+
 ## Applicability record
 
 | APP-01 · beslispunt | Casusfeit / aanname | Bepaling, versie en vindplaats | Beoordeling, onzekerheid en vervolg |

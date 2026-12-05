@@ -2,6 +2,8 @@
 
 **C01 · PLANNED / NOT EXECUTED · 90 minuten**
 
+> **Publieke oefenversie.** De casus, de organisatie en alle cijfers zijn fictief; elke overeenkomst met een bestaande organisatie berust op toeval. Er is nog geen uitvoering gepubliceerd. Ingevulde werkversies worden alleen gepubliceerd na sanering en vrijgave volgens het [publicatiebeleid](../../../../../Governance/PUBLICATIEBELEID.md). Dit is geen juridisch advies.
+
 Adviseer de directie van een fictieve Nederlandse ICT-dienstverlener over toepasselijkheid, verplichtingen en prioriteiten. Leer een entiteit te kwalificeren op basis van haar daadwerkelijke diensten en ieder advies terug te voeren op een geldende bepaling en een casusfeit.
 
 **Casuskaart · alle gegevens SIMULATED.** Polderlicht Beheer BV heeft één vestiging in Utrecht. Daar neemt de directie alle beheer- en beveiligingsbesluiten. Het bedrijf beheert op afstand servers en netwerken van Nederlandse zakelijke klanten en levert 24/7 storingsherstel. Het is zelfstandig, zonder partner- of verbonden ondernemingen. Over de laatste twee afgesloten boekjaren bedraagt de bezetting telkens 85 arbeidsjaareenheden, de omzet €16 miljoen en het balanstotaal €9 miljoen. Een afzonderlijke aanwijzing is onbekend.

@@ -1,15 +1,25 @@
 # Integrated Management System
 
-> Publieke, gesaneerde afgeleide. Het risicoregister, de controlbibliotheek en de hertestregistratie zijn privé (niet publiek). Dit is een gesimuleerd managementsysteem, geen gecertificeerd of operationeel ISMS, BCMS of AIMS.
+**Publieke uitleg.** Hybrid-Theory oefent met een *gesimuleerd* geïntegreerd managementsysteem (IMS). Het is geen gecertificeerd of operationeel ISMS, BCMS of AIMS. De onderliggende registers blijven privé (niet publiek): risicobehandeling, controlbibliotheek en hertestregistratie.
 
-De Project Owner bepaalt de scope van het gesimuleerde managementsysteem. De gedeelde cyclus gebruikt de risicobehandeling (privé, niet publiek), het [besluitenlog](../../../Governance/BESLUITENLOG.md), de controlbibliotheek (privé, niet publiek) en hertesten volgens de [mastertestmatrix](../../MASTER-TEST-MATRIX.csv). Documenteer de belanghebbenden, eigenaar, toepasselijkheidsgrond en afbakening vóór een beoordeling. Onafhankelijke audit en managementreview blijven afzonderlijke beslismomenten.
+## Idee
 
-| Annex | Toetsvraag | Huidige begrenzing en vervolg |
+Organisaties combineren vaak meerdere managementsystemen: informatiebeveiliging, continuïteit en tegenwoordig ook AI. Die delen dezelfde beheercyclus: scope bepalen, risico's beoordelen, maatregelen kiezen, werking toetsen en verbeteren. Een IMS gebruikt daarvoor één set risico's, controls en bewijs, met per norm een eigen *annex* voor de specifieke eisen. Dat voorkomt dubbel werk, maar maakt ook zichtbaar wanneer één zwakke schakel meerdere systemen tegelijk raakt.
+
+## De gedeelde cyclus
+
+1. **Scope en context.** De Project Owner bepaalt welke (gesimuleerde) organisatie, activiteiten en systemen meedoen.
+2. **Risico en behandeling.** Eén risicobeeld voor alle annexen.
+3. **Besluiten.** Owner-besluiten staan in het [besluitenlog](../../../Governance/BESLUITENLOG.md).
+4. **Werking toetsen.** Hertests volgen de [mastertestmatrix](../../MASTER-TEST-MATRIX.csv).
+5. **Audit en managementreview.** Dat blijven afzonderlijke beslismomenten; een lab-oefening vervangt ze niet.
+
+## Annexen
+
+| Annex | Kernvraag | Stand |
 |---|---|---|
-| ISMS · ISO 27001 | Welke controls zijn voor de vastgestelde scope nodig en waarom? | MINI-01 onderzoekt netwerksegmentatie. Een volledige Statement of Applicability is open. Leg per control keuze, motivatie voor opname of uitsluiting, implementatie en bewijs vast bij scopebesluit. |
-| BCMS · ISO 22301 | Welke kritieke activiteiten, hersteldoelen en oefeningen dragen continuïteit? | Toepasselijkheid open. [M02](../../M02-Phoenix-Recovery/README.md) levert herstelbewijs zodra aanwezig. Een privé risicorecord (niet publiek) en M04-AC09 begrenzen uitspraken over herstel. |
-| AIMS · ISO 42001 | Welke AI-systemen, rollen, impact en toezicht vallen in scope? | Toepasselijkheid open. [M05 AI Cadence](../../M05-AI-Cadence/README.md) en de [AI-werkafspraken](../../../Governance/AI_WERKAFSPRAKEN.md) zijn ingangen voor inventarisatie. |
+| ISMS · ISO/IEC 27001 | Welke controls zijn voor de vastgestelde scope nodig, en waarom? | MINI-01 onderzoekt netwerksegmentatie. Een volledige Statement of Applicability is open. Leg per control keuze, motivatie, implementatie en bewijs vast zodra de scope is besloten. |
+| BCMS · ISO 22301 | Welke kritieke activiteiten, hersteldoelen en oefeningen dragen continuïteit? | Toepasselijkheid open. [M02](../../M02-Phoenix-Recovery/README.md) levert herstelbewijs zodra dat er is. Uitspraken over herstel zijn begrensd zolang de herstelproef van M04-AC09 open staat. |
+| AIMS · ISO/IEC 42001 | Welke AI-systemen, rollen, impact en toezicht vallen in scope? | Toepasselijkheid open. [M05 AI Cadence](../../M05-AI-Cadence/README.md) en de [AI-werkafspraken](../../../Governance/AI_WERKAFSPRAKEN.md) zijn de ingangen voor inventarisatie. |
 
-De annexen gebruiken dezelfde control- en bewijssleutels. Open scopevragen blijven bij de betreffende annex totdat de eigenaar ze beslist.
-
-ISO/IEC 27002:2022 biedt interpretatieguidance bij de controls. De officiële editie van de guidance is beschikbaar bij [ISO](https://www.iso.org/standard/75652.html). Het [Framework Intelligence Archive](../Framework-Intelligence-Archive/README.md) registreert Amd 1:2024 bij ISO/IEC 27001 voor de beoordeling van de ISMS-context.
+ISO/IEC 27002:2022 biedt interpretatieguidance bij de controls ([ISO](https://www.iso.org/standard/75652.html)). Het [Framework Intelligence Archive](../Framework-Intelligence-Archive/README.md) volgt amendementen die de ISMS-context raken.

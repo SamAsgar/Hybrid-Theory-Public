@@ -1,6 +1,6 @@
 # Educatieve mini-oefeningen · Afsluitstructuur (voorstel)
 
-**DRAFT / PENDING OWNER REVIEW · 24-11-2026**. Hergebruik binnen de bestaande hoofdstukken en mini-index; geen nieuw statusregister, geen wijziging van HT-019. C10 blijft buiten MINI-01.
+**DRAFT / PENDING OWNER REVIEW · 24-11-2026**. Hergebruik binnen de bestaande hoofdstukken en mini-index; geen nieuw statusregister, geen wijziging van [PUB-DEC-002](../../Governance/BESLUITENLOG.md#pub-dec-002). C10 blijft buiten MINI-01.
 
 1. Scope, risico, normeditie, broncommit, beoordelaar en leerdoelen vastleggen.
 2. Vragen, antwoorden, feedback, correcties en resultaten bewaren in LEERRESULTATEN.md; markeer parafrases en niet-gestandaardiseerde scores.

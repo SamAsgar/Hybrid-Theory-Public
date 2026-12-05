@@ -12,7 +12,7 @@
 
 ## Leerpunten en correcties
 
-De eerste twee fasen worden hier samengevat; geen letterlijk volledig chattranscript. F24 bewijst alleen de twee geteste WAN→OT TCP-stromen. Een scoped PASS zegt niets over niet-geteste hosts, poorten, richtingen of protocollen. F13–F15 tonen blokkades vanaf de vervangende bron; bewijsbinding en formele bronacceptatie blijven inhoudelijk nodig. Een route ontbreekt bij de onderzochte IPv6-opstelling; dit bewijst geen firewallhandhaving of bestaande exploitroute. De deelnemer koos de mogelijke IPv6-beleidszwakte als eerste bespreekpunt wegens potentiële OT-impact; de reviewer wees erop dat blootstelling, protocolondersteuning en impact nog onderzocht moeten worden.
+De eerste twee fasen worden hier samengevat; geen letterlijk volledig chattranscript. F24 bewijst alleen de twee geteste WAN→OT TCP-stromen. Een scoped PASS zegt niets over niet-geteste hosts, poorten, richtingen of protocollen. F13–F15 tonen blokkades vanaf de vervangende bron; bewijsbinding en formele bronacceptatie blijven inhoudelijk nodig. Een ontbrekende route bij een onderzocht alternatief pad bewijst geen firewallhandhaving en ook geen blootstelling. De deelnemer koos de beleidsdekking over alle adresfamilies en alternatieve paden als eerste bespreekpunt wegens potentiële OT-impact; de reviewer wees erop dat blootstelling, protocolondersteuning en impact nog onderzocht moeten worden.
 
 Ontwerp = past de architectuur bij het risico? Implementatie = komt de inrichting overeen met het ontwerp? Werking = tonen allow- én deny-tests en herleidbare logs/captures het beoogde gedrag? VMware LAN Segments mogen niet zonder bewijs als VLAN-implementatie worden beschreven.
 

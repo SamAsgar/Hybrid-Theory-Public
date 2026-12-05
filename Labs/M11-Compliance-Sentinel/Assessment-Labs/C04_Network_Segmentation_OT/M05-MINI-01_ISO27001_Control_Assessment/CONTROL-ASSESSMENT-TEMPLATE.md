@@ -2,6 +2,8 @@
 
 **PLANNED / NOT EXECUTED** · Vul een werkkopie in tijdens de oefening. Noteer beoordelaar, peildatum, broncommit, normeditie en geraadpleegde passage.
 
+> **Publiek sjabloon.** Leeg en herbruikbaar. Vul een eigen werkkopie in; een ingevulde versie wordt alleen gepubliceerd na sanering en vrijgave volgens het [publicatiebeleid](../../../../../Governance/PUBLICATIEBELEID.md).
+
 ## Scope en risico
 
 | Risico-ID | Trust boundary, assets en periode | Ongeautoriseerd pad en gevolg | Kans/impact en aannames | Eigenaar | Behandeling |

@@ -11,18 +11,18 @@ Trust boundary IT/LAB/MGMT/WAN→OT, inclusief toegestane beheerflows en binnen-
 | Control | Toepasselijkheid en criterium (werkinterpretatie) | Ontwerp | Implementatie | Werking / beperking |
 |---|---|---|---|---|
 | A.8.20 Networks security | Relevant ondersteunend: beheersing netwerkgrens en beheer | Zones en beheerbeleid beschreven | Firewall en gescheiden virtuele netwerken gerapporteerd; volledige baseline niet beoordeeld | Deeltests; geen integraal oordeel |
-| A.8.21 Security of network services | Ondersteunend: noodzakelijke netwerkdiensten en overeengekomen beveiliging | Dienst- en beheereisen deels open (SSH/DNS/NTP) | Dienstconfiguratie niet integraal gereviewd | Geen zelfstandig werkzaamheidsverdict; toets dienstbeleid en evidence |
-| A.8.22 Segregation of networks | Primair: toegestane stromen expliciet, ongeautoriseerde stromen geblokkeerd per zone | IT/OT-scheiding en beperkt beheer als doel; IPv6/alternatieve paden open | Gerichte IPv4-regels en geïsoleerd virtueel OT-segment gerapporteerd; configuratie/eindstand niet volledig gereviewd | Scoped blokkades F13–F15 en F24; integrale werking NOT VERIFIED |
+| A.8.21 Security of network services | Ondersteunend: noodzakelijke netwerkdiensten en overeengekomen beveiliging | Dienst- en beheereisen deels open (beheertoegang, naamresolutie en tijd) | Dienstconfiguratie niet integraal gereviewd | Geen zelfstandig werkzaamheidsverdict; toets dienstbeleid en evidence |
+| A.8.22 Segregation of networks | Primair: toegestane stromen expliciet, ongeautoriseerde stromen geblokkeerd per zone | IT/OT-scheiding en beperkt beheer als doel; dekking van alle adresfamilies en alternatieve paden open | Gerichte regels en geïsoleerd virtueel OT-segment gerapporteerd; configuratie/eindstand niet volledig gereviewd | Scoped blokkades F13–F15 en F24; integrale werking NOT VERIFIED |
 
 ## Bewijsspoor (bronmatrix, AI-INTERPRETED samenvatting)
 
 | ID / flow | Waarneming volgens M04 | Beperking |
 |---|---|---|
-| E1 / F13 TCP/502 | Vervangende beheerbron: LAN-deny, scoped PASS | Oorspronkelijke bronacceptatie en correlatie open; poort buiten smal OT-filter |
-| E2 / F14 TCP/22 | Vervangende bron: LAN-deny en gefilterde OT-capture nul treffers | Tijddekking, bronacceptatie en SSH-beleid open |
-| E3 / F15 TCP/44818 | Vervangende bron: LAN-deny en gefilterde OT-capture nul treffers | Tijddekking en bronacceptatie open |
-| E4 / F24 TCP/502,8080 | Gesimuleerd WAN: 6 SYN, 6 denies, gelijktijdige gefilterde OT-capture 0 | Twee geteste poorten, geen uitspraak over overige flows |
-| E5 / F22–F23 | NO-ROUTE-VERIFIED voor onderzochte IPv6-paden | Handhaving, brede allow en alternatieve paden open; geen exploit aangetoond |
+| E1 / F13 (industrieel protocol) | Vervangende beheerbron: LAN-deny, scoped PASS | Oorspronkelijke bronacceptatie en correlatie open; poort buiten smal OT-filter |
+| E2 / F14 (beheerprotocol) | Vervangende bron: LAN-deny en gefilterde OT-capture nul treffers | Tijddekking, bronacceptatie en beheertoegangsbeleid open |
+| E3 / F15 (industrieel protocol) | Vervangende bron: LAN-deny en gefilterde OT-capture nul treffers | Tijddekking en bronacceptatie open |
+| E4 / F24 (twee bestemmingspoorten) | Gesimuleerd WAN: 6 SYN, 6 denies, gelijktijdige gefilterde OT-capture 0 | Twee geteste poorten, geen uitspraak over overige flows |
+| E5 / F22–F23 | Geen geverifieerd routepad voor de onderzochte alternatieve paden | Beleidsdekking over alle adresfamilies en alternatieve paden niet aangetoond. Les: een segmentatieoordeel geldt alleen voor de onderzochte protocolfamilie en paden. |
 
 De gesaneerde matrix is de bron; ruwe logs en interface-identifiers zijn niet publiek. Herkomst: M04-evidence door eigenaar gerapporteerd (OBSERVED waar bronwaarneming); deze interpretatie is AI-INTERPRETED. Bewijsreview per poort en formele dekking blijven PENDING.
 
@@ -30,10 +30,10 @@ De gesaneerde matrix is de bron; ruwe logs en interface-identifiers zijn niet pu
 
 | Record | Bevinding / impact | Voorgestelde behandeling | Owner en sluitbewijs |
 |---|---|---|---|
-| B1 / E5 | Mogelijke IPv6-beleidszwakte; route en serviceblootstelling niet bewezen | Prioriteit 1 ter bespreking: beleid/afhankelijkheden controleren, gecontroleerde wijziging indien nodig | Project Owner; besluit, bewezen rollback en relevante allow/deny-hertests |
+| B1 / E5 | Beleidsdekking over alle adresfamilies en alternatieve paden niet aangetoond; blootstelling niet bewezen | Prioriteit 1 ter bespreking: beleid/afhankelijkheden controleren, gecontroleerde wijziging indien nodig | Project Owner; besluit, bewezen rollback en relevante allow/deny-hertests |
 | B2 / E1–E3 | Bewijsgat oorspronkelijke versus vervangende bron | Bronacceptatie motiveren of gecontroleerde test; correlatie per flow | Project Owner; primaire logs, tijddekking en capturefilterreview |
 | B3 / E4 | Positieve scoped blokkade, beperkte dekking | Behoud resultaat; valideer overige grenzen volgens M04-matrix | Project Owner; integrale AC04/AC07-review |
-| B4 / E2 | SSH-beheerbeleid niet vastgesteld; ook DNS/NTP-beleid open | Leg toegestane beheer-/dienststromen vast | Project Owner; beleid en relevante tests |
+| B4 / E2 | Beheertoegangsbeleid niet vastgesteld; ook beleid voor naamresolutie en tijd open | Leg toegestane beheer-/dienststromen vast | Project Owner; beleid en relevante tests |
 
 ## Zeven methodiekvragen
 

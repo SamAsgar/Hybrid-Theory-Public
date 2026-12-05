@@ -2,17 +2,17 @@
 
 **C04 · IN PROGRESS · 90 minuten (planning, niet gemeten)**
 
-Onderzoek of de firewall het risico van ongeautoriseerde communicatie vanuit de IT-, LAB-, beheer- en WAN-zone naar de PLC en de HMI beheerst. Leer een control te vertalen naar een toetsbaar criterium en de conclusie te begrenzen tot de werkelijk bemeten route, bron, poort en periode.
+**Leerdoel.** Je beoordeelt één beheersmaatregel, netwerksegmentatie tussen IT en OT, zoals een auditor dat zou doen. Je vertaalt de control naar een toetsbaar criterium en scheidt ontwerp, implementatie en werking. Je conclusie reikt niet verder dan het bewijs: welke route, vanaf welke bron, in welke periode.
 
-| Minuten | Werkstap | Vastleggen |
+| Minuten | Wat je doet | Wat je oplevert |
 |---|---|---|
-| 0–15 | Teken de trust boundary. Onderscheid directe routes, geautoriseerde beheerforwards en verkeer binnen OT. Benoem dreiging, impact en risico-eigenaar. | Scope en één risicorecord |
-| 15–35 | Motiveer per control toepasselijkheid, doel en criterium. Onderzoek beveiliging van de netwerkgrens (A.8.20), overeengekomen beveiliging van netwerkdiensten (A.8.21) en zonescheiding (A.8.22). | Drie controlregels met normversie en interpretatiegrens |
-| 35–60 | Vergelijk ontwerp met configuratie. Koppel voor F13–F15 en F24 de testbron, het tijdvenster, het firewalllog en de OT-capture. Benoem per geteste poort welk verkeer zichtbaar kon zijn. | Drie afzonderlijke oordelen per control met bewijs-ID |
-| 60–75 | Registreer minstens drie onderbouwde observaties of gaps. Weeg bronacceptatie, beheertoegangsbeleid, DNS/NTP, IPv6 en de open AC04/AC07. Benoem restrisico, eigenaar en beslisvraag. | Bevindingenregister en gescopeerd oordeel |
-| 75–90 | Vat de gedekte flows, ontbrekende dekking en geprioriteerde acties samen voor de eigenaar. | Kort managementadvies |
+| 0–15 | Teken de vertrouwensgrens tussen de zones en de OT-omgeving. Benoem wat beschermd wordt, welke dreiging speelt en wie het risico draagt. | Scope en één risicorecord |
+| 15–35 | Bepaal per control (A.8.20 netwerkbeveiliging, A.8.21 netwerkdiensten, A.8.22 zonescheiding) of hij van toepassing is en waaraan je hem toetst. | Drie controlregels met normeditie en interpretatiegrens |
+| 35–60 | Leg ontwerp, configuratie en testresultaten naast elkaar. Ga per geteste stroom na welke bron, welk tijdvenster en welk log- of capturebewijs het oordeel draagt. | Gescheiden oordelen per control, met bewijsverwijzing |
+| 60–75 | Formuleer minstens drie observaties of gaps. Let op bronacceptatie, beheertoegang, netwerkdiensten en de dekking van alle adresfamilies en paden. | Bevindingen, restrisico en beslisvraag |
+| 75–90 | Schrijf voor de eigenaar op wat is aangetoond, wat niet, en wat eerst moet gebeuren. | Kort managementadvies |
 
-**Bewijsbasis.** Begin bij de [mastertestmatrix](../../../../MASTER-TEST-MATRIX.csv), het [M04-dossier](../../../../M04-Network-Citadel/README.md), de [gesaneerde fase 22](../../../../M04-Network-Citadel/M04-Bewijsvoering/22_CORE_C3_LAN_WAN_OT/), de [M04-bewijsgrenzen](../../../../M04-Network-Citadel/M04-GAPS.md) en het [netwerkontwerp](../../../../../Architectuur/NETWERKONTWERP.md). Ruwe logs, captures en interface-identificatoren zijn privé (niet publiek). Noteer de gebruikte commit. Controleer of de capturefilter alle geteste poorten dekte; een poort buiten het filter levert geen capturebewijs. Behandel een open bewijsvraag als actie voor de eigenaar. Een nieuwe live proef vereist afzonderlijk akkoord.
+**Bewijsbasis.** Werk uitsluitend met gepubliceerd, gesaneerd bewijs: de [mastertestmatrix](../../../../MASTER-TEST-MATRIX.csv), het [M04-dossier](../../../../M04-Network-Citadel/README.md), de [gesaneerde fase 22](../../../../M04-Network-Citadel/M04-Bewijsvoering/22_CORE_C3_LAN_WAN_OT/), de [M04-bewijsgrenzen](../../../../M04-Network-Citadel/M04-GAPS.md) en het [netwerkontwerp](../../../../../Architectuur/NETWERKONTWERP.md). Ruwe logs en captures zijn niet publiek. Twee lessen uit deze casus: een capture bewijst alleen iets voor verkeer dat binnen het capturefilter viel, en een geslaagde blokkade zegt niets over stromen die niet zijn getest. Een open bewijsvraag wordt een actie voor de eigenaar, geen aanname. Een nieuwe live proef vraagt een afzonderlijk besluit.
 
 **Normgebruik.** Clausules 4–10 van [ISO/IEC 27001:2022](https://www.iso.org/standard/27001) behandelen het ISMS. Annex A levert referentiecontrols voor de risicobehandeling. [ISO/IEC 27002:2022](https://www.iso.org/standard/75652.html) geeft implementatierichtlijnen. Verifieer de precieze normtekst in de beschikbare editie en registreer beperkte toegang.
 

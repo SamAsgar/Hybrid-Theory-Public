@@ -12,15 +12,15 @@ De Nederlandstalige rapportage is uitgebreid tot elf pagina's met bedrijfscontex
 
 | Onderwerp | Beoordelingsstand |
 |---|---|
-| F13–F15 | Scoped PASS voor vervangende beheerbron; formele bronacceptatie en per-flow evidence-review open. F13 TCP/502 viel buiten het smalle OT-capturefilter. |
-| F24 | Scoped PASS voor TCP/502 en TCP/8080 vanaf gesimuleerd WAN; zes SYN, zes denies, nul treffers in de bijbehorende gefilterde OT-capture. |
-| F22–F23 | NO-ROUTE-VERIFIED; IPv6-handhaving en alternatieve paden niet volledig vastgesteld. Geen aangetoonde exploitroute. |
-| Risico en governance | Mogelijke IPv6-beleidszwakte eerst ter beoordeling; bron- en bewijsreview blijft inhoudelijk noodzakelijk. Geen risicoacceptatie of live wijziging. |
+| F13–F15 | Scoped PASS voor vervangende beheerbron; formele bronacceptatie en per-flow evidence-review open. Voor F13 viel de geteste poort buiten het smalle OT-capturefilter (les: een capture bewijst alleen iets voor verkeer binnen het filter). |
+| F24 | Scoped PASS voor twee geteste bestemmingspoorten vanaf gesimuleerd WAN; zes SYN, zes denies, nul treffers in de bijbehorende gefilterde OT-capture. |
+| F22–F23 | NO-ROUTE-VERIFIED; handhaving over alle adresfamilies en alternatieve paden niet volledig vastgesteld. Geen aangetoonde exploitroute. |
+| Risico en governance | Beleidsdekking over alle adresfamilies en alternatieve paden eerst ter beoordeling; bron- en bewijsreview blijft inhoudelijk noodzakelijk. Geen risicoacceptatie of live wijziging. |
 | Assurance | Interne AI-ondersteunde self-assessment; geen onafhankelijke audit, certificering of volledige ISMS-beoordeling. |
 
 ## Vervolg
 
-- M04: toets IPv6-beleid en alternatieve paden; review bronacceptatie en log-/capturedekking; bepaal SSH/DNS/NTP-beleid, adaptereindstand en herstelvalidatie. AC04/AC07 integraal PENDING; CORE IN PROGRESS.
+- M04: toets de beleidsdekking over alle adresfamilies en alternatieve paden; review bronacceptatie en log-/capturedekking; bepaal beheer-, naamresolutie- en tijdbeleid, adaptereindstand en herstelvalidatie. AC04/AC07 integraal PENDING; CORE IN PROGRESS.
 - M05-MINI-01: vul de zeven methodiekvragen aan, waaronder 05.6 Cost & Efficiency en 05.7 Systemic Risk; geen gemeten inspanning of aangetoond cascade-effect beschikbaar. Review primaire evidence, toepasselijkheid en managementadvies; eigenaar beslist afzonderlijk.
 - M05-MS01 blijft NOT ACHIEVED, exitcriteria DRAFT. Permanente missies worden niet afgesloten door een mini. Geen nieuwe technische PASS of wijziging van historische testuitslagen.
 
