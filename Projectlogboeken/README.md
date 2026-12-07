@@ -40,6 +40,7 @@ De oorspronkelijke logs vormen **historische momentopnamen of later afgeleide ra
 | 4 december | [Governance en architectuurharmonisatie](2026-12-04-governance-en-architectuurharmonisatie.md) | Documentaire afstemming PUB-DEC-004 en M02 Foundation; geen nieuwe technische acceptatie |
 | 5 december | [AC09-herstelproef naar Phoenix Recovery](2026-12-05-ac09-overdracht-phoenix-recovery.md) | M02 voert de geïsoleerde herstelproef uit. Terugkoppeling aan M04 staat open. |
 | 5 december | [M11-documentatie en hersteloverdracht](2026-12-05-m11-inhoudsscheiding-en-ac09-overdracht.md) | Structurele harmonisatie en educatieve documentatie; hersteloverdracht aan M02; geen technische acceptatie. |
+| 6 december | [M05/M07 · AI- en Azure-onderzoek](2026-12-06-m05-m07-ai-en-azure.md) | Onderzoek en voorbereidingswerk; deployment, quota en formele acceptatie open. |
 
 **Actueel overzicht:** [roadmap en missies M01–M11](ROADMAP.md) · [Mission Dashboard](../Labs/README.md) · [mastertestmatrix](../Labs/MASTER-TEST-MATRIX.csv). De volledige oorspronkelijke engineeringdiscussie is niet overgenomen; dit overzicht bevat uitsluitend bestaande bestanden.
 
