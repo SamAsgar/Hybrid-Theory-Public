@@ -101,3 +101,7 @@ Dit zijn **inhoudelijke raakvlakken**, geen afrondingscriteria en geen bewijs da
 ## M04-EXT AC05 · voortgang 30 november–1 december 2026
 
 **P5-A** configuratie en validatie scoped PASS. **P5-B t/m P5-E:** volgens het gedateerde log herstel van een sleutelmismatch, geauthenticeerde agentverbinding, resource- en functionele regressie scoped PASS; autostart **CONFIGURED**, persistentie na reboot niet bevestigd. De registratie van M04-AC05-P5 in de testmatrix staat nog op **PENDING** tot bewijsimport en review. **P6 (FIM van bron tot dashboard) en AC05 integraal PENDING.** [P5-A](2026-11-30-m04-ac05-p5a-preflight-agentconfiguratie.md) · [P5-B–E](2026-12-01-m04-ac05-p5-agentverbinding-en-gezondheid.md)
+
+## M05 × M07 · voortgang 7–8 december 2026
+
+Een aanvullende cloud-GPU-bouwsteen is ingericht. Beheerverbinding, GPU-detectie, een grafische sessie via een versleutelde tunnel, een lokale taalmodelruntime, twee tekstgeneratieproeven en volledige GPU-residentie van het geladen model zijn **TESTED (scoped PASS gerapporteerd)**. Herhaalbare benchmark, effectieve firewallregels, negatieve toegangsproef, kosten, teardown en hybride integratie blijven **PENDING**. Volgend werkpakket: containerplatform met grafische AI-interface. Dit is aanvullende ontwikkelactiviteit buiten de Foundation-doelversie; M05 en M07 Foundation V1.0 blijven **PLANNED · NOT BASELINED**, zonder AC-acceptatie of dubbele AC-telling. [7 december](2026-12-07-m05-m07-cloud-gpu.md) · [8 december](2026-12-08-m05-m07-ai-runtime.md)
