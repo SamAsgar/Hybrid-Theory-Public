@@ -118,3 +118,7 @@ Er is **geen** M04-screenshot volledig uitgesloten. Na maskering bleef van elk b
 ## Fase 22 · 21 november 2026
 
 38 aangeleverde publieke PNG’s en één gefilterde OT-pcap zijn gecontroleerd. [Saneringsrapport van fase 22](M04-Bewijsvoering/22_CORE_C3_LAN_WAN_OT/M04-PHASE22-SANITIZATION-REPORT.md) · [SHA-256](M04-Bewijsvoering/22_CORE_C3_LAN_WAN_OT/SHA256SUMS.txt)
+
+## Fasen 24 en 26 · 1 en 5 december 2026
+
+Vier nieuwe gesaneerde afgeleiden: twee AC05-P5-beelden en twee F21-beelden. Ze zijn gemaakt uit Private-originelen; beelden met sleutel- of credentialcontext zijn niet gepubliceerd. [Saneringsrapport fase 24](M04-Bewijsvoering/24_EXT_AC05_P5_agent_health/M04-PHASE24-SANITIZATION-REPORT.md) · [Saneringsrapport fase 26](M04-Bewijsvoering/26_CORE_F21_time_sync/M04-PHASE26-SANITIZATION-REPORT.md)

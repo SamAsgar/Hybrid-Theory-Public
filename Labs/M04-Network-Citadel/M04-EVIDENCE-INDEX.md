@@ -1,7 +1,7 @@
 # M04 Network Citadel | Evidence-index
 
-**Periode:** 30 oktober t/m 21 november 2026  
-**Inhoud:** 355 beeldregistraties · 350 aanwezige gesaneerde PNG-afgeleiden (vier dubbele of laagwaardige beelden zijn bij de curatie 3 december 2026 uit publicatie gehaald; hun registratie blijft staan) · 22 fasen · één aanvullende OT-pcap  
+**Periode:** 30 oktober t/m 5 december 2026  
+**Inhoud:** 359 beeldregistraties · 354 aanwezige gesaneerde PNG-afgeleiden (vier dubbele of laagwaardige beelden zijn bij de curatie 3 december 2026 uit publicatie gehaald; hun registratie blijft staan) · 24 fasen (01–22, 24 en 26) · één aanvullende OT-pcap  
 **Status:** vastgelegd bewijs, niet gelijk aan voltooiing van alle acceptatiecriteria.  
 **Repository:** PUBLIC. Alleen gesaneerde afgeleiden; de originelen blijven uitsluitend privé. Zie [saneringsrapport](M04-SANITIZATION-REPORT.md).
 
@@ -33,6 +33,8 @@ De datum is ontleend aan de bestandsnaam. De aanduidingen `CONFIG`, `TROUBLESHOO
 | OT-segmentatie en regressietests 19 november | 55 geregistreerd, 53 gepubliceerd | [Bekijk beelden](M04-Bewijsvoering/20_OT_segmentation_and_regression/README.md) |
 | CORE C2 firewall- en isolatietests, 20 november | 52 geregistreerd, 51 gepubliceerd als *CONTEXT EVIDENCE* | [Bekijk beelden](M04-Bewijsvoering/21_CORE_C2_firewall_and_isolation/README.md) |
 | CORE C3 LAN- en WAN-proeven, 21 november | 38 | [Bekijk beelden](M04-Bewijsvoering/22_CORE_C3_LAN_WAN_OT/README.md) |
+| AC05 P5 agentverbinding en gezondheid, 1 december | 2 | [Bekijk beelden](M04-Bewijsvoering/24_EXT_AC05_P5_agent_health/README.md) |
+| F21 tijdsynchronisatie via pfSense OT, 5 december | 2 | [Bekijk beelden](M04-Bewijsvoering/26_CORE_F21_time_sync/README.md) |
 
 ## Individueel evidence-register
 
@@ -408,6 +410,22 @@ De datum is ontleend aan de bestandsnaam. De aanduidingen `CONFIG`, `TROUBLESHOO
 | M04-20261121-038 | TEST | [Deel 2 · 25](M04-Bewijsvoering/22_CORE_C3_LAN_WAN_OT/02-LAN-WAN/25-f24-cockpit-beheerpad-hersteld.png) | f24 cockpit beheerpad hersteld |
 
 [Aanvullende OT-pcap](M04-Bewijsvoering/22_CORE_C3_LAN_WAN_OT/02-LAN-WAN/F24-OT-EINDMETING.pcap)
+
+### Fase 24 · 1 december
+
+Fasenummer 23 heeft geen publieke beelden; 25 is niet in gebruik. De nummering volgt het private dossier.
+
+| ID | Type | Beeld | Onderwerp |
+|---|---|---|---|
+| AC05-P5-036 | TEST | [Beeld 01](M04-Bewijsvoering/24_EXT_AC05_P5_agent_health/01-wazuh-agent-control-fuxa01-actief.png) | Wazuh-manager: agent FUXA01 actief |
+| AC05-P5-039 | LOG | [Beeld 02](M04-Bewijsvoering/24_EXT_AC05_P5_agent_health/02-fuxa01-wazuh-agent-eindgezondheid.png) | FUXA01: eindgezondheid van de Wazuh-agent |
+
+### Fase 26 · 5 december
+
+| ID | Type | Beeld | Onderwerp |
+|---|---|---|---|
+| M04-20261205-021 | TEST | [Beeld 01](M04-Bewijsvoering/26_CORE_F21_time_sync/01-f21-fuxa01-timesync-via-pfsense.png) | FUXA01: tijdsynchronisatie via pfSense OT |
+| M04-20261205-022 | LOG | [Beeld 02](M04-Bewijsvoering/26_CORE_F21_time_sync/02-f21-pfsense-firewalllog-ntp-pass.png) | pfSense: NTP-passlog van FUXA01 |
 
 ## Acceptatie en audittrail
 

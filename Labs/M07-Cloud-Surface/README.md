@@ -41,7 +41,7 @@ Cloudcompute, netwerk en opslag zijn ingericht als aanvullende bouwsteen; de beh
 
 ## Bewijs en projectlogs
 
-[Voorbeeldtopologie](../../Projectlogboeken/2026-10-31-voorbeeldtopologie-hybride-cloud.md) · [Voorbeeldmodel](../../Architectuur/VOORBEELDMODEL-HYBRIDE-TOPOLOGIE-AZURE-GRATIS.md) · [Sessielog 7 december](../../Projectlogboeken/2026-12-07-m05-m07-cloud-gpu.md) · [Sessielog 8 december](../../Projectlogboeken/2026-12-08-m05-m07-ai-runtime.md)
+[Voorbeeldtopologie](../../Projectlogboeken/2026-10-31-voorbeeldtopologie-hybride-cloud.md) · [Voorbeeldmodel](../../Architectuur/VOORBEELDMODEL-HYBRIDE-TOPOLOGIE-AZURE-GRATIS.md) · [Sessielog 7 december](../../Projectlogboeken/2026-12-07-m05-m07-cloud-gpu.md) · [Sessielog 8 december](../../Projectlogboeken/2026-12-08-m05-m07-ai-runtime.md) · [Gesaneerde screenshots 7 december](M07-Bewijsvoering/FORGE_2026-12-06_07/README.md) · [Gesaneerde screenshots 8 december](M07-Bewijsvoering/FORGE_2026-12-08/README.md)
 
 ## Lessons learned
 

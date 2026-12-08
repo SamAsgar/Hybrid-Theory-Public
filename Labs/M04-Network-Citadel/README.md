@@ -4,7 +4,7 @@
 **Missie:** M04 Network Citadel  
 **Periode van de evidence:** 30 oktober t/m 21 november 2026  
 **Status:** uitvoering en verificatie deels open (`M04-CORE = IN PROGRESS`)  
-**Evidence:** **261 aanwezige gesaneerde PNG-afgeleiden** in fasen 01–20; 265 geregistreerd. Eén beeld ontbreekt sinds de oorspronkelijke publicatie; drie dubbele of laagwaardige beelden zijn bij de curatie van 3 december 2026 uit publicatie gehaald. Fase 21 voegt 51 gereconstrueerde contextweergaven (*CONTEXT EVIDENCE*) toe (52 geregistreerd) en fase 22 nog eens 38. Totaal **350 publieke PNG’s en één OT-pcap**.  
+**Evidence:** **261 aanwezige gesaneerde PNG-afgeleiden** in fasen 01–20; 265 geregistreerd. Eén beeld ontbreekt sinds de oorspronkelijke publicatie; drie dubbele of laagwaardige beelden zijn bij de curatie van 3 december 2026 uit publicatie gehaald. Fase 21 voegt 51 gereconstrueerde contextweergaven (*CONTEXT EVIDENCE*) toe (52 geregistreerd) en fase 22 nog eens 38. Fasen 24 en 26 voegen elk twee beelden toe (1 en 5 december). Totaal **354 publieke PNG’s en één OT-pcap**.  
 **Classificatie:** PUBLIC · gesaneerde afgeleiden · de originelen blijven uitsluitend privé
 
 > Dit is een gecontroleerde, gesaneerde migratie van de private M04-bewijsset. Elk beeld is onomkeerbaar pixelgemaskeerd: IP-, MAC- en IPv6-adressen, hostnames, gebruikersnamen, lokale paden, sessiecookies, VM- en segmentnamen en apparaat-ID's zijn verwijderd. Waar een officiële alias bestaat, staat die in de maskering, zoals `PFSENSE_MGMT_IP` of `PLC01_OT_IP`. Overige waarden zijn als `REDACTED_*` gemarkeerd. Zie het [saneringsrapport](M04-SANITIZATION-REPORT.md).
@@ -59,7 +59,7 @@ Alle criteria staan ook als AC-rij in de [mastertestmatrix](../MASTER-TEST-MATRI
 
 De netwerkarchitectuur en IT/OT-segmentatie van Hybrid-Theory documenteren en verifiëren. Dat omvat VMware VMnet, pfSense, OpenPLC/PLC01, FUXA, Modbus TCP, het beheerpad vanaf de host, firewallregels, NAT/port-forwarding, diagnostiek, logging en regressietests.
 
-**Fasen 01–22:** [M04-Bewijsvoering](M04-Bewijsvoering/README.md).
+**Fasen 01–22, 24 en 26:** [M04-Bewijsvoering](M04-Bewijsvoering/README.md).
 
 ## 2. Navigatie
 
@@ -128,6 +128,8 @@ De [fase-21-reeks](M04-Bewijsvoering/21_CORE_C2_firewall_and_isolation/README.md
 [Managementtestlog 21 november](../../Projectlogboeken/2026-11-21-m04-core-management-segmentatie.md) · [Open gaps](M04-GAPS.md) · [M04 Issue](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/45).
 
 [Fase 22 · 38 beelden met beschrijvingen, manifest en OT-pcap](M04-Bewijsvoering/22_CORE_C3_LAN_WAN_OT/README.md)
+
+[Fase 24 · AC05 P5, twee beelden](M04-Bewijsvoering/24_EXT_AC05_P5_agent_health/README.md) · [Fase 26 · F21 tijdsynchronisatie, twee beelden](M04-Bewijsvoering/26_CORE_F21_time_sync/README.md)
 
 ## AC05 · vervolg op de vaste SIEM-reservering
 
