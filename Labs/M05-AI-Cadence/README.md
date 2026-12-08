@@ -35,9 +35,13 @@ Alle criteria staan ook als AC-rij in de [mastertestmatrix](../MASTER-TEST-MATRI
 | Geïmplementeerd en getest | De [AI-werkafspraken en rolverdeling](../../AI-Samenwerking/README.md) zijn vastgelegd. Er is nog geen benchmark of lokale analyse uitgevoerd. |
 | Gepland (via de AC's hierboven) | Least privilege per assistent; datagrenzen op overdrachten; geen netwerk of schrijfrechten voor het model; weigering van synthetische instructieconflicten (prompt-injectie). |
 
+## Voortgang 7–8 december 2026 · cloud-GPU-bouwsteen (cross-mission M07)
+
+Een aanvullende cloud-GPU-bouwsteen is ingericht. Een lokale taalmodelruntime is geïnstalleerd; twee tekstgeneratieproeven en een latere controle op volledige GPU-residentie zijn **TESTED (scoped PASS gerapporteerd)**. Dit is geen gecontroleerde benchmark en geen bewijs van agent- of tooltoegang. De bouwsteen vervangt M05-AC00 (lokale capaciteitsmeting) niet. Foundation V1.0 blijft **PLANNED · NOT BASELINED**; de tabellen hierboven geven de stand per peildatum 3 december 2026. Volgend werkpakket: containerplatform met grafische AI-interface, daarna gecontroleerde tooltoegang.
+
 ## Bewijs en projectlogs
 
-[AI-Samenwerking](../../AI-Samenwerking/README.md) · [Rollen en overdracht](../../AI-Samenwerking/ROLLEN_EN_OVERDRACHT.md)
+[AI-Samenwerking](../../AI-Samenwerking/README.md) · [Rollen en overdracht](../../AI-Samenwerking/ROLLEN_EN_OVERDRACHT.md) · [Sessielog 7 december](../../Projectlogboeken/2026-12-07-m05-m07-cloud-gpu.md) · [Sessielog 8 december](../../Projectlogboeken/2026-12-08-m05-m07-ai-runtime.md)
 
 ---
 

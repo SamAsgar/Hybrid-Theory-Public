@@ -35,9 +35,13 @@ Alle criteria staan ook als AC-rij in de [mastertestmatrix](../MASTER-TEST-MATRI
 | Geïmplementeerd en getest | Nog geen cloudresource uitgerold. Een voorbeeldtopologie met een gratis Azure-basis is als ontwerp vastgelegd. |
 | Gepland (via de AC's hierboven) | Beheer-MFA en beperkte RBAC; NSG's met negatieve inkomende proef; private storage met encryptie en soft delete; één hybride integratie onder minimale rechten. |
 
+## Voortgang 7–8 december 2026 · cloud-GPU-bouwsteen (cross-mission M05)
+
+Cloudcompute, netwerk en opslag zijn ingericht als aanvullende bouwsteen; de beheerverbinding en een grafische sessie via een versleutelde tunnel zijn **TESTED (scoped PASS gerapporteerd)**. Een automatische afsluiting is geconfigureerd en een gestopte compute-toestand is eenmalig waargenomen. Werkelijke kosten, teardown, effectieve firewallregels, negatieve toegangsproef, identity, opslag en hybride integratie blijven **PENDING**. Infrastructure as code valt onder V2 en later. Foundation V1.0 blijft **PLANNED · NOT BASELINED**, zonder AC-acceptatie; de tabellen hierboven geven de stand per peildatum 3 december 2026.
+
 ## Bewijs en projectlogs
 
-[Voorbeeldtopologie](../../Projectlogboeken/2026-10-31-voorbeeldtopologie-hybride-cloud.md) · [Voorbeeldmodel](../../Architectuur/VOORBEELDMODEL-HYBRIDE-TOPOLOGIE-AZURE-GRATIS.md)
+[Voorbeeldtopologie](../../Projectlogboeken/2026-10-31-voorbeeldtopologie-hybride-cloud.md) · [Voorbeeldmodel](../../Architectuur/VOORBEELDMODEL-HYBRIDE-TOPOLOGIE-AZURE-GRATIS.md) · [Sessielog 7 december](../../Projectlogboeken/2026-12-07-m05-m07-cloud-gpu.md) · [Sessielog 8 december](../../Projectlogboeken/2026-12-08-m05-m07-ai-runtime.md)
 
 ## Lessons learned
 
