@@ -1,6 +1,6 @@
 # M04 | Evidence-galerij per fase
 
-Deze galerij is bewust in **22 pagina's** verdeeld. GitHub hoeft niet alle 350 aanwezige PNG's tegelijk te renderen. De [hoofdindex](M04-EVIDENCE-INDEX.md) bevat 355 beeldregistraties. Voor M04-EV-113 ontbreekt de publieke PNG. Bij de curatie 3 december 2026 zijn vier dubbele of laagwaardige beelden uit publicatie gehaald (M04-EV-208, M04-20261119-042, M04-20261119-054 en M04-20261120-016). Elke fase bevat de gesaneerde screenshots met individuele omschrijvingen, beperkingen en hashes van de gepubliceerde afgeleiden.
+Deze galerij is bewust in **24 pagina's** verdeeld. GitHub hoeft niet alle 354 aanwezige PNG's tegelijk te renderen. De [hoofdindex](M04-EVIDENCE-INDEX.md) bevat 359 beeldregistraties. Voor M04-EV-113 ontbreekt de publieke PNG. Bij de curatie 3 december 2026 zijn vier dubbele of laagwaardige beelden uit publicatie gehaald (M04-EV-208, M04-20261119-042, M04-20261119-054 en M04-20261120-016). Elke fase bevat de gesaneerde screenshots met individuele omschrijvingen, beperkingen en hashes van de gepubliceerde afgeleiden.
 
 - **23× Baseline vóór de OT-migratie:** [Bekijk galerij](M04-Bewijsvoering/01_Pre_migration_baseline/README.md)
 - **3× VM-netwerkconfiguratie:** [Bekijk galerij](M04-Bewijsvoering/02_VM_Network_setup/README.md)
@@ -25,5 +25,7 @@ Deze galerij is bewust in **22 pagina's** verdeeld. GitHub hoeft niet alle 350 a
 - **CORE C2 firewall- en isolatietests, 20 november (52 geregistreerd, 51 gereconstrueerde contextweergaven, *CONTEXT EVIDENCE*):** [Bekijk galerij](M04-Bewijsvoering/21_CORE_C2_firewall_and_isolation/README.md)
 
 - **38× LAN- en WAN-proeven (21 november)** · [Bekijk galerij en OT-pcap](M04-Bewijsvoering/22_CORE_C3_LAN_WAN_OT/README.md)
+- **2× AC05 P5 agentverbinding en gezondheid (1 december)** · [Bekijk galerij](M04-Bewijsvoering/24_EXT_AC05_P5_agent_health/README.md)
+- **2× F21 tijdsynchronisatie via pfSense OT (5 december)** · [Bekijk galerij](M04-Bewijsvoering/26_CORE_F21_time_sync/README.md)
 
 [Terug naar hoofdindex](M04-EVIDENCE-INDEX.md)

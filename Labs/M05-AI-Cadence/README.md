@@ -41,7 +41,7 @@ Een aanvullende cloud-GPU-bouwsteen is ingericht. Een lokale taalmodelruntime is
 
 ## Bewijs en projectlogs
 
-[AI-Samenwerking](../../AI-Samenwerking/README.md) · [Rollen en overdracht](../../AI-Samenwerking/ROLLEN_EN_OVERDRACHT.md) · [Sessielog 7 december](../../Projectlogboeken/2026-12-07-m05-m07-cloud-gpu.md) · [Sessielog 8 december](../../Projectlogboeken/2026-12-08-m05-m07-ai-runtime.md)
+[AI-Samenwerking](../../AI-Samenwerking/README.md) · [Rollen en overdracht](../../AI-Samenwerking/ROLLEN_EN_OVERDRACHT.md) · [Sessielog 7 december](../../Projectlogboeken/2026-12-07-m05-m07-cloud-gpu.md) · [Sessielog 8 december](../../Projectlogboeken/2026-12-08-m05-m07-ai-runtime.md) · [Gesaneerde screenshots 7 december](../M07-Cloud-Surface/M07-Bewijsvoering/FORGE_2026-12-06_07/README.md) · [Gesaneerde screenshots 8 december](../M07-Cloud-Surface/M07-Bewijsvoering/FORGE_2026-12-08/README.md)
 
 ---
 

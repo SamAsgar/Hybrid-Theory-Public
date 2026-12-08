@@ -1,0 +1,5 @@
+9577e331cfdc49e8dfbd811def86469794814e94b3da9b08158e28b9f1acf9b4  01-forge-nvidia-smi-driver-580.png
+3706927d2034aa6f3c34d0deedb4506a59349f15d382bd6496c04222db28855d  02-forge-xrdp-alleen-loopback.png
+0ad3d9eb7af18ef7b428acb15106e77d6cf8f0c75350b03f24f6a94854d91f47  03-forge-ollama-actief-loopback.png
+9af2141dea73f4a8a91b31c1f91a2160eef8175208eea234ad60bfd9d7d5768b  04-forge-model-en-runtimeconfiguratie.png
+73a54ade5158023ebe81bf4a17485681656e3c0a834eecf6585780edd38fa94c  05-forge-eerste-inferentie-tokens-per-seconde.png

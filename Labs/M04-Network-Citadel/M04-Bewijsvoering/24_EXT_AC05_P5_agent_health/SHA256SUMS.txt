@@ -1,0 +1,2 @@
+73b223754608243a071c378308d3068a1967d01e94222b327d50edf6aa01f1a0  01-wazuh-agent-control-fuxa01-actief.png
+fb4b6ab48d0cfeb9018cfd6d0823f7679f1b6c004560a6b638f55cb8a2109c7a  02-fuxa01-wazuh-agent-eindgezondheid.png

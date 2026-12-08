@@ -22,7 +22,7 @@ De agentpoort TCP/1514 is niet gewijzigd.
 
 ### Status
 
-- **Testregistratie:** M04-AC05-P5 staat in de [mastertestmatrix](../Labs/MASTER-TEST-MATRIX.csv) nog op **PENDING**. Bewijsimport, review en formele registratie volgen; dit log promoveert die status niet.
+- **Testregistratie:** M04-AC05-P5 staat in de [mastertestmatrix](../Labs/MASTER-TEST-MATRIX.csv) nog op **PENDING**. Bewijsimport, review en formele registratie volgen; dit log promoveert die status niet. *Aanvulling 8 december 2026:* twee [gesaneerde afgeleide screenshots](../Labs/M04-Network-Citadel/M04-Bewijsvoering/24_EXT_AC05_P5_agent_health/README.md) zijn gepubliceerd; de status blijft PENDING.
 - **Open:** bewijsreview, P6 (gecontroleerde FIM-wijziging van bron tot dashboard met rollback), reboottest voor de autostart, integrale AC05.
 
 ### Lessen

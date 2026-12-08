@@ -1,6 +1,6 @@
 # M04-Bewijsvoering | Network Citadel
 
-Deze map bevat de **22 fasen (01–22)** met gesaneerd publiek bewijsmateriaal van M04. De PNG-bestanden zijn niet aangepast door deze reorganisatie. Private originelen worden hier niet gepubliceerd.
+Deze map bevat **24 fasen (01–22, 24 en 26)** met gesaneerd publiek bewijsmateriaal van M04. De nummering volgt het private dossier; 23 heeft geen publieke beelden en 25 is niet in gebruik. De PNG-bestanden zijn niet aangepast door deze reorganisatie. Private originelen worden hier niet gepubliceerd.
 
 [Terug naar M04](../README.md) · [Bewijsindex](../M04-EVIDENCE-INDEX.md) · [Galerij](../M04-GALERIJ.md) · [Saneringsrapport](../M04-SANITIZATION-REPORT.md)
 
@@ -27,5 +27,7 @@ Deze map bevat de **22 fasen (01–22)** met gesaneerd publiek bewijsmateriaal v
 - [21_CORE_C2_firewall_and_isolation](21_CORE_C2_firewall_and_isolation/README.md)
 
 - [22 · LAN- en WAN-proeven naar OT](22_CORE_C3_LAN_WAN_OT/README.md)
+- [24 · AC05 P5 agentverbinding en gezondheid](24_EXT_AC05_P5_agent_health/README.md)
+- [26 · F21 tijdsynchronisatie via pfSense OT](26_CORE_F21_time_sync/README.md)
 
 **Bewijsgrens:** screenshots en losse deeltests betekenen geen integrale missieacceptatie.

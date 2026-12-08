@@ -1,0 +1,2 @@
+evidence_id,deel,beeld,bestand,test_id,type,beschrijving,sha256_public,bytes_public
+M05M07-20261207-127,FORGE,1,01-forge-systeem-en-gpu-pci-detectie.png,FORGE,TEST,"De eerste hardwarecontrole via SSH toont 4 vCPU's, 27 GiB RAM, een OS-schijf van 128G, een tijdelijke schijf van 176G en een NVIDIA T4 via lspci. nvidia-smi is op dat moment nog niet geïnstalleerd. Momentopname; geen integrale verificatie. De hostnaam, machine-ID, boot-ID en tabtitel zijn afgedekt.",841348429dcf8ac09bee3a7e003e24ffff2e14a3a88d41cbba4e955c72f0aaf7,460081
