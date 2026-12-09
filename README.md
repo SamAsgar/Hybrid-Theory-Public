@@ -6,9 +6,9 @@ Op één fysieke host heb ik met VMware een bedrijfsnetwerk, een beheeromgeving 
 
 ## Het lab in beeld
 
-[![Overzicht van de labhost, de pfSense-firewall, de beheer-, lab- en OT-netwerken en het afzonderlijke GNS3-testnet](Architectuur/diagrammen/HT-TOPOLOGIE-EENVOUDIG-PUBLIC-2026-12-09.svg)](Architectuur/diagrammen/HT-TOPOLOGIE-EENVOUDIG-PUBLIC-2026-12-09.svg)
+[![Overzicht van de labhost, de pfSense-firewall, de beheer-, lab- en OT-netwerken, het afzonderlijke GNS3-testnet en de afzonderlijke FORGE-cloud](Architectuur/diagrammen/HT-TOPOLOGIE-EENVOUDIG-PUBLIC-2026-12-09.svg)](Architectuur/diagrammen/HT-TOPOLOGIE-EENVOUDIG-PUBLIC-2026-12-09.svg)
 
-[Gedetailleerde topologie met netwerkzones](Architectuur/diagrammen/HT-ARCHITECTUUR-A1-TOPOLOGIE-PUBLIC-2026-12-09.svg) · [Architectuur en ontwerpkeuzes](Architectuur/README.md)
+[Gedetailleerde topologie met netwerkzones](Architectuur/diagrammen/HT-ARCHITECTUUR-A1-TOPOLOGIE-PUBLIC-2026-12-09.svg) · [FORGE-cloud en AI-runtime](Architectuur/diagrammen/HT-ARCHITECTUUR-A4-FORGE-CLOUD-AI-PUBLIC-2026-12-09.svg) · [Architectuur en ontwerpkeuzes](Architectuur/README.md)
 
 ## Praktijkvoorbeeld · Network Citadel
 
@@ -19,7 +19,7 @@ Een bedieningsscherm (FUXA) stuurt een industriële controller (OpenPLC) aan die
 
 ## SIEM-koppeling vanuit OT: alleen wat nodig is
 
-Na de vaste adresreservering voor de Wazuh-SIEM heb ik in pfSense één gerichte OT→SIEM-regel ingesteld voor agentcommunicatie op TCP/1514. De HMI kon deze verbinding opzetten; drie aanvullende verbindingen naar beheer- en registratiepoorten mislukten en zijn in pfSense als **BLOCK** teruggevonden. Dit is een **gescopeerde P2-PASS**, geen bewijs dat de SIEM al events verwerkt. De HMI-agent is handmatig geregistreerd en offline geïnstalleerd (**P3/P4 scoped PASS**). Volgens het log van 1 december is de agent na het herstellen van een sleutelmismatch geauthenticeerd verbonden; de formele registratie van die stap staat nog op PENDING. De File Integrity Monitoring-test (P6) volgt. [P5-log](Projectlogboeken/2026-12-01-m04-ac05-p5-agentverbinding-en-gezondheid.md). [P3/P4-uitvoeringslog](Projectlogboeken/2026-11-27-m04-ac05-p3-p4-offline-agentinstallatie.md). [Lees de gesaneerde P2-testregistratie](Projectlogboeken/2026-11-27-m04-ac05-p2-ot-siem-firewallvalidatie.md).
+Na de vaste adresreservering voor de Wazuh-SIEM heb ik in pfSense één gerichte OT→SIEM-regel ingesteld voor agentcommunicatie op TCP/1514. De HMI kon deze verbinding opzetten; drie aanvullende verbindingen naar beheer- en registratiepoorten mislukten en zijn in pfSense als **BLOCK** teruggevonden. Dit is een **gescopeerde P2-PASS**, geen bewijs dat de SIEM al events verwerkt. De HMI-agent is handmatig geregistreerd en offline geïnstalleerd (**P3/P4 scoped PASS**). Volgens het log van 1 december is de agent na het herstellen van een sleutelmismatch geauthenticeerd verbonden; de gesaneerde selectie is op 8 december geïmporteerd. De formele P5-registratie, rebootproef en integrale AC05-acceptatie staan open. Voor de File Integrity Monitoring-test (P6) ontbreekt uitvoeringsbewijs. [P5-log](Projectlogboeken/2026-12-01-m04-ac05-p5-agentverbinding-en-gezondheid.md). [P3/P4-uitvoeringslog](Projectlogboeken/2026-11-27-m04-ac05-p3-p4-offline-agentinstallatie.md). [Lees de gesaneerde P2-testregistratie](Projectlogboeken/2026-11-27-m04-ac05-p2-ot-siem-firewallvalidatie.md).
 
 ## Identiteit en bedrijfscontinuïteit
 
@@ -29,7 +29,7 @@ Na de vaste adresreservering voor de Wazuh-SIEM heb ik in pfSense één gerichte
 
 ## Missies
 
-Elf missies bestrijken de onderliggende systemen, herstel, identiteit, netwerkbeveiliging, AI-samenwerking, defensieve validatie, cloud, de menselijke factor, processen, crisisbeheersing en de beoordeling van maatregelen. Elke technische missie heeft een Foundation V1.0 met acceptatiecriteria; alle staan op **PLANNED · NOT BASELINED**. Eerder werk behoudt zijn eigen, beperkte bewijsgrenzen. Stand: 3 december 2026.
+Elf missies bestrijken de onderliggende systemen, herstel, identiteit, netwerkbeveiliging, AI-samenwerking, defensieve validatie, cloud, de menselijke factor, processen, crisisbeheersing en de beoordeling van maatregelen. Elke technische missie heeft een Foundation V1.0 met acceptatiecriteria; alle staan op **PLANNED · NOT BASELINED**. Eerder werk behoudt zijn eigen, beperkte bewijsgrenzen. Stand: 9 december 2026.
 
 | Missie | Stand |
 |---|---|
@@ -39,13 +39,13 @@ Elf missies bestrijken de onderliggende systemen, herstel, identiteit, netwerkbe
 | [M04 · Network Citadel](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/45) | PLC/HMI-bediening en gerichte firewallblokkeringen zijn getest (scoped PASS). Voor de SIEM-koppeling zijn P1–P4 scoped PASS; de agentverbinding (P5) is volgens het log tot stand gebracht, de registratie staat nog open. FIM-detectie, herstel en integrale acceptatie volgen. |
 | [M05 · AI Cadence](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/88) | Gepland: lokale, read-only loganalyse met een klein model op beperkte hardware. Op 7–8 december is een aanvullende cloud-AI-bouwsteen ingericht; een eerste tekstgeneratieproef is positief getest binnen de beschreven scope. Herhaalbare prestatietests volgen. [Sessielog](Projectlogboeken/2026-12-08-m05-m07-ai-runtime.md) |
 | [M06 · Adversarial Ops](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/89) | Gepland: één geautoriseerde, omkeerbare test van detectie en eerste triage. |
-| [M07 · Cloud Surface](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/90) | Gepland: een kleine hybride cloud met vast budget. Een voorbeeldtopologie is uitgewerkt. Op 7–8 december is aanvullende cloudcompute met een versleutelde grafische beheerverbinding ingericht en positief getest. Toegangscontrole, kosten en opruimen staan nog open. [Sessielog](Projectlogboeken/2026-12-07-m05-m07-cloud-gpu.md) |
+| [M07 · Cloud Surface](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/90) | Gepland: een kleine hybride cloud met vast budget. Een voorbeeldtopologie is uitgewerkt. Op 7–8 december is aanvullende cloudcompute met een versleutelde grafische beheerverbinding ingericht en positief getest. Toegangscontrole, kosten en opruimen staan nog open. [Sessielog](Projectlogboeken/2026-12-08-m05-m07-ai-runtime.md) |
 | [M08 · Socially Awkward Engineering](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/91) | Gepland: een tabletop over misbruik van gezag, met fictieve rollen. |
 | [M09 · Process Flows](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/92) | Gepland: een uitdienstproces tot en met het intrekken van alle toegang. |
 | [M10 · When Shit Hits the Fan](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/93) | Gepland: één omkeerbare crisis als integratietest van detectie en herstel. |
 | [M11 · Compliance Sentinel](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/46) | Beoordeelt het bewijs van de andere missies. Vier frameworkpilots op M04 staan op review open; de eerste casus (M05-MINI-01) is IN PROGRESS. [Educatief dossier](Labs/M11-Compliance-Sentinel/Assessment-Labs/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/README.md). |
 
-[Mission Dashboard](Labs/README.md) · [Mastertestmatrix](Labs/MASTER-TEST-MATRIX.csv) (56 acceptatiecriteria, 40 geregistreerde tests) · [Roadmap](Projectlogboeken/ROADMAP.md)
+[Mission Dashboard](Labs/README.md) · [Mastertestmatrix](Labs/MASTER-TEST-MATRIX.csv) (56 acceptatiecriteria, waarvan 22 KO, en 52 technische testrecords) · [Roadmap](Projectlogboeken/ROADMAP.md)
 
 ## Technology Stack
 
@@ -59,9 +59,9 @@ Elf missies bestrijken de onderliggende systemen, herstel, identiteit, netwerkbe
 | Wazuh | SIEM en agent voor OT-telemetrie en File Integrity Monitoring | M04, M06 |
 | Windows Server 2025 en Windows 11 | Active Directory, DNS, GPO en domeinwerkplek | M03, M08, M09 |
 | GNS3 en Wireshark | Netwerksimulatie en packet captures | M04 |
-| Microsoft Azure (gepland) | Beperkte cloudomgeving en hybride integratie | M07, M02, M09 |
+| Microsoft Azure | Afzonderlijke FORGE-cloud-GPU-bouwsteen. Hybride integratie is gepland | M07, M02, M09 |
 | Restic en object storage (gepland) | Versleutelde, onafhankelijke back-ups | M02 |
-| Lokaal taalmodel (gepland) | Read-only loganalyse zonder netwerk- of schrijfrechten | M05 |
+| Lokaal taalmodel | In FORGE op loopback beproefd. De lokale Foundation-proef voor read-only loganalyse blijft gepland | M05 |
 
 ## Competenties met bewijs
 
