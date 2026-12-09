@@ -1,6 +1,6 @@
 # M05 — AI Cadence | Bounded AI Collaboration & Local Log Analysis
 
-**Mission ID:** M05 · **Mission issue:** [#88](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/88) · **Foundation V1.0:** PLANNED · NOT BASELINED · **Peildatum:** 3 december 2026
+**Mission ID:** M05 · **Mission issue:** [#88](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/88) · **Foundation V1.0:** PLANNED · NOT BASELINED · **Peildatum:** 9 december 2026
 **Publicatievorm:** gesaneerde afgeleide van de canonieke privébron; geen adressen, credentials of interne tooling.
 
 ## Doel
@@ -37,7 +37,7 @@ Alle criteria staan ook als AC-rij in de [mastertestmatrix](../MASTER-TEST-MATRI
 
 ## Voortgang 7–8 december 2026 · cloud-GPU-bouwsteen (cross-mission M07)
 
-Een aanvullende cloud-GPU-bouwsteen is ingericht. Een lokale taalmodelruntime is geïnstalleerd; twee tekstgeneratieproeven en een latere controle op volledige GPU-residentie zijn **TESTED (scoped PASS gerapporteerd)**. Dit is geen gecontroleerde benchmark en geen bewijs van agent- of tooltoegang. De bouwsteen vervangt M05-AC00 (lokale capaciteitsmeting) niet. Foundation V1.0 blijft **PLANNED · NOT BASELINED**; de tabellen hierboven geven de stand per peildatum 3 december 2026. Volgend werkpakket: containerplatform met grafische AI-interface, daarna gecontroleerde tooltoegang.
+Een aanvullende cloud-GPU-bouwsteen is ingericht. Een lokale taalmodelruntime is geïnstalleerd; twee tekstgeneratieproeven en een latere controle op volledige GPU-residentie zijn **TESTED (scoped PASS gerapporteerd)**. Dit is geen gecontroleerde benchmark en geen bewijs van agent- of tooltoegang. De bouwsteen vervangt M05-AC00 (lokale capaciteitsmeting) niet. Foundation V1.0 blijft **PLANNED · NOT BASELINED**; de criteria hierboven hebben nog geen geregistreerde test. De proeven staan als M05-FORGE-01–04 in de [mastertestmatrix](../MASTER-TEST-MATRIX.csv); de cloudzijde als M07-FORGE-01–04, zonder dubbele telling. Architectuur: [diagram A4](../../Architectuur/diagrammen/HT-ARCHITECTUUR-A4-FORGE-CLOUD-AI-PUBLIC-2026-12-09.svg). Volgend werkpakket: containerplatform met grafische AI-interface, daarna gecontroleerde tooltoegang.
 
 ## Bewijs en projectlogs
 

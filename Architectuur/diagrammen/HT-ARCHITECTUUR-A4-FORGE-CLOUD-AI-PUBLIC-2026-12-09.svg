@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1382" viewBox="0 0 1000 1382" role="img" aria-labelledby="t d">
+<title id="t">Hybrid-Theory — diagram A A4: FORGE cloud- en AI-runtime (stand 9 december 2026)</title>
+<desc id="d">Huidige architectuur, A4: FORGE cloud- en AI-runtime. Architectuurillustratie op basis van gedateerde logs en registers; geen live-meting en geen zelfstandig testbewijs.</desc>
+<defs><marker id="m-arrow-3fb950" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3fb950"/></marker><marker id="m-x-f85149" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="11" markerHeight="11" orient="0"><path d="M2 2L10 10M10 2L2 10" stroke="#f85149" stroke-width="2.4" stroke-linecap="round" fill="none"/></marker><marker id="m-arrow-d29922" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d29922"/></marker><marker id="m-arrow-8b949e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8b949e"/></marker></defs>
+<rect x="0" y="0" width="1000" height="1382" fill="#0d1117"/>
+<text x="24" y="44" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#e6edf3">Hybrid-Theory  |  Diagram A4 — FORGE cloud- en AI-runtime</text>
+<text x="24" y="70" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#9da7b4">Stand 9 december 2026 · synthetische adressen (10.84.0.0/16) en officiële aliassen · illustratie, geen testbewijs</text>
+<rect x="24" y="84" width="86.7448" height="22" rx="11" fill="#0d1117" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="67.3724" y="99.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#39c5cf">M05 × M07</text>
+<rect x="120.745" y="84" width="266.733" height="22" rx="11" fill="#0d1117" stroke="#8b949e" stroke-width="1.2"/>
+<text x="254.111" y="99.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#8b949e">Foundation PLANNED · NOT BASELINED</text>
+<rect x="397.478" y="84" width="151.744" height="22" rx="11" fill="#0d1117" stroke="#f85149" stroke-width="1.2"/>
+<text x="473.35" y="99.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#f85149">geen IT/OT-koppeling</text>
+<text x="976" y="100" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" text-anchor="end" fill="#9da7b4">Deel 4 van 4</text>
+<path d="M20 120 L980 120" stroke="#30363d" stroke-width="1.5" fill="none"/>
+<rect x="20" y="140" width="960" height="52" rx="8" fill="#1a1416" stroke="#f85149" stroke-width="1"/>
+<text x="36" y="162" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#f85149">Afzonderlijke cloudomgeving: geen VPN, peering, Azure Arc of IT/OT-koppeling aangetoond.</text>
+<text x="36" y="181" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">FORGE heeft geen netwerkpad naar WAN-SIM, MGMT, LAB of OT. Het HT-C-010-Azure-ontwerp (twee subscriptions) blijft PLANNED in diagram B.</text>
+<rect x="20" y="250" width="230.4" height="127" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="33" y="274" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Beheerbron (eigenaar)</text>
+<text x="33" y="291" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">labhost via thuisnetwerk en internet</text>
+<text x="33" y="308" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">SSH-sleutel (Ed25519);</text>
+<text x="33" y="325" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">wachtwoordlogin uit</text>
+<text x="33" y="342" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">RDP alleen door de SSH-tunnel</text>
+<text x="33" y="359" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">geen labzone als bron</text>
+<rect x="370.4" y="210" width="609.6" height="908" rx="12" fill="#0b1416" stroke="#39c5cf" stroke-width="1.4" stroke-dasharray="7 5"/>
+<text x="386.4" y="236" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#39c5cf">Microsoft Azure · FORGE (M05 × M07)</text>
+<text x="386.4" y="255" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">eigen subscription · resourcegroep, regio en accountgegevens niet gepubliceerd</text>
+<rect x="386.4" y="270" width="577.6" height="93" rx="8" fill="#0d1117" stroke="#d29922" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="399.4" y="294" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Netwerkbeveiligingsgroep</text>
+<text x="399.4" y="311" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#e6edf3" xml:space="preserve"><tspan fill="#9da7b4">inbound </tspan><tspan fill="#e6edf3">SSH alleen vanaf één vertrouwde bron</tspan></text>
+<text x="399.4" y="328" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">geen publieke app-poorten; overige inbound standaard geweigerd</text>
+<text x="399.4" y="345" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">effectieve regels en negatieve publieke proef PENDING</text>
+<path d="M250.4 313.5 L384.4 316.5" stroke="#3fb950" stroke-width="2.4" fill="none" marker-end="url(#m-arrow-3fb950)"/>
+<text x="258.4" y="335.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#3fb950">SSH TCP/22</text>
+<text x="258.4" y="351.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#3fb950">TESTED 7 dec.</text>
+<rect x="386.4" y="377" width="577.6" height="618" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+<text x="400.4" y="401" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Virtueel netwerk en subnet</text>
+<text x="400.4" y="419" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">adresbereik niet getoond: SNA-mapping voor FORGE open (SSOT-discrepantie, ownerbesluit vereist)</text>
+<rect x="400.4" y="431" width="549.6" height="552" rx="10" fill="#0f141b" stroke="#39c5cf" stroke-width="1.3"/>
+<text x="414.4" y="457" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">GPU-VM · NVIDIA T4</text>
+<text x="414.4" y="476" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">GPU met 16 GB geheugen · Ubuntu 24.04 LTS · Secure Boot</text>
+<rect x="410.4" y="489" width="529.6" height="46" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="418.4" y="508" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#e6edf3">OpenSSH · TCP/22</text>
+<text x="418.4" y="526" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">sleutelauthenticatie; positieve login</text>
+<rect x="790" y="494" width="68.1736" height="22" rx="11" fill="#0d1117" stroke="#3fb950" stroke-width="1.2"/>
+<text x="824.087" y="509.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="middle" fill="#3fb950">TESTED</text>
+<text x="930" y="509" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" text-anchor="end" fill="#9da7b4">7 dec.</text>
+<rect x="410.4" y="541" width="529.6" height="46" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="418.4" y="560" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#e6edf3">GPU-detectie en driver</text>
+<text x="418.4" y="578" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">PCI-detectie; NVIDIA-serverdriver 580 en nvidia-smi</text>
+<rect x="790" y="546" width="68.1736" height="22" rx="11" fill="#0d1117" stroke="#3fb950" stroke-width="1.2"/>
+<text x="824.087" y="561.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="middle" fill="#3fb950">TESTED</text>
+<text x="930" y="561" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" text-anchor="end" fill="#9da7b4">7–8 dec.</text>
+<rect x="410.4" y="593" width="529.6" height="46" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="418.4" y="612" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#e6edf3">XFCE + XRDP</text>
+<text x="418.4" y="630" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">listener alleen op loopback · via SSH-tunnel; desktoplogin</text>
+<rect x="790" y="598" width="68.1736" height="22" rx="11" fill="#0d1117" stroke="#3fb950" stroke-width="1.2"/>
+<text x="824.087" y="613.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="middle" fill="#3fb950">TESTED</text>
+<text x="930" y="613" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" text-anchor="end" fill="#9da7b4">8 dec.</text>
+<rect x="410.4" y="645" width="529.6" height="46" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="418.4" y="664" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#e6edf3">Firefox (grafisch)</text>
+<text x="418.4" y="682" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">start in de XRDP-sessie; externe browseproef open</text>
+<rect x="790" y="650" width="68.1736" height="22" rx="11" fill="#0d1117" stroke="#3fb950" stroke-width="1.2"/>
+<text x="824.087" y="665.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="middle" fill="#3fb950">TESTED</text>
+<text x="930" y="665" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" text-anchor="end" fill="#9da7b4">8 dec.</text>
+<rect x="410.4" y="697" width="529.6" height="46" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="418.4" y="716" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#e6edf3">Ollama-runtime</text>
+<text x="418.4" y="734" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">lokale API alleen op loopback · één model en één verzoek tegelijk</text>
+<rect x="790" y="702" width="68.1736" height="22" rx="11" fill="#0d1117" stroke="#58a6ff" stroke-width="1.2"/>
+<text x="824.087" y="717.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="middle" fill="#58a6ff">ACTIVE</text>
+<text x="930" y="717" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" text-anchor="end" fill="#9da7b4">8 dec.</text>
+<rect x="410.4" y="749" width="529.6" height="46" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="418.4" y="768" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#e6edf3">Lokaal taalmodel · inferentie</text>
+<text x="418.4" y="786" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">twee tekstgeneratieproeven; geen gecontroleerde benchmark</text>
+<rect x="790" y="754" width="68.1736" height="22" rx="11" fill="#0d1117" stroke="#3fb950" stroke-width="1.2"/>
+<text x="824.087" y="769.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="middle" fill="#3fb950">TESTED</text>
+<text x="930" y="769" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" text-anchor="end" fill="#9da7b4">8 dec.</text>
+<rect x="410.4" y="801" width="529.6" height="46" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="418.4" y="820" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#e6edf3">GPU-residentie</text>
+<text x="418.4" y="838" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">model volledig in GPU-geheugen, met reserve</text>
+<rect x="790" y="806" width="68.1736" height="22" rx="11" fill="#0d1117" stroke="#3fb950" stroke-width="1.2"/>
+<text x="824.087" y="821.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="middle" fill="#3fb950">TESTED</text>
+<text x="930" y="821" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" text-anchor="end" fill="#9da7b4">8 dec.</text>
+<text x="414.4" y="865" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#d29922">GPU-residentie en Firefox: aanvulling na de eerste proeven; screenshots niet in de repository,</text>
+<text x="414.4" y="881" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#d29922">geen belastingstest.</text>
+<rect x="410.4" y="895" width="529.6" height="76" rx="8" fill="#0d1117" stroke="#8b949e" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="423.4" y="919" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Gepland · niet geïnstalleerd</text>
+<text x="423.4" y="936" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">Docker Engine · Open WebUI op de bestaande runtime · SFTP · VS Code · gecontroleerde</text>
+<text x="423.4" y="953" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">agent- en tooltoegang</text>
+<rect x="386.4" y="1009" width="577.6" height="93" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="399.4" y="1033" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Lifecycle en kosten</text>
+<text x="399.4" y="1050" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">Automatische uitschakeling CONFIGURED · deallocated vóór handmatige start OBSERVED (8</text>
+<text x="399.4" y="1067" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">dec.)</text>
+<text x="399.4" y="1084" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">Actuele eindstand, kosten/budget (M07-AC01), teardown, back-up PENDING</text>
+<rect x="20" y="395" width="230.4" height="195" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="33" y="419" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Missiekader</text>
+<text x="33" y="436" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">Cross-mission bouwsteen M05 ×</text>
+<text x="33" y="453" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">M07; één uitvoering, geen dubbele</text>
+<text x="33" y="470" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">AC-telling.</text>
+<text x="33" y="487" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">Vervangt geen Foundation-criteria</text>
+<text x="33" y="504" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">(M05-AC00, M07-AC01–06).</text>
+<text x="33" y="521" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">Foundation V1.0 PLANNED · NOT</text>
+<text x="33" y="538" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">BASELINED.</text>
+<text x="33" y="555" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#79c0ff">Registratie: M05-FORGE-01–04 en</text>
+<text x="33" y="572" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#79c0ff">M07-FORGE-01–04.</text>
+<rect x="20" y="602" width="230.4" height="144" rx="8" fill="#0d1117" stroke="#d29922" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="33" y="626" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Open (PENDING)</text>
+<text x="33" y="643" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">effectieve NSG en negatieve</text>
+<text x="33" y="660" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">toegangsproef</text>
+<text x="33" y="677" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">MFA, RBAC en identity</text>
+<text x="33" y="694" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">storage, certificaat,</text>
+<text x="33" y="711" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">SSH-wachtwoordbeleid</text>
+<text x="33" y="728" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">herhaalbare benchmark</text>
+<rect x="20" y="1132" width="960" height="188" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+<text x="38" y="1160" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Legenda</text>
+<rect x="38" y="1176" width="72.3712" height="22" rx="11" fill="#0d1117" stroke="#58a6ff" stroke-width="1.2"/>
+<text x="74.1856" y="1191.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#58a6ff">ACTIVE</text>
+<text x="142" y="1191" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">ingericht en in gebruik volgens gedateerd log</text>
+<text x="142" y="1206" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">(IMPLEMENTED / CONFIGURED); geen testclaim</text>
+<rect x="500" y="1176" width="72.3712" height="22" rx="11" fill="#0d1117" stroke="#3fb950" stroke-width="1.2"/>
+<text x="536.186" y="1191.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#3fb950">TESTED</text>
+<text x="604" y="1191" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">getest binnen de genoemde scope; TESTED / scoped PASS</text>
+<text x="604" y="1206" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">gerapporteerd</text>
+<rect x="38" y="1212" width="80.7664" height="22" rx="11" fill="#0d1117" stroke="#d29922" stroke-width="1.2"/>
+<text x="78.3832" y="1227.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#d29922">PENDING</text>
+<text x="142" y="1227" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">uitvoering, besluit, registratie of review nog open</text>
+<rect x="500" y="1212" width="80.7664" height="22" rx="11" fill="#0d1117" stroke="#8b949e" stroke-width="1.2"/>
+<text x="540.383" y="1227.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#8b949e">PLANNED</text>
+<text x="604" y="1227" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">ontwerp of vervolgstap, niet gebouwd of geïnstalleerd</text>
+<rect x="38" y="1248" width="80.7664" height="22" rx="11" fill="#0d1117" stroke="#f85149" stroke-width="1.2"/>
+<text x="78.3832" y="1263.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#f85149">BLOCKED</text>
+<text x="142" y="1263" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">geblokkeerd in een gerichte negatieve deeltest (BLOCK</text>
+<text x="142" y="1278" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">gelogd)</text>
+<rect x="500" y="1248" width="89.1616" height="22" rx="11" fill="#0d1117" stroke="#c9d1d9" stroke-width="1.2"/>
+<text x="544.581" y="1263.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#c9d1d9">OBSERVED</text>
+<text x="604" y="1263" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">waargenomen configuratie of toestand; geen test van</text>
+<text x="604" y="1278" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">handhaving</text>
+<path d="M38 1290 L82 1290" stroke="#3fb950" stroke-width="2.2" fill="none" marker-end="url(#m-arrow-3fb950)"/>
+<text x="92" y="1294" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">aangetoond</text>
+<path d="M222.8 1290 L266.8 1290" stroke="#f85149" stroke-width="2.2" fill="none" marker-end="url(#m-x-f85149)"/>
+<text x="276.8" y="1294" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">geblokkeerd (deeltest)</text>
+<path d="M407.6 1290 L451.6 1290" stroke="#d29922" stroke-width="2.2" fill="none" stroke-dasharray="6 4" marker-end="url(#m-arrow-d29922)"/>
+<text x="461.6" y="1294" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">verificatie open</text>
+<path d="M592.4 1290 L636.4 1290" stroke="#6e7681" stroke-width="2.2" fill="none" stroke-dasharray="3 4"/>
+<text x="646.4" y="1294" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">geen route / los</text>
+<path d="M777.2 1290 L821.2 1290" stroke="#8b949e" stroke-width="2.2" fill="none" stroke-dasharray="6 4" marker-end="url(#m-arrow-8b949e)"/>
+<text x="831.2" y="1294" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">gepland</text>
+<text x="24" y="1338" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#9da7b4">Bronnen: gesaneerde sessielogs, M04-bewijsfasen en de mastertestmatrix (stand 9 december 2026). Synthetische adressen zijn geen werkelijke labwaarden; de vertaling</text>
+<text x="24" y="1354" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#9da7b4">blijft privé. Architectuurillustratie, geen testbewijs en geen live-meting.</text>
+</svg>

@@ -1,0 +1,260 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="2418" viewBox="0 0 1000 2418" role="img" aria-labelledby="t d">
+<title id="t">Hybrid-Theory — diagram A A1: topologie en zones (stand 9 december 2026)</title>
+<desc id="d">Huidige architectuur, A1: topologie en zones. Architectuurillustratie op basis van gedateerde logs en registers; geen live-meting en geen zelfstandig testbewijs.</desc>
+<defs><marker id="m-arrow-3fb950" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3fb950"/></marker><marker id="m-x-f85149" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="11" markerHeight="11" orient="0"><path d="M2 2L10 10M10 2L2 10" stroke="#f85149" stroke-width="2.4" stroke-linecap="round" fill="none"/></marker><marker id="m-arrow-d29922" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d29922"/></marker><marker id="m-arrow-8b949e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8b949e"/></marker></defs>
+<rect x="0" y="0" width="1000" height="2418" fill="#0d1117"/>
+<text x="24" y="44" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#e6edf3">Hybrid-Theory  |  Diagram A1 — Topologie en zones</text>
+<text x="24" y="70" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#9da7b4">Stand 9 december 2026 · synthetische adressen (10.84.0.0/16) en officiële aliassen · illustratie, geen testbewijs</text>
+<rect x="24" y="84" width="179.092" height="22" rx="11" fill="#0d1117" stroke="#d29922" stroke-width="1.2"/>
+<text x="113.546" y="99.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#d29922">M04-CORE IN PROGRESS</text>
+<rect x="213.092" y="84" width="158.104" height="22" rx="11" fill="#0d1117" stroke="#d29922" stroke-width="1.2"/>
+<text x="292.144" y="99.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#d29922">AC04 / AC07 PENDING</text>
+<text x="976" y="100" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" text-anchor="end" fill="#9da7b4">Deel 1 van 4 · vervolg: A2, A3, A4</text>
+<path d="M20 120 L980 120" stroke="#30363d" stroke-width="1.5" fill="none"/>
+<rect x="20" y="140" width="960" height="295" rx="10" fill="#0b0f14" stroke="#8b949e" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="38" y="166" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#e6edf3">Fysiek thuisnetwerk · buiten labscope</text>
+<text x="38" y="185" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">Geen onderdeel van het lab en niet door pfSense beschermd. Ook het beheerpad naar de cloud (FORGE) loopt via dit netwerk.</text>
+<rect x="780" y="152" width="182" height="34" rx="8" fill="#161b22" stroke="#8b949e" stroke-width="1"/>
+<text x="871" y="174" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#e6edf3">Internet</text>
+<rect x="38" y="202" width="310.08" height="93" rx="8" fill="#0d1117" stroke="#d29922" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="51" y="226" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Thuisrouter</text>
+<text x="51" y="243" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">fysieke uplink van de labhost</text>
+<text x="51" y="260" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#e6edf3" xml:space="preserve"><tspan fill="#9da7b4">IP  </tspan><tspan fill="#79c0ff" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace">HOME_ROUTER_IP</tspan><tspan fill="#d29922"> · PENDING_CAPTURE</tspan></text>
+<text x="51" y="277" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">identiteit niet bevestigd (SSOT-M04-002)</text>
+<path d="M871 186 L871 196" stroke="#8b949e" stroke-width="1.5" fill="none"/>
+<path d="M193.04 202 L193.04 194" stroke="#8b949e" stroke-width="1.5" fill="none"/>
+<path d="M193.04000000000002 194 L871 194" stroke="#8b949e" stroke-width="1.5" fill="none"/>
+<rect x="360.08" y="202" width="601.92" height="93" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="373.08" y="226" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Fysieke labhost · Windows 11 + VMware Workstation Pro</text>
+<text x="373.08" y="243" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#e6edf3" xml:space="preserve"><tspan fill="#9da7b4">IP  </tspan><tspan fill="#79c0ff" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace">LENOVO_HOST_IP</tspan><tspan fill="#d29922"> · PENDING_CAPTURE</tspan></text>
+<text x="373.08" y="260" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">Niet afleiden uit VMnet-adapters. Directe route labhost → PLC01 kiest de wifi-uplink (OBSERVED 4</text>
+<text x="373.08" y="277" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">dec.); geen permanente labhost → OT-route.</text>
+<path d="M348.08 232 L360.08 232" stroke="#8b949e" stroke-width="1.5" fill="none" stroke-dasharray="4 3"/>
+<rect x="38" y="309" width="300" height="110" rx="8" fill="#0d1117" stroke="#d29922" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="51" y="333" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Wifi-adapter (fysiek)</text>
+<text x="51" y="350" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">naar thuisnetwerk · default-route</text>
+<text x="51" y="367" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">OBSERVED 4 dec.; adreswaarden niet in de</text>
+<text x="51" y="384" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">SSOT, niet getoond</text>
+<rect x="350" y="309" width="300" height="110" rx="8" fill="#0d1117" stroke="#58a6ff" stroke-width="1.3"/>
+<text x="363" y="333" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">VMnet1 · host-only (beheerbron)</text>
+<text x="363" y="350" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">10.84.30.0/24</text>
+<text x="363" y="367" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#e6edf3" xml:space="preserve"><tspan fill="#9da7b4">IP  </tspan><tspan fill="#79c0ff" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace">10.84.30.1</tspan><tspan fill="#9da7b4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace"> (MGMT_CLIENT_IP)</tspan></text>
+<text x="363" y="384" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">enige bron van de LAN-forwards; bronbinding</text>
+<text x="363" y="401" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">PENDING (SSOT-M04-003)</text>
+<rect x="662" y="309" width="300" height="110" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="675" y="333" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">VMnet8 · VMware NAT (hostzijde)</text>
+<text x="675" y="350" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">10.84.20.0/24</text>
+<text x="675" y="367" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">NAT naar thuisnetwerk voor pfSense WAN;</text>
+<text x="675" y="384" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">NAT is geen isolatiegarantie</text>
+<rect x="20" y="449" width="960" height="351" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+<text x="38" y="477" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#e6edf3">pfSense CE 2.9.0 · centrale firewall</text>
+<text x="962" y="477" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" text-anchor="end" fill="#e6edf3" xml:space="preserve"><tspan fill="#79c0ff" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace">PFSENSE_HOSTNAME</tspan></text>
+<text x="38" y="496" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">default deny tussen zones · vier interfaces · geen WAN-pass-regels of WAN-forwards</text>
+<rect x="38" y="509" width="222" height="118" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<rect x="38" y="509" width="222" height="4" rx="2" fill="#8b949e"/>
+<text x="50" y="535" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">WAN · em1</text>
+<text x="50" y="553" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#9da7b4">VMnet8 (VMware NAT) · DHCP</text>
+<text x="50" y="573" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#e6edf3" xml:space="preserve"><tspan fill="#79c0ff" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace">10.84.20.141</tspan><tspan fill="#9da7b4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace"> (PFSENSE_WAN_IP)</tspan></text>
+<rect x="50" y="581" width="68.1736" height="22" rx="11" fill="#0d1117" stroke="#58a6ff" stroke-width="1.2"/>
+<text x="84.0868" y="596.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="middle" fill="#58a6ff">ACTIVE</text>
+<text x="50" y="619" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#9da7b4">F24: scoped PASS (21 nov.)</text>
+<rect x="272" y="509" width="222" height="118" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<rect x="272" y="509" width="222" height="4" rx="2" fill="#58a6ff"/>
+<text x="284" y="535" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">LAN / MGMT · em0</text>
+<text x="284" y="553" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#9da7b4">VMnet1 host-only · webGUI</text>
+<text x="284" y="573" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#e6edf3" xml:space="preserve"><tspan fill="#79c0ff" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace">10.84.30.5</tspan><tspan fill="#9da7b4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace"> (PFSENSE_MGMT_IP)</tspan></text>
+<rect x="284" y="581" width="68.1736" height="22" rx="11" fill="#0d1117" stroke="#58a6ff" stroke-width="1.2"/>
+<text x="318.087" y="596.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="middle" fill="#58a6ff">ACTIVE</text>
+<text x="284" y="619" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#9da7b4">4 bronbeperkte LAN-forwards</text>
+<rect x="506" y="509" width="222" height="118" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<rect x="506" y="509" width="222" height="4" rx="2" fill="#3fb950"/>
+<text x="518" y="535" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">LAB · em2</text>
+<text x="518" y="553" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#9da7b4">geïsoleerd LAN Segment</text>
+<text x="518" y="573" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#e6edf3" xml:space="preserve"><tspan fill="#79c0ff" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace">10.84.40.1</tspan><tspan fill="#9da7b4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace"> (PFSENSE_LAB_GW_IP)</tspan></text>
+<rect x="518" y="581" width="68.1736" height="22" rx="11" fill="#0d1117" stroke="#58a6ff" stroke-width="1.2"/>
+<text x="552.087" y="596.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="middle" fill="#58a6ff">ACTIVE</text>
+<text x="518" y="619" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#9da7b4">Kea DHCPv4 · Wazuh-reservering</text>
+<rect x="740" y="509" width="222" height="118" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<rect x="740" y="509" width="222" height="4" rx="2" fill="#d29922"/>
+<text x="752" y="535" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">OT · em3</text>
+<text x="752" y="553" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#9da7b4">eigen geïsoleerd LAN Segment</text>
+<text x="752" y="573" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#e6edf3" xml:space="preserve"><tspan fill="#79c0ff" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace">10.84.70.1/24</tspan><tspan fill="#9da7b4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace"> (PFSENSE_OT_IP)</tspan></text>
+<rect x="752" y="581" width="68.1736" height="22" rx="11" fill="#0d1117" stroke="#58a6ff" stroke-width="1.2"/>
+<text x="786.087" y="596.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="middle" fill="#58a6ff">ACTIVE</text>
+<text x="752" y="619" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#9da7b4">NTP-bron OT · geen upstream-GW</text>
+<rect x="38" y="639" width="924" height="59" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="51" y="663" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Diensten</text>
+<text x="51" y="680" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">Kea DHCPv4 (LAB) · NTP-server op de OT-interface (bron voor FUXA01, 5 dec.) · DNS Resolver actief; PLC01 bewust zonder resolver (ownerbesluit 5 dec.)</text>
+<rect x="38" y="708" width="924" height="76" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="51" y="732" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">LAN-portforwards · alleen vanaf MGMT_CLIENT_IP</text>
+<text x="51" y="749" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">:8080 → PLC01 OpenPLC-web · :1881 → FUXA01 FUXA-web · :8443 → Wazuh-dashboard :443 · :2222 → FUXA01 SSH :22 (tijdelijk, tot de M04-eindevaluatie)</text>
+<text x="51" y="766" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">Geen forwards voor TCP/502, 22 of 44818 naar PLC01; geen vrije toegang tot OT.</text>
+<rect x="20" y="814" width="960" height="273" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/><rect x="20" y="814" width="4" height="273" rx="2" fill="#8b949e"/>
+<text x="38" y="841" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#e6edf3">WAN-SIM en updates</text>
+<text x="230.885" y="841" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#9da7b4">VMware NAT · 10.84.20.0/24 · pfSense WAN</text>
+<rect x="893.629" y="824" width="72.3712" height="22" rx="11" fill="#0d1117" stroke="#58a6ff" stroke-width="1.2"/>
+<text x="929.814" y="839.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#58a6ff">ACTIVE</text>
+<rect x="38" y="858" width="456" height="93" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="51" y="882" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">VMware NAT · DNS-peer</text>
+<text x="51" y="899" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">DNS-dienst van het NAT-netwerk</text>
+<text x="51" y="916" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#e6edf3" xml:space="preserve"><tspan fill="#9da7b4">IP  </tspan><tspan fill="#79c0ff" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace">10.84.20.3</tspan><tspan fill="#9da7b4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace"> (NET_02_DNS_IP)</tspan></text>
+<text x="51" y="933" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">CAPTURED 30 okt.</text>
+<rect x="506" y="858" width="456" height="93" rx="8" fill="#0d1117" stroke="#d29922" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="519" y="882" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">VMware NAT · peer 2</text>
+<text x="519" y="899" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">functie onbekend</text>
+<text x="519" y="916" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#e6edf3" xml:space="preserve"><tspan fill="#9da7b4">IP  </tspan><tspan fill="#79c0ff" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace">10.84.20.250</tspan><tspan fill="#9da7b4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace"> (NET_02_PEER_02_IP)</tspan></text>
+<text x="519" y="933" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">geen bewezen gateway</text>
+<rect x="38" y="963" width="456" height="110" rx="8" fill="#0d1117" stroke="#d29922" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="51" y="987" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Ubuntu-beheer-VM · WAN-SIM-NIC</text>
+<text x="51" y="1004" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">tijdelijke F24-bron (21 nov.)</text>
+<text x="51" y="1021" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#e6edf3" xml:space="preserve"><tspan fill="#9da7b4">IP  </tspan><tspan fill="#79c0ff" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace">10.84.20.140/24</tspan><tspan fill="#9da7b4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace"> (NET_02_IP)</tspan></text>
+<text x="51" y="1038" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">4 dec.: adapter NAT, verbinden bij opstarten uit (OBSERVED); eindstand</text>
+<text x="51" y="1055" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">open</text>
+<rect x="506" y="963" width="456" height="110" rx="8" fill="#0d1117" stroke="#d29922" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="519" y="987" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">GNS3-VM · NAT-adapter</text>
+<text x="519" y="1004" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">tweede adapter van de VM</text>
+<text x="519" y="1021" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#e6edf3" xml:space="preserve"><tspan fill="#9da7b4">IP  </tspan><tspan fill="#9da7b4">geen alias geregistreerd</tspan></text>
+<text x="519" y="1038" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">actuele status NOT VERIFIED</text>
+<rect x="20" y="1101" width="960" height="273" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/><rect x="20" y="1101" width="4" height="273" rx="2" fill="#58a6ff"/>
+<text x="38" y="1128" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#e6edf3">MGMT</text>
+<text x="100.781" y="1128" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#9da7b4">VMware host-only · 10.84.30.0/24 · pfSense LAN</text>
+<rect x="766.302" y="1111" width="199.698" height="22" rx="11" fill="#0d1117" stroke="#3fb950" stroke-width="1.2"/>
+<text x="866.151" y="1126.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#3fb950">beheer via forwards TESTED</text>
+<rect x="38" y="1145" width="456" height="110" rx="8" fill="#0d1117" stroke="#d29922" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="51" y="1169" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Beheerbron</text>
+<text x="51" y="1186" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">host-only adapter van de labhost</text>
+<text x="51" y="1203" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#e6edf3" xml:space="preserve"><tspan fill="#9da7b4">IP  </tspan><tspan fill="#79c0ff" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace">10.84.30.1</tspan><tspan fill="#9da7b4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace"> (MGMT_CLIENT_IP)</tspan></text>
+<text x="51" y="1220" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">enige toegestane bron van de vier LAN-forwards; identiteit/bronbinding</text>
+<text x="51" y="1237" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">PENDING</text>
+<rect x="506" y="1145" width="456" height="110" rx="8" fill="#0d1117" stroke="#58a6ff" stroke-width="1.3"/>
+<text x="519" y="1169" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Ubuntu-beheer-VM · beheer-NIC</text>
+<text x="519" y="1186" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">testbron F13–F15 (21 nov.)</text>
+<text x="519" y="1203" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#e6edf3" xml:space="preserve"><tspan fill="#9da7b4">IP  </tspan><tspan fill="#79c0ff" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace">10.84.30.16/24</tspan><tspan fill="#9da7b4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace"> (MGMT_NET_IP)</tspan></text>
+<text x="519" y="1220" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">4 dec.: host-only adapter aan (OBSERVED); identiteitsreview open</text>
+<rect x="38" y="1267" width="456" height="93" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="51" y="1291" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">GNS3-VM · beheer</text>
+<text x="51" y="1308" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">console- en beheeradapter</text>
+<text x="51" y="1325" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#e6edf3" xml:space="preserve"><tspan fill="#9da7b4">IP  </tspan><tspan fill="#79c0ff" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace">10.84.30.141</tspan><tspan fill="#9da7b4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace"> (GNS3_MGMT_IP)</tspan></text>
+<text x="51" y="1342" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">CAPTURED 30 okt.</text>
+<rect x="506" y="1267" width="456" height="93" rx="8" fill="#0d1117" stroke="#3fb950" stroke-width="1.3"/>
+<text x="519" y="1291" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Beheer naar LAB en OT</text>
+<text x="519" y="1308" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#3fb950">Alleen via de bronbeperkte LAN-forwards op pfSense; geen labhost →</text>
+<text x="519" y="1325" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#3fb950">OT-route. Directe probes naar PLC01 geblokkeerd (F13–F15, 21 nov.).</text>
+<text x="519" y="1342" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#3fb950">Details: beheermatrix.</text>
+<rect x="20" y="1388" width="960" height="290" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/><rect x="20" y="1388" width="4" height="290" rx="2" fill="#3fb950"/>
+<text x="38" y="1415" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#e6edf3">LAB</text>
+<text x="81.6796" y="1415" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#9da7b4">geïsoleerd LAN Segment · 10.84.40.0/24 · Kea DHCP</text>
+<rect x="771.135" y="1398" width="194.865" height="22" rx="11" fill="#0d1117" stroke="#d29922" stroke-width="1.2"/>
+<text x="868.568" y="1413.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#d29922">segmentatie AC04 PENDING</text>
+<rect x="38" y="1432" width="456" height="110" rx="8" fill="#0d1117" stroke="#d29922" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="51" y="1456" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Windows Server 2025 · DC01</text>
+<text x="51" y="1473" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">AD DS / DNS</text>
+<text x="51" y="1490" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#e6edf3" xml:space="preserve"><tspan fill="#9da7b4">IP  </tspan><tspan fill="#79c0ff" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace">10.84.40.14/24</tspan><tspan fill="#9da7b4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace"> (DC01_LAB_IP)</tspan></text>
+<text x="51" y="1507" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">AD/DNS TESTED (1 nov.) · adres TWIJFEL (zelfde waarde als</text>
+<text x="51" y="1524" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">LAB_NET_IP)</text>
+<rect x="506" y="1432" width="456" height="110" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="519" y="1456" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Windows 11 · CLIENT01</text>
+<text x="519" y="1473" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">domeinclient · Kea-lease</text>
+<text x="519" y="1490" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#e6edf3" xml:space="preserve"><tspan fill="#9da7b4">IP  </tspan><tspan fill="#79c0ff" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace">10.84.40.120</tspan><tspan fill="#9da7b4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace"> (CLIENT01_DHCP_IP)</tspan></text>
+<text x="519" y="1507" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">LAB-bron F09–F12 (20 nov.); leasebinding open</text>
+<rect x="38" y="1554" width="456" height="110" rx="8" fill="#0d1117" stroke="#d29922" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="51" y="1578" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Ubuntu-beheer-VM · LAB-NIC</text>
+<text x="51" y="1595" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">LAN Segment-adapter</text>
+<text x="51" y="1612" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#e6edf3" xml:space="preserve"><tspan fill="#9da7b4">IP  </tspan><tspan fill="#79c0ff" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace">10.84.40.14/24</tspan><tspan fill="#9da7b4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace"> (LAB_NET_IP)</tspan></text>
+<text x="51" y="1629" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">4 dec.: adapter verbonden bij opstarten (OBSERVED); adres TWIJFEL</text>
+<rect x="506" y="1554" width="456" height="110" rx="8" fill="#0d1117" stroke="#3fb950" stroke-width="1.3"/>
+<text x="519" y="1578" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Wazuh SIEM 4.14.9</text>
+<text x="519" y="1595" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">manager / indexer / dashboard · Amazon Linux 2023</text>
+<text x="519" y="1612" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#e6edf3" xml:space="preserve"><tspan fill="#9da7b4">IP  </tspan><tspan fill="#79c0ff" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace">10.84.40.26/24</tspan><tspan fill="#9da7b4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace"> (WAZUH_CURRENT_IP)</tspan></text>
+<text x="519" y="1629" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#3fb950">vaste Kea-reservering (27 nov.) · één OT-agent (FUXA01) actief sinds 1</text>
+<text x="519" y="1646" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#3fb950">dec. volgens sessielog</text>
+<rect x="20" y="1692" width="960" height="324" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/><rect x="20" y="1692" width="4" height="324" rx="2" fill="#d29922"/>
+<text x="38" y="1719" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#e6edf3">OT</text>
+<text x="69.7864" y="1719" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#9da7b4">eigen geïsoleerd LAN Segment · 10.84.70.0/24 · pfSense OT</text>
+<rect x="807.896" y="1702" width="158.104" height="22" rx="11" fill="#0d1117" stroke="#d29922" stroke-width="1.2"/>
+<text x="886.948" y="1717.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#d29922">AC04 / AC07 PENDING</text>
+<rect x="38" y="1766" width="369.6" height="212" rx="8" fill="#0d1117" stroke="#3fb950" stroke-width="1.3"/>
+<text x="51" y="1790" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">FUXA01 · SCADA/HMI</text>
+<text x="51" y="1807" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">FUXA in Docker · web TCP/1881</text>
+<text x="51" y="1824" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#e6edf3" xml:space="preserve"><tspan fill="#9da7b4">IP  </tspan><tspan fill="#79c0ff" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace">10.84.70.24/24</tspan><tspan fill="#9da7b4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace"> (FUXA01_OT_IP)</tspan></text>
+<text x="51" y="1841" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#3fb950">Wazuh-agent 002 Active (P5-sessie 1 dec.; register</text>
+<text x="51" y="1858" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#3fb950">PENDING)</text>
+<text x="51" y="1875" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#3fb950">tijd: PFSENSE_OT_IP primair en fallback · synchronized</text>
+<text x="51" y="1892" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#3fb950">yes (5 dec.)</text>
+<text x="51" y="1909" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#c9d1d9">IPv6 alleen link-local, geen IPv6-default (OBSERVED 5</text>
+<text x="51" y="1926" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#c9d1d9">dec.)</text>
+<text x="51" y="1943" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">SSH alleen via tijdelijke forward :2222 · auth/TLS web</text>
+<text x="51" y="1960" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">open</text>
+<rect x="592.4" y="1766" width="369.6" height="212" rx="8" fill="#0d1117" stroke="#3fb950" stroke-width="1.3"/>
+<text x="605.4" y="1790" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">PLC01 · OpenPLC v3</text>
+<text x="605.4" y="1807" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">Modbus-server TCP/502 · web TCP/8080</text>
+<text x="605.4" y="1824" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#e6edf3" xml:space="preserve"><tspan fill="#9da7b4">IP  </tspan><tspan fill="#79c0ff" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace">10.84.70.13/24</tspan><tspan fill="#9da7b4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace"> (PLC01_OT_IP)</tspan></text>
+<text x="605.4" y="1841" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#3fb950">RUN-autostart na correctie TESTED / scoped PASS (19</text>
+<text x="605.4" y="1858" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#3fb950">nov.)</text>
+<text x="605.4" y="1875" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#c9d1d9">bewust geen DNS-resolver (ownerbesluit 5 dec.;</text>
+<text x="605.4" y="1892" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#c9d1d9">OBSERVED)</text>
+<text x="605.4" y="1909" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#c9d1d9">IPv6 alleen link-local, geen IPv6-default (OBSERVED 5</text>
+<text x="605.4" y="1926" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#c9d1d9">dec.)</text>
+<text x="605.4" y="1943" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">geen route naar buiten; externe DNS/NTP/HTTP geblokkeerd</text>
+<text x="605.4" y="1960" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">(20 nov.)</text>
+<text x="500" y="1858" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#3fb950">Modbus TCP/502</text>
+<path d="M419.6 1872 L584.4 1872" stroke="#3fb950" stroke-width="2.5" fill="none" marker-end="url(#m-arrow-3fb950)"/>
+<text x="500" y="1894" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" text-anchor="middle" fill="#9da7b4">rechtstreeks binnen OT,</text>
+<text x="500" y="1910" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" text-anchor="middle" fill="#9da7b4">niet via pfSense</text>
+<text x="500" y="1926" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" text-anchor="middle" fill="#3fb950">TESTED (19 nov.)</text>
+<path d="M222.8 1766 L222.8 1730 L694.0 1730 L694.0 1666" stroke="#3fb950" stroke-width="2.2" fill="none" marker-end="url(#m-arrow-3fb950)"/>
+<text x="232.8" y="1746" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#3fb950">TCP/1514 → Wazuh via pfSense OT · P2 scoped PASS (27 nov.) · 1515/443/55000 geblokkeerd</text>
+<text x="38" y="1996" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">Verkeer binnen hetzelfde OT-subnet passeert de firewall niet en is geen segmentatiebewijs. Zonegrens en blokkades: beheermatrix.</text>
+<rect x="20" y="2030" width="960" height="124" rx="8" fill="#161b22" stroke="#a371f7" stroke-width="1.2" stroke-dasharray="6 4"/><rect x="20" y="2030" width="4" height="124" rx="2" fill="#a371f7"/>
+<text x="38" y="2057" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#e6edf3">GNS3-testnet</text>
+<text x="168.176" y="2057" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#9da7b4">losstaand · niet gekoppeld aan pfSense</text>
+<rect x="776.096" y="2040" width="189.904" height="22" rx="11" fill="#0d1117" stroke="#3fb950" stroke-width="1.2"/>
+<text x="871.048" y="2055.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#3fb950">ARP/ICMP PASS in testnet</text>
+<rect x="38" y="2074" width="382" height="40" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="50" y="2099" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">PC1</text>
+<text x="90" y="2099" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#e6edf3" xml:space="preserve"><tspan fill="#79c0ff" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace">10.84.40.1/24</tspan><tspan fill="#9da7b4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace"> (GNS3_PC1_IP)</tspan></text>
+<rect x="580" y="2074" width="382" height="40" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="592" y="2099" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e6edf3">PC2</text>
+<text x="632" y="2099" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#e6edf3" xml:space="preserve"><tspan fill="#79c0ff" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace">10.84.40.3</tspan><tspan fill="#9da7b4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace"> (GNS3_PC2_IP)</tspan></text>
+<rect x="450" y="2074" width="100" height="40" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="500" y="2099" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#e6edf3">Switch1</text>
+<path d="M420 2094 L450 2094" stroke="#3fb950" stroke-width="2" fill="none"/>
+<path d="M550 2094 L580 2094" stroke="#3fb950" stroke-width="2" fill="none"/>
+<text x="38" y="2136" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">Zelfde adresreeks als LAB in een andere netwerkscope; pas een conflict als de netten worden gekoppeld. Isolatie PENDING.</text>
+<rect x="20" y="2168" width="960" height="188" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+<text x="38" y="2196" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Legenda</text>
+<rect x="38" y="2212" width="72.3712" height="22" rx="11" fill="#0d1117" stroke="#58a6ff" stroke-width="1.2"/>
+<text x="74.1856" y="2227.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#58a6ff">ACTIVE</text>
+<text x="142" y="2227" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">ingericht en in gebruik volgens gedateerd log</text>
+<text x="142" y="2242" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">(IMPLEMENTED / CONFIGURED); geen testclaim</text>
+<rect x="500" y="2212" width="72.3712" height="22" rx="11" fill="#0d1117" stroke="#3fb950" stroke-width="1.2"/>
+<text x="536.186" y="2227.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#3fb950">TESTED</text>
+<text x="604" y="2227" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">getest binnen de genoemde scope; TESTED / scoped PASS</text>
+<text x="604" y="2242" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">gerapporteerd</text>
+<rect x="38" y="2248" width="80.7664" height="22" rx="11" fill="#0d1117" stroke="#d29922" stroke-width="1.2"/>
+<text x="78.3832" y="2263.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#d29922">PENDING</text>
+<text x="142" y="2263" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">uitvoering, besluit, registratie of review nog open</text>
+<rect x="500" y="2248" width="80.7664" height="22" rx="11" fill="#0d1117" stroke="#8b949e" stroke-width="1.2"/>
+<text x="540.383" y="2263.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#8b949e">PLANNED</text>
+<text x="604" y="2263" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">ontwerp of vervolgstap, niet gebouwd of geïnstalleerd</text>
+<rect x="38" y="2284" width="80.7664" height="22" rx="11" fill="#0d1117" stroke="#f85149" stroke-width="1.2"/>
+<text x="78.3832" y="2299.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#f85149">BLOCKED</text>
+<text x="142" y="2299" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">geblokkeerd in een gerichte negatieve deeltest (BLOCK</text>
+<text x="142" y="2314" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">gelogd)</text>
+<rect x="500" y="2284" width="89.1616" height="22" rx="11" fill="#0d1117" stroke="#c9d1d9" stroke-width="1.2"/>
+<text x="544.581" y="2299.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#c9d1d9">OBSERVED</text>
+<text x="604" y="2299" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">waargenomen configuratie of toestand; geen test van</text>
+<text x="604" y="2314" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">handhaving</text>
+<path d="M38 2326 L82 2326" stroke="#3fb950" stroke-width="2.2" fill="none" marker-end="url(#m-arrow-3fb950)"/>
+<text x="92" y="2330" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">aangetoond</text>
+<path d="M222.8 2326 L266.8 2326" stroke="#f85149" stroke-width="2.2" fill="none" marker-end="url(#m-x-f85149)"/>
+<text x="276.8" y="2330" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">geblokkeerd (deeltest)</text>
+<path d="M407.6 2326 L451.6 2326" stroke="#d29922" stroke-width="2.2" fill="none" stroke-dasharray="6 4" marker-end="url(#m-arrow-d29922)"/>
+<text x="461.6" y="2330" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">verificatie open</text>
+<path d="M592.4 2326 L636.4 2326" stroke="#6e7681" stroke-width="2.2" fill="none" stroke-dasharray="3 4"/>
+<text x="646.4" y="2330" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">geen route / los</text>
+<path d="M777.2 2326 L821.2 2326" stroke="#8b949e" stroke-width="2.2" fill="none" stroke-dasharray="6 4" marker-end="url(#m-arrow-8b949e)"/>
+<text x="831.2" y="2330" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">gepland</text>
+<text x="24" y="2374" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#9da7b4">Bronnen: gesaneerde sessielogs, M04-bewijsfasen en de mastertestmatrix (stand 9 december 2026). Synthetische adressen zijn geen werkelijke labwaarden; de vertaling</text>
+<text x="24" y="2390" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#9da7b4">blijft privé. Architectuurillustratie, geen testbewijs en geen live-meting.</text>
+</svg>

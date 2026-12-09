@@ -6,9 +6,9 @@ Op één fysieke host heb ik met VMware een bedrijfsnetwerk, een beheeromgeving 
 
 ## Het lab in beeld
 
-[![Overzicht van de labhost, de pfSense-firewall, de beheer-, lab- en OT-netwerken en het afzonderlijke GNS3-testnet](Architectuur/diagrammen/HT-TOPOLOGIE-EENVOUDIG-PUBLIC-2026-11-27.svg)](Architectuur/diagrammen/HT-TOPOLOGIE-EENVOUDIG-PUBLIC-2026-11-27.svg)
+[![Overzicht van de labhost, de pfSense-firewall, de beheer-, lab- en OT-netwerken en het afzonderlijke GNS3-testnet](Architectuur/diagrammen/HT-TOPOLOGIE-EENVOUDIG-PUBLIC-2026-12-09.svg)](Architectuur/diagrammen/HT-TOPOLOGIE-EENVOUDIG-PUBLIC-2026-12-09.svg)
 
-[Gedetailleerde topologie met netwerkzones](Architectuur/diagrammen/HT-ARCHITECTUUR-A1-TOPOLOGIE-PUBLIC-2026-11-27.svg) · [Architectuur en ontwerpkeuzes](Architectuur/README.md)
+[Gedetailleerde topologie met netwerkzones](Architectuur/diagrammen/HT-ARCHITECTUUR-A1-TOPOLOGIE-PUBLIC-2026-12-09.svg) · [Architectuur en ontwerpkeuzes](Architectuur/README.md)
 
 ## Praktijkvoorbeeld · Network Citadel
 

@@ -1,6 +1,6 @@
 # Netwerkontwerp en beveiligingsgrenzen | Hybrid-Theory
 
-**Bijgewerkt:** 3 december 2026 (synthetische adressen, [PUB-DEC-004](../Governance/BESLUITENLOG.md#pub-dec-004)); inhoud 21 november 2026 (managementtests en F24-eindmeting van 21 november; diagram A gedateerd 21 november, versie van 20 november als momentopname bewaard; 19-november-regressie, CORE C2-deeltests en statusnotities van diagram B: 20 november) · **Classificatie:** gesaneerde architectuurpublicatie · **Herkomst:** private architectuur en HT-C-010.
+**Bijgewerkt:** 9 december 2026 (diagrammen stand 9 december); 3 december 2026 (synthetische adressen, [PUB-DEC-004](../Governance/BESLUITENLOG.md#pub-dec-004)); inhoud 21 november 2026 (managementtests en F24-eindmeting van 21 november; diagram A gedateerd 21 november, versie van 20 november als momentopname bewaard; 19-november-regressie, CORE C2-deeltests en statusnotities van diagram B: 20 november) · **Classificatie:** gesaneerde architectuurpublicatie · **Herkomst:** private architectuur en HT-C-010.
 
 Dit document heeft twee lagen die niet door elkaar mogen lopen: de **geobserveerde situatie** (§1) en de **doelarchitectuur HT-C-010** (§2–§3). Adressen staan als synthetisch adres uit `10.84.0.0/16` met de officiële alias erbij; de [componenttabel](README.md#11-componenten-zones-en-officiële-aliassen) en het [synthetische adresplan](README.md#12-synthetisch-adresplan-sna) staan in Architecture.
 
@@ -23,9 +23,9 @@ Deze gegevens komen uit gedateerde sessielogs en zijn **geen nieuwe live-meting*
 
 ### 1.1 Huidige verkeersstromen (stand 21 november 2026)
 
-![Diagram A2: beheerpaden en OT-zonegrens per verkeersstroom, stand 27 november 2026](diagrammen/HT-ARCHITECTUUR-A2-BEHEER-EN-ZONEGRENZEN-PUBLIC-2026-11-27.svg)
+![Diagram A2: beheerpaden en OT-zonegrens per verkeersstroom, stand 9 december 2026](diagrammen/HT-ARCHITECTUUR-A2-BEHEER-EN-ZONEGRENZEN-PUBLIC-2026-12-09.svg)
 
-*Figuur A2. Architectuurillustratie, **geen testbewijs**. Topologie: [diagram A1](diagrammen/HT-ARCHITECTUUR-A1-TOPOLOGIE-PUBLIC-2026-11-27.svg) · statustabel en legenda: [diagram A3](diagrammen/HT-ARCHITECTUUR-A3-TESTSTATUS-PUBLIC-2026-11-27.svg).*
+*Figuur A2. Architectuurillustratie, **geen testbewijs**. Topologie: [diagram A1](diagrammen/HT-ARCHITECTUUR-A1-TOPOLOGIE-PUBLIC-2026-12-09.svg) · statustabel en legenda: [diagram A3](diagrammen/HT-ARCHITECTUUR-A3-TESTSTATUS-PUBLIC-2026-12-09.svg).*
 
 | # | Stroom | Pad | Status binnen de geteste scope |
 |---|---|---|---|

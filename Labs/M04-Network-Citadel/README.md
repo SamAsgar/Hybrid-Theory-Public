@@ -9,7 +9,7 @@
 
 > Dit is een gecontroleerde, gesaneerde migratie van de private M04-bewijsset. Elk beeld is onomkeerbaar pixelgemaskeerd: IP-, MAC- en IPv6-adressen, hostnames, gebruikersnamen, lokale paden, sessiecookies, VM- en segmentnamen en apparaat-ID's zijn verwijderd. Waar een officiële alias bestaat, staat die in de maskering, zoals `PFSENSE_MGMT_IP` of `PLC01_OT_IP`. Overige waarden zijn als `REDACTED_*` gemarkeerd. Zie het [saneringsrapport](M04-SANITIZATION-REPORT.md).
 
-## Missiestatus en Foundation V1.0 · 3 december 2026
+## Missiestatus en Foundation V1.0 · 9 december 2026
 
 **Mission issue:** [#45](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/45) · **Mission Progress Log:** PLANNED · NOT BASELINED · [Mission Dashboard](../README.md) · [Mastertestmatrix](../MASTER-TEST-MATRIX.csv)
 
@@ -18,9 +18,9 @@
 | Werkpakket | Stand (scoped, geen acceptatie) |
 |---|---|
 | OT-keten AC01–AC03 | Runtime na correctie van de autostart, HMI-uitlezing en geautoriseerd START/STOP op 19 november binnen scope getest; formele bewijsreview open |
-| Segmentatie AC04/AC07 | 24 F-tests geregistreerd: gerichte blokkades scoped PASS (F09–F19, F24; F13–F15 vanaf een vervangende bron); F01–F08 bestaand getest met reviewvoorbehoud; F20/F21 ontwerpbesluit; F22/F23 geen IPv6-route geverifieerd. Integrale acceptatie open |
-| Telemetrie AC05 | P1–P4 scoped PASS. Volgens het gedateerde log van 1 december is de agent geauthenticeerd verbonden; registratie van P5 in de matrix staat nog op PENDING. P6 (FIM van bron tot dashboard) open |
-| Herstel AC09 | Geïsoleerde herstelproef nog niet uitgevoerd |
+| Segmentatie AC04/AC07 | 24 F-tests en 4 aanvullende registraties (5 december): gerichte blokkades scoped PASS (F09–F19, F24; F13–F15 vanaf een vervangende bron); F01–F08 bestaand getest met reviewvoorbehoud; F20/F21 ontwerpbesluit; F22/F23 geen IPv6-route geverifieerd. Aanvullend: positieve tijdproef naar de OT-firewall scoped PASS (F21-POS); geen resolver op de PLC (F20-CFG) en alleen link-local IPv6 (F22-OBS, F23-OBS) OBSERVED, handhaving niet getest. Historische verdicts blijven staan. Integrale acceptatie open |
+| Telemetrie AC05 | P1–P4 scoped PASS. Volgens het gedateerde log van 1 december is de agent geauthenticeerd verbonden; de bewijsselectie is op 8 december geïmporteerd (fase 24), intake-review en registratie van P5 blijven PENDING. P6 (FIM van bron tot dashboard) open, zonder bewijs in de repository |
+| Herstel AC09 | Geïsoleerde herstelproef nog niet uitgevoerd; op 5 december overgedragen aan [M02](../M02-Phoenix-Recovery/README.md), status PENDING |
 
 ### Acceptatiecriteria
 
@@ -46,7 +46,7 @@ Alle criteria staan ook als AC-rij in de [mastertestmatrix](../MASTER-TEST-MATRI
 |---|---|---|
 | Geïmplementeerd en gericht getest | OT-interface met default deny; bronbeperkte beheerforwards naar HMI en PLC; één OT→SIEM-conduit op TCP/1514 | F01–F19, F24, AC05-P2-* |
 | Geïmplementeerd, nog niet getest | Agentconfiguratie zonder automatische enrollment; agentautostart **CONFIGURED** (persistentie na reboot niet bevestigd) | AC05-P5 |
-| Gepland | FIM-detectie van bron tot dashboard; geïsoleerd CORE-herstel; DNS/NTP-beleid voor OT; IPv6-handhaving; IDS (V2) | AC05-P6, RECOVERY, F20–F23 |
+| Gepland | FIM-detectie van bron tot dashboard; geïsoleerd CORE-herstel; IPv6-handhaving; IDS (V2) | AC05-P6, RECOVERY, F22–F23 |
 
 ### Lessons learned
 
