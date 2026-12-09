@@ -66,8 +66,8 @@ De netwerkarchitectuur en IT/OT-segmentatie van Hybrid-Theory documenteren en ve
 
 - [Mastertestmatrix M01–M11 (CSV; M04-TEST- en AC-rijen)](../MASTER-TEST-MATRIX.csv)
 
-- [Alle 210 screenshots met beschrijving en bewijsgrens](M04-EVIDENCE-INDEX.md)
-- [Galerij: 19 fasen, elk met beelden en toelichting](M04-GALERIJ.md)
+- [Alle 359 beeldregistraties met beschrijving en bewijsgrens](M04-EVIDENCE-INDEX.md)
+- [Galerij: 24 fasen, met 354 publieke PNG's en toelichting](M04-GALERIJ.md)
 - [GAP-analyse en openstaande verificaties](M04-GAPS.md)
 - [Saneringsrapport en publicatieverantwoording](M04-SANITIZATION-REPORT.md)
 - [SHA-256-manifest van de gepubliceerde afgeleiden](M04-SHA256SUMS.txt)
@@ -105,7 +105,7 @@ De netwerkarchitectuur en IT/OT-segmentatie van Hybrid-Theory documenteren en ve
 
 - De gepubliceerde PNG's zijn **afgeleiden**, geen originelen. Ze zijn uitsluitend gemaakt door pixels te maskeren en opnieuw op te slaan als RGB-PNG zonder metadata (geen EXIF- of tekst-chunks).
 - De SHA-256-waarden in de index, de fase-README's, de CSV en het [manifest](M04-SHA256SUMS.txt) horen bij deze **publieke afgeleiden**. Hashes van de private originelen worden bewust niet gepubliceerd.
-- De oorspronkelijke bestandsnamen (datum en tijd van de opname) en de indeling in 20 fasen zijn behouden. Daardoor blijft de chronologische samenhang met de private bron traceerbaar zonder die bron bloot te geven.
+- De oorspronkelijke bestandsnamen (datum en tijd van de opname) en de oorspronkelijke indeling van fasen 01–20 zijn behouden. Latere registraties zijn als fasen 21, 22, 24 en 26 toegevoegd; daardoor blijft de chronologische samenhang met de private bron traceerbaar zonder die bron bloot te geven.
 - **Hersanering 3 december 2026:** alle publieke PNG's zijn opnieuw afgeleid. Twaalf fase-20-beelden kregen extra maskers op browsertabbladen, adresbalken, firewalllogregels en regelrijen. Elk authentiek screenshot kreeg onderaan een zichtbare strook *SANITIZED EVIDENCE* die geen technische inhoud bedekt. De 51 fase-21-weergaven zijn gereconstrueerde tekstweergaven en dragen in plaats daarvan het label *CONTEXT EVIDENCE*; zij gelden uitsluitend als contextbewijs. Daardoor zijn alle SHA-256-waarden en bestandsgroottes vernieuwd.
 - Maskeringen bevatten alleen aliassen of `REDACTED_*`-labels. Waar een eerdere publieke versie de waarde nog toonde, is een neutraal `REDACTED_*`-masker gebruikt in plaats van een assetalias. De koppeling tussen echte waarden en aliassen blijft privé, zoals het [publicatiebeleid](../../Governance/PUBLICATIEBELEID.md) voorschrijft.
 

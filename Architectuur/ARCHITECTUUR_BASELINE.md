@@ -15,7 +15,7 @@ ACE (**Audit, Cost & Efficiency**) toetst als **interne, externe of hybride beoo
 
 **Interpretatie:** een fictieve governancebeslissing is geen bewijs van echte organisatorische effectiviteit. Benchmarkvergelijkingen zijn onderzoeksinstrumenten, geen bewijs dat CAT/ACE een erkende norm is.
 
-## Actuele netwerktopologie (20 november 2026)
+## Historische netwerktopologie (20 november 2026)
 
 De [gesaneerde Architecture](README.md) toont twee figuren: diagram A met de bestaande netwerken WAN-SIM, MGMT, LAB en OT (**IMPLEMENTED**) en diagram B met de HT-C-010-doelarchitectuur. Van de doelzones bestaat alleen OT als eigen segment; IT-, Security-, private-services- en GNS3-zones en Azure zijn **PLANNED**. Echte host-/beheer-/routeradressen zijn niet gepubliceerd en vervangen door officiële aliassen; open punten dragen **TWIJFEL / NOT VERIFIED**.
 
