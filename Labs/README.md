@@ -1,6 +1,6 @@
 # Labs | Mission Dashboard | Hybrid-Theory
 
-Centrale navigatie voor de elf missies: status, acceptatiecriteria, tests, bewijs en mission issues. **Peildatum: 3 december 2026.**
+Centrale navigatie voor de elf missies: status, acceptatiecriteria, tests, bewijs en mission issues. **Peildatum: 9 december 2026.**
 
 Bewijsbestanden tonen uitsluitend de daarin beschreven observaties; ze bewijzen op zichzelf geen behaalde milestone of geaccepteerd criterium. Statusbron per missie is het privé bijgehouden Mission Progress Log; de getoonde stand is daar letterlijk van overgenomen. Er worden geen voortgangspercentages gepubliceerd: onbekend blijft onbekend.
 
@@ -9,27 +9,27 @@ Bewijsbestanden tonen uitsluitend de daarin beschreven observaties; ze bewijzen 
 | Missie | Issue | Foundation V1.0 | AC's (KO) | Tests | Eerder werk en bewijs (scoped, geen acceptatie) |
 |---|---|---|---|---|---|
 | [M01 · Hypervisor Fortress](M01-Hypervisor-Fortress/README.md) | [#42](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/42) | PLANNED · NOT BASELINED | 4 (2) | — | 46 gesaneerde screenshots (82 geregistreerd), [bewijsindex](M01-Hypervisor-Fortress/EVIDENCE-INDEX.md), [GAP-analyse](M01-Hypervisor-Fortress/GAP-ANALYSE.md) |
-| [M02 · Phoenix Recovery](M02-Phoenix-Recovery/README.md) | [#43](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/43) | PLANNED · NOT BASELINED | 6 (3) | — | Foundation V1.0 (twee onafhankelijke providers); [historisch ontwerp v0.5.1](../Governance/M02-Phoenix-Recovery/README.md); geen restore aangetoond |
+| [M02 · Phoenix Recovery](M02-Phoenix-Recovery/README.md) | [#43](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/43) | PLANNED · NOT BASELINED | 6 (3) | — | Foundation V1.0 (twee onafhankelijke providers); [historisch ontwerp v0.5.1](../Governance/M02-Phoenix-Recovery/README.md); geen restore aangetoond; herstelproef M04-AC09 op 5 december overgedragen (PENDING) |
 | [M03 · Identity Dominion](M03-Identity-Dominion/README.md) | [#44](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/44) | PLANNED · NOT BASELINED | 6 (2) | — | [AD/DNS/domain join/GPO](../Projectlogboeken/2026-11-01-ad-dns-domainjoin-gpo-samenvatting.md) binnen scope getest |
-| [M04 · Network Citadel](M04-Network-Citadel/README.md) | [#45](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/45) | PLANNED · NOT BASELINED | 7 (3) | 40 | 350 gesaneerde PNG's in 22 fasen; OT-keten, gerichte segmentatie- en AC05 P1–P4-tests scoped PASS; P5 volgens log verbonden, registratie PENDING; P6 en herstel open |
-| [M05 · AI Cadence](M05-AI-Cadence/README.md) | [#88](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/88) | PLANNED · NOT BASELINED | 6 (3) | — | [AI-werkafspraken](../AI-Samenwerking/README.md); nog geen benchmark |
+| [M04 · Network Citadel](M04-Network-Citadel/README.md) | [#45](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/45) | PLANNED · NOT BASELINED | 7 (3) | 44 | 354 gesaneerde PNG's in 24 fasen; OT-keten, gerichte segmentatie- en AC05 P1–P4-tests scoped PASS; positieve OT-tijdproef scoped PASS (5 dec.); P5-connectiviteit gemeld en bewijs geïmporteerd, review en registratie PENDING; P6 zonder uitvoeringsbewijs; herstel naar M02 |
+| [M05 · AI Cadence](M05-AI-Cadence/README.md) | [#88](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/88) | PLANNED · NOT BASELINED | 6 (3) | 4 | [AI-werkafspraken](../AI-Samenwerking/README.md); FORGE-bouwsteen met gescopeerde GPU- en runtimeproeven. GPU-residentie volgens het sessielog. Benchmark en AC-acceptatie staan open |
 | [M06 · Adversarial Ops](M06-Adversarial-Ops/README.md) | [#89](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/89) | PLANNED · NOT BASELINED | 7 (2) | — | Nog geen uitvoering |
-| [M07 · Cloud Surface](M07-Cloud-Surface/README.md) | [#90](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/90) | PLANNED · NOT BASELINED | 6 (3) | — | [Voorbeeldtopologie](../Projectlogboeken/2026-10-31-voorbeeldtopologie-hybride-cloud.md); geen deployment |
+| [M07 · Cloud Surface](M07-Cloud-Surface/README.md) | [#90](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/90) | PLANNED · NOT BASELINED | 6 (3) | 4 | [Voorbeeldtopologie](../Projectlogboeken/2026-10-31-voorbeeldtopologie-hybride-cloud.md); positieve beheerproeven op de afzonderlijke FORGE-cloud-VM (7–8 dec.). Effectieve toegang, kosten, teardown en HT-C-010-deployment staan open |
 | [M08 · Socially Awkward Engineering](M08-Socially-Awkward-Engineering/README.md) | [#91](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/91) | PLANNED · NOT BASELINED | 6 (1) | — | Nog geen uitvoering |
 | [M09 · Process Flows](M09-Process-Flows/README.md) | [#92](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/92) | PLANNED · NOT BASELINED | 3 (1) | — | Nog geen uitvoering |
 | [M10 · When Shit Hits the Fan](M10-When-Shit-Hits-the-Fan/README.md) | [#93](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/93) | PLANNED · NOT BASELINED | 5 (2) | — | Nog geen uitvoering |
 | [M11 · Compliance Sentinel](M11-Compliance-Sentinel/README.md) | [#46](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/46) | Assurancemissie | — | — | Vier frameworkpilots op M04: review open, hertest vereist; [M05-MINI-01](M11-Compliance-Sentinel/Assessment-Labs/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/README.md) IN PROGRESS |
 
-**Totaal:** 56 acceptatiecriteria (22 KO) en 40 geregistreerde tests in één [mastertestmatrix](MASTER-TEST-MATRIX.csv). Geen criterium is formeel geaccepteerd; geen missie heeft een vastgestelde baseline of Milestone 01.
+**Totaal:** 56 acceptatiecriteria (22 KO) en 52 geregistreerde tests (M04 44, M05 4, M07 4) in één [mastertestmatrix](MASTER-TEST-MATRIX.csv). Geen criterium is formeel geaccepteerd; geen missie heeft een vastgestelde baseline of Milestone 01.
 
 ### Mastertestmatrix
 
 [`MASTER-TEST-MATRIX.csv`](MASTER-TEST-MATRIX.csv) is de enige publieke testmatrix. GitHub toont haar als doorzoekbare tabel.
 
-- **Record Type `TEST`:** een geregistreerde test met Test ID, verwacht en waargenomen resultaat, status uit de canonieke bron en publieke bewijsverwijzing. Alleen M04 heeft vandaag geregistreerde tests.
+- **Record Type `TEST`:** een geregistreerde test met Test ID, verwacht en waargenomen resultaat, status en een publieke bewijsverwijzing waar die beschikbaar is. M04 heeft gerichte netwerk- en telemetrietests; M05 en M07 delen de FORGE-proeven, elk één keer geregistreerd onder één missie (geen dubbele telling) en zonder koppeling aan een criterium.
 - **Record Type `AC`:** een acceptatiecriterium uit een foundation. Zonder test blijft *Test ID* leeg; er zijn geen test-ID's, resultaten of datums verzonnen. De notitie noemt de gekoppelde TEST-rijen.
 - **Last Observed** is de datum van de laatste waarneming. **Last Verified** blijft leeg zolang er geen gereviewde run is; dat geldt nu voor alle rijen. Een historische PASS is geen actuele verificatie van een gewijzigde topologie.
-- Statussen worden letterlijk overgenomen. Waar een gedateerd log verder is dan de registratie (M04-AC05-P5), staat dat in de notitie zonder statuspromotie.
+- Statussen worden letterlijk overgenomen. Waar een gedateerd log verder is dan de registratie (M04-AC05-P5), staat dat in de notitie zonder statuspromotie. OBSERVED beschrijft een waargenomen configuratie of toestand. Handhaving vraagt een afzonderlijke proef.
 - Paden in *Evidence Reference* zijn relatief aan de repositoryroot.
 
 ### Missienummering
@@ -53,8 +53,8 @@ De rapporten beschrijven een fictieve bedrijfscasus, controlinterpretatie (ISO/I
 Herbruikbare VMware- en platforminventarissen staan apart van de missie-indexen:
 
 - [VMware-bewijsindex en inventaris](VMware/README.md)
-- [Windows 11 Client](<VMware/Windows%2011%20Client/>)
-- [Windows Server 2025](<VMware/Windows%20Server%202025/>)
+- [Windows 11 Client](VMware/Windows%2011%20Client/README.md)
+- [Windows Server 2025](VMware/Windows%20Server%202025/README.md)
 - [pfSense](VMware/pfSense/)
 - [Ubuntu / Cockpit](VMware/Linux/)
 - [GNS3 / Wireshark](VMware/GNS3/)

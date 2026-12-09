@@ -1,6 +1,6 @@
 # M02 — Phoenix Recovery | Backup, Recovery & Disaster Resilience
 
-**Mission ID:** M02 · **Mission issue:** [#43](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/43) · **Foundation V1.0:** PLANNED · NOT BASELINED · **Peildatum:** 3 december 2026
+**Mission ID:** M02 · **Mission issue:** [#43](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/43) · **Foundation V1.0:** PLANNED · NOT BASELINED · **Peildatum:** 9 december 2026
 **Publicatievorm:** gesaneerde afgeleide van de canonieke privébron; geen adressen, credentials of interne tooling.
 
 ## Doel
@@ -32,7 +32,8 @@ Alle criteria staan ook als AC-rij in de [mastertestmatrix](../MASTER-TEST-MATRI
 
 | Soort | Inhoud |
 |---|---|
-| Geïmplementeerd en getest | Nog geen. Herstelarchitectuur, dreigingsmodel en testmatrix (T1–T6, T12) bestaan alleen als ontwerp. |
+| In ontwerp | Herstelarchitectuur, dreigingsmodel en testscenario's T1–T6 en T12. |
+| PENDING | De geïsoleerde herstelproef voor M04-AC09 is op 5 december aan M02 overgedragen. M04 volgt het resultaat in het bestaande testrecord M04-RECOVERY. [Overdrachtslog](../../Projectlogboeken/2026-12-05-ac09-overdracht-phoenix-recovery.md) |
 | Gepland (via de AC's hierboven) | Twee versleutelde kopieën bij gescheiden providers met eigen identiteit; retentie en verwijderbescherming; herstel vanaf een schone machine; pfSense- en repositoryherstel binnen 1 uur RTO. |
 
 ## Bewijs en projectlogs

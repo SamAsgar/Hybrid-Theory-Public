@@ -1,6 +1,6 @@
 # Netwerkontwerp en beveiligingsgrenzen | Hybrid-Theory
 
-**Bijgewerkt:** 3 december 2026 (synthetische adressen, [PUB-DEC-004](../Governance/BESLUITENLOG.md#pub-dec-004)); inhoud 21 november 2026 (managementtests en F24-eindmeting van 21 november; diagram A gedateerd 21 november, versie van 20 november als momentopname bewaard; 19-november-regressie, CORE C2-deeltests en statusnotities van diagram B: 20 november) · **Classificatie:** gesaneerde architectuurpublicatie · **Herkomst:** private architectuur en HT-C-010.
+**Bijgewerkt:** 9 december 2026 · **Classificatie:** gesaneerde architectuurpublicatie · **Bronnen:** [publieke mastertestmatrix](../Labs/MASTER-TEST-MATRIX.csv), gedateerde sessielogs en HT-C-010.
 
 Dit document heeft twee lagen die niet door elkaar mogen lopen: de **geobserveerde situatie** (§1) en de **doelarchitectuur HT-C-010** (§2–§3). Adressen staan als synthetisch adres uit `10.84.0.0/16` met de officiële alias erbij; de [componenttabel](README.md#11-componenten-zones-en-officiële-aliassen) en het [synthetische adresplan](README.md#12-synthetisch-adresplan-sna) staan in Architecture.
 
@@ -15,38 +15,43 @@ Dit document heeft twee lagen die niet door elkaar mogen lopen: de **geobserveer
 | Windows/Identity | Windows Server en Windows 11 | AD DS/forest, DNS/SRV, domain join, testlogin en GPO **PASS binnen scope** |
 | GNS3 | VPCS, switch, Wireshark | ARP/ICMP/capture **PASS** in een losstaande simulatie |
 | FUXA01 en PLC01 | Ubuntu/Docker met FUXA (SCADA/HMI) en OpenPLC-runtime, beide in de OT-zone (`10.84.70.24/24`, `FUXA01_OT_IP`; `10.84.70.13/24`, `PLC01_OT_IP`) | Na correctie is OpenPLC bij een tweede PLC01-reboot automatisch opgestart; FUXA herverbond en START→STOP met PLC-readback is op 19 nov. **TESTED / scoped PASS**. Onafhankelijke evidence-review en formele AC01–AC03-acceptatie **PENDING**. *Historisch:* baseline AC01–AC03 **PASS binnen scope** op de eerdere NAT-topologie (6 nov.). [Log 15 nov.](../Projectlogboeken/2026-11-15-m04-ot-modbus-applicatievalidatie.md) |
-| Wazuh | SIEM-manager/indexer/dashboard in het LAB, met vaste adresreservering sinds 27 november | Start en dashboardlogin **PASS**; vóór P3 0 remote agents; P3/P4 registratie/installatie scoped PASS; agentingestie en detectie **NOT VERIFIED** |
-| Recovery | M02 Phoenix Recovery | **PLANNED**; onafhankelijke restore niet aangetoond |
-| Azure | Arc/Entra/VNets | **PLANNED**; niet gedeployed |
+| Wazuh | SIEM-manager/indexer/dashboard in het LAB, met vaste adresreservering sinds 27 november | Start, dashboardlogin en P1–P4 gericht getest. In de P5-sessie was één HMI-agent geauthenticeerd verbonden. Registratie, rebootpersistentie en P6 blijven open |
+| Recovery | M02 Phoenix Recovery | **PLANNED**. De geïsoleerde AC09-herstelproef is op 5 december aan M02 overgedragen en blijft **PENDING** |
+| Azure · FORGE | Afzonderlijke cloud-GPU-bouwsteen met lokaal gebonden desktopdienst en AI-runtime | Positieve SSH-sleutellogin en desktoplogin via SSH-tunnel **TESTED** binnen scope. Effectieve toegang, negatieve proeven en integrale bereikbaarheid naar de labzones staan open. [A4](diagrammen/HT-ARCHITECTUUR-A4-FORGE-CLOUD-AI-PUBLIC-2026-12-09.svg) |
+| Azure · HT-C-010 | Arc/Entra/VNets | **PLANNED** |
 
 Deze gegevens komen uit gedateerde sessielogs en zijn **geen nieuwe live-meting**. pfSense heeft vier interfaces: WAN, LAN/MGMT, LAB en OT. Werkelijke adressen en hun vertaling worden niet gepubliceerd; de getoonde adressen zijn synthetisch ([PUB-DEC-004](../Governance/BESLUITENLOG.md#pub-dec-004)).
 
-### 1.1 Huidige verkeersstromen (stand 21 november 2026)
+### 1.1 Huidige verkeersstromen (stand 9 december 2026)
 
-![Diagram A2: beheerpaden en OT-zonegrens per verkeersstroom, stand 27 november 2026](diagrammen/HT-ARCHITECTUUR-A2-BEHEER-EN-ZONEGRENZEN-PUBLIC-2026-11-27.svg)
+![Diagram A2: beheerpaden en OT-zonegrens per verkeersstroom, stand 9 december 2026](diagrammen/HT-ARCHITECTUUR-A2-BEHEER-EN-ZONEGRENZEN-PUBLIC-2026-12-09.svg)
 
-*Figuur A2. Architectuurillustratie, **geen testbewijs**. Topologie: [diagram A1](diagrammen/HT-ARCHITECTUUR-A1-TOPOLOGIE-PUBLIC-2026-11-27.svg) · statustabel en legenda: [diagram A3](diagrammen/HT-ARCHITECTUUR-A3-TESTSTATUS-PUBLIC-2026-11-27.svg).*
+*Figuur A2. Architectuurillustratie, **geen testbewijs**. Topologie: [diagram A1](diagrammen/HT-ARCHITECTUUR-A1-TOPOLOGIE-PUBLIC-2026-12-09.svg) · statustabel en legenda: [diagram A3](diagrammen/HT-ARCHITECTUUR-A3-TESTSTATUS-PUBLIC-2026-12-09.svg).*
 
 | # | Stroom | Pad | Status binnen de geteste scope |
 |---|---|---|---|
 | 1 | FUXA01 (`10.84.70.24/24`, `FUXA01_OT_IP`) → PLC01 (`10.84.70.13/24`, `PLC01_OT_IP`), Modbus TCP/502 | **Rechtstreeks binnen het OT-subnet**; niet via de pfSense-router | TCP-handshake (15 nov.) en na PLC01-reboot FUXA-herverbinding en HMI START→STOP met PLC-readback (19 nov.) **TESTED / scoped PASS**; formele evidence-review **PENDING** |
 | 2 | Beheerbron (`10.84.30.1`, `MGMT_CLIENT_IP`) → webbeheer van PLC01 (TCP/8080) en FUXA01 (TCP/1881) | MGMT → `10.84.30.5` (`PFSENSE_MGMT_IP`) → bronbeperkte LAN-forward → OT; alleen vanaf de aangewezen beheerbron | **TESTED** (11 en 15 nov.; TCP/8080 herbevestigd 20 nov.); authenticatie/TLS open |
 | 2a | Ubuntu-beheer-VM (`10.84.30.16/24`, `MGMT_NET_IP`) → PLC01 direct, TCP/502, 22 en 44818 (F13–F15) | Beheer-VM → pfSense LAN → beheer-naar-OT-regel; de fysieke labhost krijgt geen directe OT-route | Geblokkeerd: **TESTED / scoped PASS** vanaf de beheer-VM (21 nov.); formeel **PENDING** (afwijkende testbron, log-/pcapcorrelatie) |
+| 2b | Beheerbron → Wazuh-dashboard | Bronbeperkte LAN-forward naar het dashboard in LAB | Positieve dashboardforwardtest op 1 december volgens het sessielog. Bewijsreview en opname in de testmatrix staan open |
+| 2c | Beheerbron → FUXA01-SSH | Tijdelijke bronbeperkte LAN-forward | **CONFIGURED** tot de M04-eindevaluatie. Een afzonderlijke publieke testregistratie voor deze forward ontbreekt |
 | 3 | LAB → OT | Via pfSense | **Geblokkeerd binnen geteste scope**: gerichte TCP/502- en TCP/1881-denyflows (19 nov.) en LAB→PLC01 TCP/8080, 22, 44818 en ICMP (F09–F12, 20 nov.) met pfSense-BLOCK-logs, **TESTED / scoped PASS**; niet de gehele AC04/AC07-matrix |
 | 4 | LAB → publiek IPv4 | LAB → pfSense → WAN (VMware NAT) | **PASS** binnen scope (26 okt.) |
 | 5 | LAB → thuisrouter (ICMP) | LAB → pfSense | **Geblokkeerd**: **PASS** (26 okt.), alleen voor de geteste bestemming en dit protocol |
 | 6 | OT → andere zones en internet | Via de pfSense-OT-interface | Gerichte OT→LAB ICMP en OT→extern ICMP/TCP 443 (19 nov.) en OT→beheerhost, pfSense-beheer, pfSense-SSH en externe HTTP (F16–F19, 20 nov.) zijn met pfSense-BLOCK-events gecorreleerd (**TESTED / scoped PASS**); alternatieve paden/protocollen en integrale AC04 **PENDING** |
-| 6a | OT → externe DNS (UDP/53) en NTP (UDP/123) (F20/F21) | Via de pfSense-OT-interface | Geblokkeerd waargenomen; goedgekeurde resolver en tijdbron **DESIGN-CONFIRM** |
-| 6b | IPv6 LAB/beheer → OT (F22/F23) | Alleen link-local op de onderzochte LAB-/OT-hosts, geen IPv6-default-route | **NO-ROUTE-VERIFIED** binnen de geïnspecteerde topologie; geen IPv6-firewall-PASS; brede LAN IPv6-allow onder review |
+| 6a | OT → externe DNS (UDP/53) en NTP (UDP/123) (F20/F21) | Via pfSense OT | Historische blokkades van 20 november. Registratiestatus **DESIGN-CONFIRM** |
+| 6a.1 | PLC-resolverconfiguratie (F20-CFG) | PLC01 | **OBSERVED** zonder DNS-resolver. DNS-handhaving is in deze observatie niet getest |
+| 6a.2 | HMI → NTP op pfSense OT (F21-POS) | FUXA01 → UDP/123 op de OT-interface | **TESTED / scoped PASS** voor één client en meetmoment. De passregel van 5 december ontbreekt in het firewallregister. [Gesaneerde F21-evidence](../Labs/M04-Network-Citadel/M04-Bewijsvoering/26_CORE_F21_time_sync/README.md) |
+| 6b | IPv6 LAB/beheer → OT (F22/F23) | Historische route-inspectie | **NO-ROUTE-VERIFIED** binnen de bekeken topologie. De OT-observaties F22-OBS/F23-OBS melden alleen link-local en geen IPv6-default-route. IPv6-handhaving en de brede LAN IPv6-allow blijven open |
 | 6c | WAN → OT (F24) | Tijdelijke WAN-bron → pfSense WAN → PLC, TCP/502 en TCP/8080 | **Scoped PASS**. Zes SYN op WAN, zes gelogde blokkades en nul treffers op OT. |
-| 7 | Agents en OT-telemetrie → Wazuh | HMI → SIEM via IPv4 TCP/1514 getest | Managerregistratie en offline agentinstallatie scoped PASS; sleutelimport, verbinding, eventontvangst en FIM open. AC05 **PENDING**. |
-| 8 | GNS3-testnet ↔ overige netten | Geen koppeling | Losstaand; ARP/ICMP **PASS** binnen het testnet |
+| 7 | HMI-agent → Wazuh | HMI → pfSense OT → SIEM op IPv4 TCP/1514 | P2 scoped PASS voor TCP/1514 en de gerichte blokkades. P3/P4 registratie en installatie zijn getest. P5-connectiviteit is in de sessie gezien en [evidence](../Labs/M04-Network-Citadel/M04-Bewijsvoering/24_EXT_AC05_P5_agent_health/README.md) is geïmporteerd. P5-registratie, rebootpersistentie, P6 en integrale AC05-acceptatie blijven **PENDING** |
+| 8 | GNS3-testnet ↔ overige netten | Losstaand GNS3-testnet | ARP/ICMP **PASS** binnen het testnet. Integrale isolatie blijft open |
 
 Stroom 1 is **geen firewallregel**: verkeer tussen twee hosts in hetzelfde subnet passeert de firewall niet en zegt dus niets over de zonegrens. Het beheerpad gebruikt de aangewezen bron en de expliciet toegestane webservices. Zie de C2-update voor de actuele scope. **M04-CORE blijft IN PROGRESS.**
 
 ## 2. HT-C-010: doelarchitectuur en toekomstige netwerkgrenzen
 
-![Diagram B: doelarchitectuur HT-C-010 met zes zones, twee Azure-subscriptions en M02 Phoenix Recovery](diagrammen/HT-ARCHITECTUUR-B-DOELONTWERP-PUBLIC-2026-11-15.svg)
+![Diagram B: doelarchitectuur HT-C-010 met zes zones, twee Azure-subscriptions en M02 Phoenix Recovery](diagrammen/HT-ARCHITECTUUR-B-DOELONTWERP-PUBLIC-2026-12-09.svg)
 
 *Figuur B. Ontwerpillustratie, **geen configuratiebewijs**. De bestaande netwerken WAN-SIM, MGMT, LAB en OT zijn **IMPLEMENTED** (figuur A). Van de zes HT-C-010-doelzones bestaat alleen OT al als eigen segment; IT-servers, IT-clients, Security, private services en GNS3 zijn als afzonderlijke zones **PLANNED**, net als Azure en M02.*
 
@@ -65,13 +70,13 @@ De doelarchitectuur scheidt IT-servers, clients, private services, Security/Wazu
 
 De actuele leidende M02-architectuur is [Foundation V1.0](../Labs/M02-Phoenix-Recovery/README.md): herstel van maximaal vier assets uit twee onafhankelijke, versleutelde providers (**PLANNED / NOT BASELINED**). Het [historische ontwerp v0.5.1](../Governance/M02-Phoenix-Recovery/README.md), zichtbaar in figuur B, plaatste een toekomstige recoveryhost **buiten de virtuele labzones** met een zelfstandig offsite-back-uppad. Geen restore-PASS of werkende immutable retentie wordt geclaimd.
 
-De HT-C-010-baseline gebruikt **twee** voorgestelde subscriptions, elk met een eigen VNet: één voor management en één voor private-cloudoefeningen. Azure Arc vereist **op zichzelf geen VNet**. Geen cloudresource of kosten zijn op basis van deze afbeelding geautoriseerd of geïmplementeerd.
+De HT-C-010-baseline gebruikt **twee** voorgestelde subscriptions, elk met een eigen VNet: één voor management en één voor private-cloudoefeningen. Azure Arc vereist **op zichzelf geen VNet**. De twee voorgestelde HT-C-010-omgevingen blijven **PLANNED**. FORGE is de afzonderlijke bouwsteen uit A4. De documentatie vermeldt geen VPN, peering, Arc of hybride koppeling met het lab. Integrale bereikbaarheid is ongetest.
 
 ## 4. Openstaande punten en publicatiebeperkingen
 
 - **TWIJFEL:** `LAB_NET_IP` (Ubuntu) en `DC01_LAB_IP` (Windows Server) zijn op verschillende meetdatums met dezelfde waarde vastgelegd; gelijktijdig conflict niet aangetoond. De waarde blijft privé.
 - **TWIJFEL:** `GNS3_PC1_IP` in de zelfstandige GNS3-test heeft dezelfde waarde als `PFSENSE_LAB_GW_IP`. De netwerken zijn gescheiden; een daadwerkelijke botsing is daarmee niet bewezen en ontstaat pas bij koppeling.
-- **OPEN:** Wazuh-agentingestie, formele AC01–AC03-evidence-review, hersteltest en integrale OT-segmentatietests (AC04/AC07), hersteltests en Azure-toegang.
+- **OPEN:** Wazuh-agentingestie, formele AC01–AC03-evidence-review, de overgedragen herstelproef, integrale OT-segmentatietests (AC04/AC07) en de effectieve Azure-toegang.
 - **DOEL / GEEN AUTO-MIGRATIE:** nieuwe zones, routes, firewallregels of cloudresources vereisen expliciete scope, autorisatie, kostencontrole en relevante positieve/negatieve tests.
 
 **Publicatie:** geen fysieke hostnamen, privérouteradressen, werkelijke IP-/MAC-adressen of private vertalingen; alleen synthetische adressen uit `10.84.0.0/16` en de officiële aliasnamen. Deze gesaneerde illustraties zijn geen audit- of compliancebewijs. Zie [Architecture](README.md) en [publicatiebeleid](../Governance/PUBLICATIEBELEID.md).
@@ -102,8 +107,8 @@ De fysieke VMware-host krijgt geen permanente directe OT-route. Het beperkte web
 
 [Gesaneerd testlog 21 november](../Projectlogboeken/2026-11-21-m04-core-management-segmentatie.md) · [M04 Issue #45](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/45).
 
-**Onderbouwing stroom 7 (27 november).** Op 27 november is vanaf één OT-HMI naar één SIEM via IPv4/TCP getest. TCP/1514 maakte verbinding en leverde een PASS-log op. TCP/1515, TCP/443 en TCP/55000 gaven elk een timeout met bijpassende BLOCK-logs. **P2 TESTED / scoped PASS.** Agentregistratie, eventontvangst en FIM zijn nog open. **AC05 PENDING.** [P2-uitvoeringslog](../Projectlogboeken/2026-11-27-m04-ac05-p2-ot-siem-firewallvalidatie.md).
+**Onderbouwing stroom 7 (27 november).** Op 27 november is vanaf één OT-HMI naar één SIEM via IPv4/TCP getest. TCP/1514 maakte verbinding en leverde een PASS-log op. TCP/1515, TCP/443 en TCP/55000 gaven elk een timeout met bijpassende BLOCK-logs. **P2 TESTED / scoped PASS.** Op dat meetmoment stond de event- en FIM-validatie nog open. **AC05 PENDING.** [P2-uitvoeringslog](../Projectlogboeken/2026-11-27-m04-ac05-p2-ot-siem-firewallvalidatie.md).
 
 ## AC05 P3/P4 · vervolg 27 november
 
-**P3/P4 TESTED / scoped PASS:** één HMI-agent is op de Wazuh-manager geregistreerd en offline vanaf een read-only ISO geïnstalleerd. De pakketstatus is installed; de agentservice is inactive. Sleutelimport, actieve verbinding, eventingestie en FIM blijven **PENDING**. AC05 integraal **PENDING**. Stroom 7 blijft de gerichte HMI→SIEM TCP/1514-verbinding. Geen nieuwe firewalluitzondering of openstelling van de enrollmentpoort. [Uitvoeringslog](../Projectlogboeken/2026-11-27-m04-ac05-p3-p4-offline-agentinstallatie.md).
+**Historische sessiestand. P3/P4 TESTED / scoped PASS:** één HMI-agent is op de Wazuh-manager geregistreerd en offline vanaf een read-only ISO geïnstalleerd. De pakketstatus is installed; de agentservice is inactive. Sleutelimport, actieve verbinding, eventingestie en FIM blijven **PENDING**. AC05 integraal **PENDING**. Stroom 7 blijft de gerichte HMI→SIEM TCP/1514-verbinding. Geen nieuwe firewalluitzondering of openstelling van de enrollmentpoort. [Uitvoeringslog](../Projectlogboeken/2026-11-27-m04-ac05-p3-p4-offline-agentinstallatie.md).
