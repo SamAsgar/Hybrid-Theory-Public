@@ -195,8 +195,8 @@
 <text x="605.4" y="1892" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#c9d1d9">OBSERVED)</text>
 <text x="605.4" y="1909" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#c9d1d9">IPv6 alleen link-local, geen IPv6-default (OBSERVED 5</text>
 <text x="605.4" y="1926" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#c9d1d9">dec.)</text>
-<text x="605.4" y="1943" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">externe DNS-, NTP- en HTTP-proeven geblokkeerd</text>
-<text x="605.4" y="1960" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">(20 nov.)</text>
+<text x="605.4" y="1943" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">PLC: externe DNS- en HTTP-proeven geblokkeerd</text>
+<text x="605.4" y="1960" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">20 nov. · hertest na P2 open · HMI/NTP zie A2</text>
 <text x="500" y="1858" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#3fb950">Modbus TCP/502</text>
 <path d="M419.6 1872 L584.4 1872" stroke="#3fb950" stroke-width="2.5" fill="none" marker-end="url(#m-arrow-3fb950)"/>
 <text x="500" y="1894" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" text-anchor="middle" fill="#9da7b4">rechtstreeks binnen OT,</text>
