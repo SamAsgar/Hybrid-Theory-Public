@@ -15,7 +15,7 @@
 <text x="585.231" y="99.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#d29922">AC09 → M02 PENDING</text>
 <text x="976" y="100" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" text-anchor="end" fill="#9da7b4">Deel 2 van 4 · zie ook A1, A3, A4</text>
 <path d="M20 120 L980 120" stroke="#30363d" stroke-width="1.5" fill="none"/>
-<text x="24" y="148" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#9da7b4">Leesrichting per baan: bron → controlepunt op pfSense → doel. Lijnstijl = status binnen de geteste scope.</text>
+<text x="24" y="148" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#9da7b4">Leesrichting per baan: bron → controlepunt op pfSense → doel. Groen: getest · rood: blokkade · blauw: ingericht · grijs: route open.</text>
 <text x="20" y="176" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#9da7b4">Bron</text>
 <text x="471.2" y="176" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#9da7b4">pfSense</text>
 <text x="720.8" y="176" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#9da7b4">Doel</text>
@@ -84,7 +84,7 @@
 <path d="M250.4 663 L409.2 663" stroke="#f85149" stroke-width="2.2" fill="none" marker-end="url(#m-x-f85149)"/>
 <rect x="415.2" y="649" width="112" height="28" rx="6" fill="#0d1117" stroke="#58a6ff" stroke-width="1"/>
 <text x="471.2" y="668" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" text-anchor="middle" fill="#e6edf3">pfSense LAB</text>
-<text x="332.8" y="655" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#e6edf3">TCP/8080, 22, 44818, ICMP</text>
+<text x="332.8" y="649" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#e6edf3">TCP/8080, 22, 44818, ICMP</text>
 <text x="32" y="706" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#f85149">F09–F12 GEBLOKKEERD · TESTED / scoped PASS (20 nov.) · BLOCK gelogd</text>
 <path d="M20 720 L980 720" stroke="#21262d" stroke-width="1" fill="none"/>
 <rect x="20" y="730" width="230.4" height="46" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
@@ -124,7 +124,7 @@
 <text x="32" y="1020" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#e6edf3">FUXA01 (OT)</text>
 <text x="32" y="1038" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="12" fill="#79c0ff">10.84.70.24/24</text>
 <rect x="720.8" y="1000" width="259.2" height="46" rx="8" fill="#0d1117" stroke="#3fb950" stroke-width="1"/>
-<text x="732.8" y="1020" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#e6edf3">NTP-dienst op pfSense OT</text>
+<text x="732.8" y="1020" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#e6edf3">NTP-dienst op dezelfde OT-interface</text>
 <text x="732.8" y="1038" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="12" fill="#79c0ff">10.84.70.1/24</text>
 <path d="M250.4 1023 L415.2 1023" stroke="#3fb950" stroke-width="2.2" fill="none" marker-end="url(#m-arrow-3fb950)"/>
 <rect x="415.2" y="1009" width="112" height="28" rx="6" fill="#0d1117" stroke="#58a6ff" stroke-width="1"/>
@@ -140,9 +140,9 @@
 <text x="732.8" y="1110" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#e6edf3">OT (IPv6)</text>
 <path d="M250.4 1113 L720.8 1113" stroke="#6e7681" stroke-width="2" fill="none" stroke-dasharray="3 4"/>
 <rect x="415.2" y="1099" width="112" height="28" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1" stroke-dasharray="4 3"/>
-<text x="471.2" y="1118" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" text-anchor="middle" fill="#9da7b4">geen route</text>
+<text x="471.2" y="1118" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" text-anchor="middle" fill="#9da7b4">route open</text>
 <text x="332.8" y="1105" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#e6edf3">IPv6</text>
-<text x="32" y="1156" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#8b949e">F22/F23 NO-ROUTE-VERIFIED (20 nov.) · 5 dec. alleen link-local OBSERVED · handhaving niet getest</text>
+<text x="32" y="1156" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#8b949e">F22/F23 NO-ROUTE-VERIFIED (20 nov.) · 5 dec. OT alleen link-local OBSERVED · handhaving niet getest</text>
 <path d="M20 1170 L980 1170" stroke="#21262d" stroke-width="1" fill="none"/>
 <rect x="20" y="1180" width="230.4" height="46" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
 <text x="32" y="1200" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#e6edf3">Beheer-VM (WAN-SIM)</text>
@@ -166,7 +166,7 @@
 <rect x="415.2" y="1279" width="112" height="28" rx="6" fill="#0d1117" stroke="#58a6ff" stroke-width="1"/>
 <text x="471.2" y="1298" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" text-anchor="middle" fill="#e6edf3">pfSense OT</text>
 <text x="332.8" y="1285" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#e6edf3">TCP/1514 · agent</text>
-<text x="32" y="1336" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#3fb950">P2 PASS (27 nov.) · P5-sessie 1 dec.: agent 002 Active · registerstatus P5 PENDING</text>
+<text x="32" y="1336" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#3fb950">P2 PASS (27 nov.) · P5-sessie 1 dec.: HMI-agent actief · registerstatus P5 PENDING</text>
 <path d="M20 1350 L980 1350" stroke="#21262d" stroke-width="1" fill="none"/>
 <rect x="20" y="1360" width="230.4" height="46" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
 <text x="32" y="1380" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#e6edf3">FUXA01 (OT, HMI)</text>
@@ -176,7 +176,7 @@
 <path d="M250.4 1383 L409.2 1383" stroke="#f85149" stroke-width="2.2" fill="none" marker-end="url(#m-x-f85149)"/>
 <rect x="415.2" y="1369" width="112" height="28" rx="6" fill="#0d1117" stroke="#58a6ff" stroke-width="1"/>
 <text x="471.2" y="1388" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" text-anchor="middle" fill="#e6edf3">pfSense OT</text>
-<text x="332.8" y="1375" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#e6edf3">TCP/1515, 443, 55000</text>
+<text x="332.8" y="1369" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#e6edf3">TCP/1515, 443, 55000</text>
 <text x="32" y="1426" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#f85149">P2 GEBLOKKEERD · scoped PASS (27 nov.) · timeout + BLOCK-log per poort</text>
 <path d="M20 1440 L980 1440" stroke="#21262d" stroke-width="1" fill="none"/>
 <rect x="20" y="1456" width="960" height="188" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
@@ -210,7 +210,7 @@
 <path d="M407.6 1614 L451.6 1614" stroke="#d29922" stroke-width="2.2" fill="none" stroke-dasharray="6 4" marker-end="url(#m-arrow-d29922)"/>
 <text x="461.6" y="1618" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">verificatie open</text>
 <path d="M592.4 1614 L636.4 1614" stroke="#6e7681" stroke-width="2.2" fill="none" stroke-dasharray="3 4"/>
-<text x="646.4" y="1618" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">geen route / los</text>
+<text x="646.4" y="1618" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">route open / los</text>
 <path d="M777.2 1614 L821.2 1614" stroke="#8b949e" stroke-width="2.2" fill="none" stroke-dasharray="6 4" marker-end="url(#m-arrow-8b949e)"/>
 <text x="831.2" y="1618" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">gepland</text>
 <text x="24" y="1662" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#9da7b4">Bronnen: gesaneerde sessielogs, M04-bewijsfasen en de mastertestmatrix (stand 9 december 2026). Synthetische adressen zijn geen werkelijke labwaarden; de vertaling</text>
