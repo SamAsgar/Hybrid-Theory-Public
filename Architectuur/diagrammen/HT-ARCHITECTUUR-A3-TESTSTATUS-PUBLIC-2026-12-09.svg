@@ -150,7 +150,7 @@
 <text x="520" y="1072" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">· negatieve en exclusiviteitsproeven na P2; isolatieregressie F16–F21</text>
 <text x="520" y="1089" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">· IPv6-handhaving en brede LAN IPv6-allow (risk review)</text>
 <text x="520" y="1106" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">· eindbeoordeling NAT-/SSH-uitzonderingen en bronbinding beheerbron</text>
-<text x="520" y="1123" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">· OT-NTP-passregel (5 dec.): configuratiereview open</text>
+<text x="520" y="1123" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">· OT-NTP-passregel (5 dec.) nog niet in het firewallregister</text>
 <rect x="20" y="1189" width="960" height="188" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
 <text x="38" y="1217" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Legenda</text>
 <rect x="38" y="1233" width="72.3712" height="22" rx="11" fill="#0d1117" stroke="#58a6ff" stroke-width="1.2"/>
