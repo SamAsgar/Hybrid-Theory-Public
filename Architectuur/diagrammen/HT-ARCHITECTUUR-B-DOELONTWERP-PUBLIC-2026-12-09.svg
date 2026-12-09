@@ -89,7 +89,7 @@
 <rect x="854" y="493" width="74" height="20" rx="10.0" fill="#0d1117" stroke="#8b949e" stroke-width="1"/>
 <text x="891.0" y="507.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#8b949e" text-anchor="middle">PLANNED</text>
 <text x="418" y="534" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="400" fill="#e6edf3" text-anchor="start">Wazuh SIEM · ontvangt agentverkeer uit alle zones</text>
-<text x="418" y="558" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#9da7b4" text-anchor="start">nu: Wazuh in het LAB, 1 OT-agent (P5-sessie)</text>
+<text x="418" y="558" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#9da7b4" text-anchor="start">nu: Wazuh in het LAB · P5-sessie (1 dec.)</text>
 </g>
 <path d="M340 531.0 L400 531.0" fill="none" stroke="#8b949e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
 <g id="zone-ot">
@@ -127,7 +127,7 @@
 <text x="1030" y="300" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#9da7b4" text-anchor="start">eigen VNet · oefenworkloads</text>
 <text x="1018" y="350" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="start">Azure Arc (free-first): eerst de Linux-server;</text>
 <text x="1018" y="367" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="start">Arc heeft zelf geen VNet nodig.</text>
-<text x="1018" y="394" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#d29922" text-anchor="start">HT-C-010: niets gedeployed · FORGE los (A4)</text>
+<text x="1018" y="394" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#d29922" text-anchor="start">HT-C-010 PLANNED · afzonderlijke FORGE-bouwsteen (A4)</text>
 <text x="1018" y="412" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#9da7b4" text-anchor="start">Twee subscriptions = geautoriseerde ontwerpbaseline</text>
 </g>
 <g id="m02-phoenix-recovery">
@@ -177,7 +177,7 @@
 <text x="48" y="935" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#9da7b4" text-anchor="start">2</text>
 <text x="78" y="935" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="start">Alle zones → Security (Wazuh)</text>
 <text x="330" y="935" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#9da7b4" text-anchor="start">alleen agentverkeer</text>
-<text x="670" y="935" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#8b949e" text-anchor="start">PLANNED · nu 1 OT-agent (1514)</text>
+<text x="670" y="935" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#8b949e" text-anchor="start">PLANNED · TCP/1514 getest (HMI → SIEM)</text>
 <text x="48" y="960" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#9da7b4" text-anchor="start">3</text>
 <text x="78" y="960" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="start">FUXA01 → PLC01</text>
 <text x="330" y="960" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#9da7b4" text-anchor="start">Modbus TCP/502, binnen OT, niet via pfSense</text>
