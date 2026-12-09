@@ -18,7 +18,7 @@
 | Werkpakket | Stand (scoped, geen acceptatie) |
 |---|---|
 | OT-keten AC01–AC03 | Runtime na correctie van de autostart, HMI-uitlezing en geautoriseerd START/STOP op 19 november binnen scope getest; formele bewijsreview open |
-| Segmentatie AC04/AC07 | 24 F-tests en 4 aanvullende registraties (5 december): gerichte blokkades scoped PASS (F09–F19, F24; F13–F15 vanaf een vervangende bron); F01–F08 bestaand getest met reviewvoorbehoud; F20/F21 ontwerpbesluit; F22/F23 geen IPv6-route geverifieerd. Aanvullend: positieve tijdproef naar de OT-firewall scoped PASS (F21-POS); geen resolver op de PLC (F20-CFG) en alleen link-local IPv6 (F22-OBS, F23-OBS) OBSERVED, handhaving niet getest. Historische verdicts blijven staan. Integrale acceptatie open |
+| Segmentatie AC04/AC07 | 24 historische F-records en 4 registraties van 4–5 december: gerichte blokkades scoped PASS (F09–F19, F24; F13–F15 vanaf een vervangende bron); F01–F08 bestaand getest met reviewvoorbehoud; F20/F21 historische externe blokkades met status DESIGN-CONFIRM; F22/F23 NO-ROUTE-VERIFIED. Aanvullend: positieve tijdproef naar de OT-firewall scoped PASS (F21-POS); geen resolver op de PLC (F20-CFG) en alleen link-local IPv6 (F22-OBS, F23-OBS) OBSERVED, handhaving niet getest. Historische verdicts blijven staan. Integrale acceptatie open |
 | Telemetrie AC05 | P1–P4 scoped PASS. Volgens het gedateerde log van 1 december is de agent geauthenticeerd verbonden; de bewijsselectie is op 8 december geïmporteerd (fase 24), intake-review en registratie van P5 blijven PENDING. P6 (FIM van bron tot dashboard) open, zonder bewijs in de repository |
 | Herstel AC09 | Geïsoleerde herstelproef nog niet uitgevoerd; op 5 december overgedragen aan [M02](../M02-Phoenix-Recovery/README.md), status PENDING |
 
@@ -31,9 +31,9 @@
 | M04-AC01 · OpenPLC-runtime | Regulier | OT-procesbesturing | Na gecontroleerde start/reboot draait het bedoelde programma en is de runtime functioneel. | Tests: M04-BOOT-1, M04-BOOT-2, M04-SAFE. Integrale acceptatie open. |
 | M04-AC02 · FUXA-uitlezing | Regulier | OT-procesbesturing | HMI leest bekende PLC-waarde met vastgelegde mapping. Vergelijk waarde aan beide kanten onder dezelfde toestand. | Tests: M04-F25. Integrale acceptatie open. |
 | M04-AC03 · Geautoriseerd schrijven | Regulier | OT-procesbesturing | Geautoriseerde HMI-opdracht doorloopt START→STOP (0→1→0), beide toestanden door PLC-readback bevestigd binnen bedoelde scope. | Tests: M04-START-STOP. Integrale acceptatie open. |
-| M04-AC04 · IT/OT-segmentatie | KO | Netwerksegmentatie | Alle toepasselijke deny-/allow-flows in de goedgekeurde matrix beoordeeld op juiste bron, route en werkelijk matchende regel. Geen ongeautoriseerde flow. | Tests: 22 TEST-rijen (F01–F06, F09–F24). Integrale acceptatie open. |
+| M04-AC04 · IT/OT-segmentatie | KO | Netwerksegmentatie | Alle toepasselijke deny-/allow-flows in de goedgekeurde matrix beoordeeld op juiste bron, route en werkelijk matchende regel. Geen ongeautoriseerde flow. | Testregistratie: 26 TEST-rijen (F01–F06, F09–F24 en F20-CFG, F21-POS, F22-OBS, F23-OBS). Integrale acceptatie open. |
 | M04-AC05 · Geauthenticeerde OT-telemetrie | Regulier | Monitoring | P1–P4 consolideren. P5 handmatig geauthenticeerde agent op bestaande TCP/1514, 1515 geblokkeerd. P6 gecontroleerd event en FIM aantoonbaar van bron tot dashboard; isolatieregressie slaagt. | Tests: M04-AC05-G2, M04-AC05-P1, M04-AC05-P3, M04-AC05-P4, M04-AC05-P2-1514, M04-AC05-P2-1515, M04-AC05-P2-443, M04-AC05-P2-55000, M04-AC05-P5, M04-AC05-P6. Integrale acceptatie open. |
-| M04-AC07 · Routing en beheer | KO | Netwerksegmentatie | Alle positieve en negatieve beheerpaden en retourroutes stemmen overeen met beleid. VMware-eindstand, bronbesluit F13–15, DNS/NTP F20–21 en IPv6/alternatieve routes F22–23 beoordeeld. | Tests: 24 TEST-rijen (F01–F24). Integrale acceptatie open. |
+| M04-AC07 · Routing en beheer | KO | Netwerksegmentatie | Alle positieve en negatieve beheerpaden en retourroutes stemmen overeen met beleid. VMware-eindstand, bronbesluit F13–15, DNS/NTP F20–21 en IPv6/alternatieve routes F22–23 beoordeeld. | Testregistratie: 28 TEST-rijen (F01–F24 en F20-CFG, F21-POS, F22-OBS, F23-OBS). Integrale acceptatie open. |
 | M04-AC09 · Recovery en regressie | KO | Herstel | Herstel afgesproken CORE-baseline geïsoleerd. Controleer configversie, management, PLC/HMI en toepasselijke isolatie na herstel en vergelijk met ouder resultaat. | Tests: M04-RECOVERY. Integrale acceptatie open. |
 
 **Releasegrens — V2 en later:** AC06 (drie subnetten met VPCS-clients in GNS3), AC08 (Suricata naar Wazuh na de M01-capaciteitsgate) en een industriële DMZ.
@@ -45,7 +45,8 @@ Alle criteria staan ook als AC-rij in de [mastertestmatrix](../MASTER-TEST-MATRI
 | Soort | Inhoud | Test-ID's |
 |---|---|---|
 | Geïmplementeerd en gericht getest | OT-interface met default deny; bronbeperkte beheerforwards naar HMI en PLC; één OT→SIEM-conduit op TCP/1514 | F01–F19, F24, AC05-P2-* |
-| Geïmplementeerd, nog niet getest | Agentconfiguratie zonder automatische enrollment; agentautostart **CONFIGURED** (persistentie na reboot niet bevestigd) | AC05-P5 |
+| Connectiviteit binnen sessiescope | HMI-agent geauthenticeerd verbonden op 1 december. [Gesaneerde P5-evidence](M04-Bewijsvoering/24_EXT_AC05_P5_agent_health/README.md) op 8 december geïmporteerd. Intake-review, formele registratie en AC05-acceptatie **PENDING** | AC05-P5 |
+| Geconfigureerd | Agentautostart ingeschakeld. Persistentie na reboot blijft onbeproefd | AC05-P5 |
 | Gepland | FIM-detectie van bron tot dashboard; geïsoleerd CORE-herstel; IPv6-handhaving; IDS (V2) | AC05-P6, RECOVERY, F22–F23 |
 
 ### Lessons learned

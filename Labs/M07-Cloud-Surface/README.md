@@ -32,12 +32,13 @@ Alle criteria staan ook als AC-rij in de [mastertestmatrix](../MASTER-TEST-MATRI
 
 | Soort | Inhoud |
 |---|---|
-| Geïmplementeerd en getest | Het HT-C-010-ontwerp is niet uitgerold. Sinds 7 december bestaat een afzonderlijke cloud-GPU-bouwsteen (FORGE, zie hieronder), zonder koppeling met de labzones. Een voorbeeldtopologie met een gratis Azure-basis is als ontwerp vastgelegd. |
+| Geïmplementeerd en gericht getest | Afzonderlijke cloud-GPU-bouwsteen FORGE met positieve beheerproeven. De documentatie vermeldt geen VPN, peering, Arc of hybride koppeling met het lab. Integrale bereikbaarheid blijft ongetest. |
+| Ontwerp | HT-C-010 en de Azure-voorbeeldtopologie zijn gepland. |
 | Gepland (via de AC's hierboven) | Beheer-MFA en beperkte RBAC; NSG's met negatieve inkomende proef; private storage met encryptie en soft delete; één hybride integratie onder minimale rechten. |
 
 ## Voortgang 7–8 december 2026 · cloud-GPU-bouwsteen (cross-mission M05)
 
-Cloudcompute, netwerk en opslag zijn ingericht als aanvullende bouwsteen; de beheerverbinding en een grafische sessie via een versleutelde tunnel zijn **TESTED (scoped PASS gerapporteerd)**. Een automatische afsluiting is geconfigureerd en een gestopte compute-toestand is eenmalig waargenomen. Werkelijke kosten, teardown, effectieve firewallregels, negatieve toegangsproef, identity, opslag en hybride integratie blijven **PENDING**. Infrastructure as code valt onder V2 en later. Foundation V1.0 blijft **PLANNED · NOT BASELINED**, zonder AC-acceptatie; de criteria hierboven hebben nog geen geregistreerde test. De proeven staan als M07-FORGE-01–04 in de [mastertestmatrix](../MASTER-TEST-MATRIX.csv); de AI-zijde als M05-FORGE-01–04. Architectuur: [diagram A4](../../Architectuur/diagrammen/HT-ARCHITECTUUR-A4-FORGE-CLOUD-AI-PUBLIC-2026-12-09.svg).
+Cloudcompute, netwerk en opslag zijn ingericht. Eén positieve SSH-sleutellogin en één positieve desktoplogin via SSH-tunnel zijn **TESTED (scoped PASS gerapporteerd)**. De desktopdienst is op loopback waargenomen. Wachtwoordbeleid en exclusieve externe toegang blijven open. De browserstart is alleen in het sessielog gerapporteerd. Extern browsen is nog niet beproefd. Automatische afsluiting is geconfigureerd en een gestopte compute-toestand is eenmalig gerapporteerd vóór handmatige start. Werkelijke kosten, teardown, effectieve firewallregels, negatieve toegangsproef, identity, opslag en hybride integratie blijven **PENDING**. Infrastructure as code valt onder V2 en later. Foundation V1.0 blijft **PLANNED · NOT BASELINED**, zonder AC-acceptatie; de criteria hierboven hebben nog geen geregistreerde test. De proeven staan als M07-FORGE-01–04 in de [mastertestmatrix](../MASTER-TEST-MATRIX.csv); de AI-zijde als M05-FORGE-01–04. Architectuur: [diagram A4](../../Architectuur/diagrammen/HT-ARCHITECTUUR-A4-FORGE-CLOUD-AI-PUBLIC-2026-12-09.svg).
 
 ## Bewijs en projectlogs
 

@@ -1,20 +1,20 @@
 # Architectuur | Hybrid-Theory
 
-**Bijgewerkt:** 3 december 2026 (synthetische adressen, [PUB-DEC-004](../Governance/BESLUITENLOG.md#pub-dec-004)); diagrammen stand 9 december 2026 · **Bron:** private architectuur en M04-testmatrix (stand 27 november; diagram A van 15, 20 en 21 november als momentopname bewaard; ontwerp diagram B: 5 november) · **Weergave:** gesaneerd, met synthetische adressen en officiële aliassen.
+**Bijgewerkt:** 9 december 2026 · **Bron:** [publieke mastertestmatrix](../Labs/MASTER-TEST-MATRIX.csv) van 9 december, gedateerde sessielogs en gesaneerde evidence. Diagram B behoudt het doelontwerp van 5 november met statusnotities van 9 december · **Weergave:** gesaneerd, met synthetische adressen en officiële aliassen.
 
-Deze map beschrijft de netwerkarchitectuur van het Hybrid-Theory-lab in twee lagen: wat er nu staat (diagram A) en waar het ontwerp naartoe gaat (diagram B). Adressen worden getoond als **synthetische adressen** uit het documentaire blok `10.84.0.0/16`, met de **officiële alias** als aanvullende naam, bijvoorbeeld `10.84.70.13/24` (`PLC01_OT_IP`). Synthetische adressen zijn geen werkelijke labwaarden en worden in geen enkel labsysteem gebruikt. Prefixen, subnetrelaties, gateways, DHCP-, NAT- en firewallrelaties, poorten en testuitkomsten zijn behouden. De werkelijke waarden en de vertaling blijven privé. Gesaneerde schermafbeeldingen tonen alleen aliassen of maskers, nooit synthetische adressen. Zie het [synthetische adresplan](#12-synthetisch-adresplan-sna).
+Diagram A toont de bestaande labarchitectuur en de afzonderlijke FORGE-cloud. Diagram B toont het doelontwerp HT-C-010. Adressen worden getoond als **synthetische adressen** uit het documentaire blok `10.84.0.0/16`, met de **officiële alias** als aanvullende naam, bijvoorbeeld `10.84.70.13/24` (`PLC01_OT_IP`). Synthetische adressen zijn geen werkelijke labwaarden en worden in geen enkel labsysteem gebruikt. Prefixen, subnetrelaties, gateways, DHCP-, NAT- en firewallrelaties, poorten en testuitkomsten zijn behouden. De werkelijke waarden en de vertaling blijven privé. Gesaneerde schermafbeeldingen tonen alleen aliassen of maskers, nooit synthetische adressen. Zie het [synthetische adresplan](#12-synthetisch-adresplan-sna).
 
 ## 0. In één oogopslag — eenvoudige topologie
 
-Een vereenvoudigd overzicht voor wie snel wil zien hoe het lab is opgebouwd: één labhost, pfSense als centrale firewall en de zones MGMT, LAB en OT, plus het losstaande GNS3-testnet. Het diagram toont synthetische adressen, geen werkelijke adressen; voor details en teststatus zie diagram A1–A3 hieronder.
+Een vereenvoudigd overzicht voor wie snel wil zien hoe het lab is opgebouwd: één labhost, pfSense als centrale firewall, de zones WAN-SIM, MGMT, LAB en OT, het losstaande GNS3-testnet en de afzonderlijke FORGE-cloud. De labadressen zijn synthetisch. Details en teststatus staan in A1–A4.
 
-![Hybrid-Theory — eenvoudige netwerktopologie: labhost, pfSense, zones MGMT, LAB en OT en het losstaande GNS3-testnet, stand 9 december 2026](diagrammen/HT-TOPOLOGIE-EENVOUDIG-PUBLIC-2026-12-09.svg)
+![Hybrid-Theory — eenvoudige netwerktopologie: labhost, pfSense, zones WAN-SIM, MGMT, LAB en OT, het losstaande GNS3-testnet en de afzonderlijke FORGE-cloud, stand 9 december 2026](diagrammen/HT-TOPOLOGIE-EENVOUDIG-PUBLIC-2026-12-09.svg)
 
 *Figuur 0.* Illustratie, geen testbewijs. [SVG](diagrammen/HT-TOPOLOGIE-EENVOUDIG-PUBLIC-2026-12-09.svg) · [PNG, hoge resolutie](diagrammen/HT-TOPOLOGIE-EENVOUDIG-PUBLIC-2026-12-09.png)
 
 ## 1. Diagram A — huidige geïmplementeerde architectuur (9 december 2026)
 
-Diagram A bestaat uit vier delen, zodat de tekst op schermbreedte leesbaar blijft. Alle drie zijn **architectuurillustraties**, geen testbewijs en geen live-meting. Ze tonen synthetische adressen, geen werkelijke adressen.
+Diagram A bestaat uit vier delen. Alle vier zijn **architectuurillustraties** van gedateerde registraties. A1–A3 gebruiken synthetische labadressen en officiële aliassen. A4 gebruikt abstracte FORGE-netwerklabels.
 
 **A1 · Topologie en zones:** thuisnetwerk, labhost, pfSense-interfaces en de componenten per zone.
 
@@ -22,19 +22,19 @@ Diagram A bestaat uit vier delen, zodat de tekst op schermbreedte leesbaar blijf
 
 *Figuur 1a.* [SVG](diagrammen/HT-ARCHITECTUUR-A1-TOPOLOGIE-PUBLIC-2026-12-09.svg) · [PNG, hoge resolutie](diagrammen/HT-ARCHITECTUUR-A1-TOPOLOGIE-PUBLIC-2026-12-09.png)
 
-**A2 · Beheerpaden en OT-zonegrens:** per verkeersstroom de bron, het controlepunt op pfSense, het doel en de teststatus van 20–27 november.
+**A2 · Beheerpaden en OT-zonegrens:** per verkeersstroom de bron, het controlepunt op pfSense, het doel, de configuratie en de gescopeerde teststatus tot en met 5 december.
 
 ![Hybrid-Theory — diagram A2: beheerpaden en OT-zonegrens per verkeersstroom, stand 9 december 2026](diagrammen/HT-ARCHITECTUUR-A2-BEHEER-EN-ZONEGRENZEN-PUBLIC-2026-12-09.svg)
 
 *Figuur 1b.* [SVG](diagrammen/HT-ARCHITECTUUR-A2-BEHEER-EN-ZONEGRENZEN-PUBLIC-2026-12-09.svg) · [PNG, hoge resolutie](diagrammen/HT-ARCHITECTUUR-A2-BEHEER-EN-ZONEGRENZEN-PUBLIC-2026-12-09.png)
 
-**A3 · Teststatus, acceptatie en legenda:** tabel F09–F24, missie- en acceptatiestatus en legenda.
+**A3 · Teststatus, acceptatie en legenda:** overzicht van relevante F-tests, AC05- en herstelstatus, en legenda.
 
 ![Hybrid-Theory — diagram A3: teststatus, acceptatie en legenda, stand 9 december 2026](diagrammen/HT-ARCHITECTUUR-A3-TESTSTATUS-PUBLIC-2026-12-09.svg)
 
 *Figuur 1c.* [SVG](diagrammen/HT-ARCHITECTUUR-A3-TESTSTATUS-PUBLIC-2026-12-09.svg) · [PNG, hoge resolutie](diagrammen/HT-ARCHITECTUUR-A3-TESTSTATUS-PUBLIC-2026-12-09.png) · Dezelfde inhoud in één groot overzicht: [SVG](diagrammen/HT-ARCHITECTUUR-A-HUIDIG-PUBLIC-2026-12-09.svg) · [PNG](diagrammen/HT-ARCHITECTUUR-A-HUIDIG-PUBLIC-2026-12-09.png)
 
-**A4 · FORGE cloud- en AI-runtime:** afzonderlijke cloudomgeving (M05 × M07) zonder VPN, peering of koppeling met de labzones; geplande onderdelen grijs en gestippeld.
+**A4 · FORGE cloud- en AI-runtime:** afzonderlijke cloudomgeving (M05 × M07). De beschikbare documentatie vermeldt geen VPN, peering, Azure Arc of hybride koppeling. Integrale bereikbaarheid tussen FORGE en de labzones blijft ongetest. Geplande onderdelen zijn grijs en gestippeld.
 
 ![Hybrid-Theory — diagram A4: FORGE cloud- en AI-runtime, stand 9 december 2026](diagrammen/HT-ARCHITECTUUR-A4-FORGE-CLOUD-AI-PUBLIC-2026-12-09.svg)
 
@@ -45,13 +45,13 @@ Diagram A bestaat uit vier delen, zodat de tekst op schermbreedte leesbaar blijf
 - **Eén VMware-host, vier netwerken achter pfSense:** WAN-SIM (VMware NAT), MGMT (host-only beheer), LAB en OT. Alle vier zijn **IMPLEMENTED**.
 - **FUXA01 praat rechtstreeks met PLC01** via Modbus TCP/502. Beide staan in hetzelfde OT-subnet, dus dit verkeer loopt niet via de pfSense-router en zegt niets over de grens naar andere zones.
 - **Fysieke grens:** de labhost staat in het thuisnetwerk, dat buiten de labscope valt. WAN-SIM gaat via VMware NAT en de fysieke uplink naar buiten; NAT is geen isolatiegarantie.
-- **Beheerpad:** de aangewezen beheerbron bereikt via het host-only segment `PFSENSE_MGMT_IP`. Twee bronbeperkte LAN-forwards geven alleen toegang tot de OpenPLC-webdienst (TCP/8080) en de FUXA-webdienst (TCP/1881); dat is geen vrije toegang tot OT. Een directe route van de beheerhost naar `PLC01_OT_IP` koos de fysieke uplink; een geautoriseerd direct pad (F13–F15) is een ontwerpbesluit en **PENDING / DESIGN-CONFIRM**.
-- **Zonegrens OT (gescopeerd, 20 november):** LAB→PLC01 (F09–F12) en OT→beheer, firewall en externe HTTP (F16–F19) zijn met gelogde blokkades **TESTED / scoped PASS**. DNS/NTP vanuit OT is geblokkeerd waargenomen, maar het ontwerp voor toegestane bronnen is **DESIGN-CONFIRM** (F20/F21). IPv6 is **NO-ROUTE-VERIFIED** binnen de geïnspecteerde topologie (F22/F23), geen IPv6-firewall-PASS. Op 21 november kreeg F24 voor TCP/502 en TCP/8080 **scoped PASS**.
-- **Gepland, niet operationeel:** Wazuh OT-telemetrie (AC05 **PENDING**), Suricata IDS (AC08 **PLANNED**) en GNS3-schaaluitwerking (AC06 **PLANNED**).
+- **Beheerpad:** via het host-only segment bereikt de aangewezen bron `PFSENSE_MGMT_IP`. De bronbeperkte LAN-forwards betreffen OpenPLC-web, FUXA-web, het Wazuh-dashboard en tijdelijke FUXA-SSH. F13–F15 blokkeerden drie directe PLC-verbindingen vanaf een vervangende beheer-VM. Formele bronacceptatie en bewijsreview blijven **PENDING**.
+- **Zonegrens OT (gescopeerd, 20 november):** LAB→PLC01 (F09–F12) en OT→beheer, firewall en externe HTTP (F16–F19) zijn met gelogde blokkades **TESTED / scoped PASS**. De historische externe DNS- en NTP-proeven zijn geblokkeerd (F20/F21, **DESIGN-CONFIRM**). F20-CFG registreert een PLC zonder resolver. F21-POS documenteert geslaagde tijdsynchronisatie met pfSense OT voor één HMI en één meetmoment. F22/F23 behouden **NO-ROUTE-VERIFIED** voor de historische proeven. F22-OBS/F23-OBS leggen link-local IPv6 zonder default-route in de bekeken OT-opstelling vast. Firewallhandhaving blijft open. Op 21 november kreeg F24 voor TCP/502 en TCP/8080 **scoped PASS**.
+- **Wazuh:** P2 bevestigt TCP/1514 van HMI naar SIEM en gerichte blokkades op de drie geteste andere poorten. De agent was in de P5-sessie geauthenticeerd verbonden. Bewijsimport is voltooid. Registratie, rebootpersistentie, P6 en AC05-acceptatie blijven open. Suricata IDS (AC08) en GNS3-schaaluitwerking (AC06) blijven **PLANNED**.
 - **Het GNS3-testnet staat los** van pfSense en het thuisnetwerk.
 - **M04-CORE is IN PROGRESS:** AC01–AC03 historisch **scoped PASS**; AC04 (integrale segmentatie), AC05 en AC07 (volledige allow/deny-matrix) **PENDING**; AC06 en AC08 **PLANNED**.
 
-De verkeersstromen met hun teststatus staan in [Netwerkontwerp §1.1](NETWERKONTWERP.md#11-huidige-verkeersstromen-stand-21-november-2026).
+De verkeersstromen met hun teststatus staan in [Netwerkontwerp §1.1](NETWERKONTWERP.md#11-huidige-verkeersstromen-stand-9-december-2026).
 
 ### 1.1 Componenten, zones en officiële aliassen
 
@@ -117,7 +117,7 @@ Volgens eigenaarbesluit [PUB-DEC-004](../Governance/BESLUITENLOG.md#pub-dec-004)
 
 - **Bestaande netwerken (diagram A):** WAN-SIM, MGMT, LAB en OT zijn **IMPLEMENTED**.
 - **HT-C-010-doelzones:** van de zes doelzones bestaat alleen OT al als eigen segment. IT-servers, IT-clients, Security, private services en GNS3 zijn als afzonderlijke zones **PLANNED**; hun systemen staan nu in het LAB of in het losstaande GNS3-testnet.
-- **Azure:** de ontwerpbaseline bevat **twee** voorgestelde subscriptions, elk met een eigen VNet. Niets is gedeployed. **PLANNED.**
+- **Azure:** de ontwerpbaseline bevat **twee** voorgestelde subscriptions, elk met een eigen VNet. De HT-C-010-resources blijven **PLANNED**. De bestaande FORGE-bouwsteen staat in A4.
 - **M02 Phoenix Recovery:** de actuele leidende architectuur is [Foundation V1.0](../Labs/M02-Phoenix-Recovery/README.md): herstel van maximaal vier assets uit twee onafhankelijke, versleutelde providers. De recoveryserver buiten de labzones in diagram B komt uit het historische ontwerp v0.5.1. Geen restore getest. **PLANNED / NOT BASELINED.**
 
 De doelverbindingen staan in [Netwerkontwerp §2](NETWERKONTWERP.md#2-ht-c-010-doelarchitectuur-en-toekomstige-netwerkgrenzen).
@@ -129,11 +129,11 @@ De doelverbindingen staan in [Netwerkontwerp §2](NETWERKONTWERP.md#2-ht-c-010-d
 | VMware en pfSense | Host met meerdere VM's; pfSense met vier interfaces (WAN, MGMT, LAB, OT); gerichte LAB-, DHCP- en firewallproeven | Integrale segmentatie (AC04) en volledige allow/deny-matrix (AC07) |
 | Windows Server en Windows 11 | AD DS, DNS/SRV, domain join, testlogin en GPO binnen afgebakende scope | Hardening, redundantie en herstelbaarheid |
 | Ubuntu en Cockpit | Linuxbeheer en beperkte beheertoegang getest | Actuele interfacestatus, private services, optionele Azure Arc-agent |
-| Wazuh SIEM | Manager/indexer/dashboard gestart, dashboardlogin bereikt | Actieve agentverbinding, agentingestie, detectie en een eigen Security-zone (vóór P3 0 geregistreerde remote agents) |
+| Wazuh SIEM | Manager/indexer/dashboard gestart, dashboardlogin bereikt | P5-verbinding op 1 december gezien. Registratie, rebootpersistentie, eventingestie, detectie en eigen Security-zone blijven open |
 | GNS3 en Wireshark | Gescheiden VPCS-switch-test met ARP/ICMP | Uitgebreid netwerk, isolatie en routevalidatie |
 | FUXA01 en PLC01 (OT) | Beide in OT; na correctie start OpenPLC bij een tweede PLC01-reboot automatisch in RUN-modus; FUXA herverbindt en een START→STOP-cyclus met PLC-readback is op 19 november **TESTED / scoped PASS** | Formele eigenaarreview AC01–AC03, authenticatie/TLS, integrale OT-segmentatie (AC04/AC07) en hersteltest |
 | Phoenix Recovery M02 | Foundation V1.0: herstel uit twee onafhankelijke providers ontworpen | Herstelvalidatie, provideronafhankelijkheid en restoretest; **PLANNED / NOT BASELINED** |
-| Azure / Entra / Arc | Architectuurvoorstel | Twee afzonderlijke subscriptions/VNets, kostenreview en deployment |
+| Azure / Entra / Arc | HT-C-010-architectuurvoorstel. Afzonderlijke FORGE-bouwsteen met gescopeerde SSH-, desktop- en runtimeproeven | HT-C-010-deployment, effectieve toegangsregels, negatieve toegangstest, integrale bereikbaarheid, kosten en teardown |
 
 **Bewijsregel:** een geïnstalleerde VM of werkend dashboard is niet automatisch een voltooide securitycontrole. Losse tests gelden alleen binnen hun gedocumenteerde scope.
 
@@ -149,13 +149,13 @@ In de private M04-engineeringlogs is een eerste mislukte PLC-autostart vastgeleg
 
 **Openstaande architectuurrisico's:** brede LAN IPv4-/IPv6-allowregels, NAT-/beheeruitzonderingen, IPv6 en alternatieve routes, UDP-egress, verificatie van configuratieback-up en herstelbaarheid. De verkorte testwerkwijze van 20 november verandert de acceptatie-eisen **niet**. [Fase-20-evidence](../Labs/M04-Network-Citadel/M04-Bewijsvoering/20_OT_segmentation_and_regression/README.md) · [Netwerkontwerp](NETWERKONTWERP.md).
 
-Diagram A heeft peildatum 27 november en verwerkt de CORE C2-deeltests, de C3-managementtests en de AC05-stappen P1–P4 als gescopeerde status. De figuur is **geen live-testmeting** en geen primaire evidence.
+De diagrammen van 9 december verwerken de historische CORE C2/C3-proeven, de P5-bewijsimport, de F20–F23-registraties van 4–5 december en de AC09-overdracht. De gekoppelde sessielogs en bewijsindices geven per proef de meetgrenzen.
 
 ## 5. Historische figuren
 
 De [publieke figuur van 5 november 2026](diagrammen/HT-NETWERKARCHITECTUUR-PUBLIC-2026-11-05.svg) blijft als historische weergave bewaard. Ze dateert van vóór de OT-migratie, toont OpenPLC nog als gepland en gebruikt aliasnamen die niet de officiële zijn.
 
-De versies van 15 november, [diagram A](diagrammen/HT-ARCHITECTUUR-A-HUIDIG-PUBLIC-2026-11-15.svg) en [diagram B](diagrammen/HT-ARCHITECTUUR-B-DOELONTWERP-PUBLIC-2026-11-15.svg), blijven ongewijzigd bewaard als gedateerde weergave van die stand. De versie van diagram A van 20 november ([overzicht](diagrammen/HT-ARCHITECTUUR-A-HUIDIG-PUBLIC-2026-11-20.svg), [A1](diagrammen/HT-ARCHITECTUUR-A1-TOPOLOGIE-PUBLIC-2026-11-20.svg), [A2](diagrammen/HT-ARCHITECTUUR-A2-BEHEER-EN-ZONEGRENZEN-PUBLIC-2026-11-20.svg), [A3](diagrammen/HT-ARCHITECTUUR-A3-TESTSTATUS-PUBLIC-2026-11-20.svg), [eenvoudig](diagrammen/HT-TOPOLOGIE-EENVOUDIG-PUBLIC-2026-11-20.svg)) blijft eveneens als momentopname bewaard, net als de versie van 21 november ([overzicht](diagrammen/HT-ARCHITECTUUR-A-HUIDIG-PUBLIC-2026-11-21.svg), [A1](diagrammen/HT-ARCHITECTUUR-A1-TOPOLOGIE-PUBLIC-2026-11-21.svg), [A2](diagrammen/HT-ARCHITECTUUR-A2-BEHEER-EN-ZONEGRENZEN-PUBLIC-2026-11-21.svg), [A3](diagrammen/HT-ARCHITECTUUR-A3-TESTSTATUS-PUBLIC-2026-11-21.svg), [eenvoudig](diagrammen/HT-TOPOLOGIE-EENVOUDIG-PUBLIC-2026-11-21.svg)). De versie van 27 november (A, A1–A3, eenvoudig) en diagram B van 20 november blijven eveneens ongewijzigd bewaard. Gebruik voor de actuele situatie diagram A en B van 9 december 2026.
+De versies van 15 november, [diagram A](diagrammen/HT-ARCHITECTUUR-A-HUIDIG-PUBLIC-2026-11-15.svg) en [diagram B](diagrammen/HT-ARCHITECTUUR-B-DOELONTWERP-PUBLIC-2026-11-15.svg), blijven ongewijzigd bewaard als gedateerde weergave van die stand. De versie van diagram A van 20 november ([overzicht](diagrammen/HT-ARCHITECTUUR-A-HUIDIG-PUBLIC-2026-11-20.svg), [A1](diagrammen/HT-ARCHITECTUUR-A1-TOPOLOGIE-PUBLIC-2026-11-20.svg), [A2](diagrammen/HT-ARCHITECTUUR-A2-BEHEER-EN-ZONEGRENZEN-PUBLIC-2026-11-20.svg), [A3](diagrammen/HT-ARCHITECTUUR-A3-TESTSTATUS-PUBLIC-2026-11-20.svg), [eenvoudig](diagrammen/HT-TOPOLOGIE-EENVOUDIG-PUBLIC-2026-11-20.svg)) blijft eveneens als momentopname bewaard, net als de versie van 21 november ([overzicht](diagrammen/HT-ARCHITECTUUR-A-HUIDIG-PUBLIC-2026-11-21.svg), [A1](diagrammen/HT-ARCHITECTUUR-A1-TOPOLOGIE-PUBLIC-2026-11-21.svg), [A2](diagrammen/HT-ARCHITECTUUR-A2-BEHEER-EN-ZONEGRENZEN-PUBLIC-2026-11-21.svg), [A3](diagrammen/HT-ARCHITECTUUR-A3-TESTSTATUS-PUBLIC-2026-11-21.svg), [eenvoudig](diagrammen/HT-TOPOLOGIE-EENVOUDIG-PUBLIC-2026-11-21.svg)). De versie van 27 november (A, A1–A3, eenvoudig) en [diagram B van 20 november](diagrammen/HT-ARCHITECTUUR-B-DOELONTWERP-PUBLIC-2026-11-20.svg) blijven als historische momentopnamen beschikbaar. Gebruik voor de actuele situatie diagram A en B van 9 december 2026.
 
 ## 6. Documentatie en governance
 

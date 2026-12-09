@@ -55,4 +55,4 @@ De technische architectuurbaseline blijft een VMware/pfSense-omgeving met WAN-SI
 
 ## Actualisatie 9 december 2026 · diagrammen
 
-Actuele architectuurillustraties: [Architectuur, stand 9 december](README.md) (eenvoudig, A1–A4 inclusief de afzonderlijke cloud-GPU-bouwsteen, diagram B). Die bouwsteen heeft geen VPN, peering of koppeling met de labzones; het HT-C-010-ontwerp blijft PLANNED en ongewijzigd. Geen baseline- of acceptatiewijziging.
+De [architectuurillustraties van 9 december](README.md) omvatten Figure 0, A1–A4 en diagram B. A4 toont FORGE als afzonderlijke cloud-GPU-bouwsteen. De documentatie vermeldt geen VPN, peering, Arc of hybride koppeling met de labzones. Integrale bereikbaarheid tussen beide omgevingen blijft ongetest. Diagram B behoudt het HT-C-010-doelontwerp als **PLANNED**.
