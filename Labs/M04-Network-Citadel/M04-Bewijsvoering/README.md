@@ -29,5 +29,6 @@ Deze map bevat **24 fasen (01–22, 24 en 26)** met gesaneerd publiek bewijsmate
 - [22 · LAN- en WAN-proeven naar OT](22_CORE_C3_LAN_WAN_OT/README.md)
 - [24 · AC05 P5 agentverbinding en gezondheid](24_EXT_AC05_P5_agent_health/README.md)
 - [26 · F21 tijdsynchronisatie via pfSense OT](26_CORE_F21_time_sync/README.md)
+- [27 · OT-regressie, tijdbron en negatieve proeven F19–F21](27_CORE_OT_regression/README.md)
 
 **Bewijsgrens:** screenshots en losse deeltests betekenen geen integrale missieacceptatie.

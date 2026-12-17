@@ -27,5 +27,6 @@ Deze galerij is bewust in **24 pagina's** verdeeld. GitHub hoeft niet alle 354 a
 - **38× LAN- en WAN-proeven (21 november)** · [Bekijk galerij en OT-pcap](M04-Bewijsvoering/22_CORE_C3_LAN_WAN_OT/README.md)
 - **2× AC05 P5 agentverbinding en gezondheid (1 december)** · [Bekijk galerij](M04-Bewijsvoering/24_EXT_AC05_P5_agent_health/README.md)
 - **2× F21 tijdsynchronisatie via pfSense OT (5 december)** · [Bekijk galerij](M04-Bewijsvoering/26_CORE_F21_time_sync/README.md)
+- **13× OT-regressie, tijdbron en F19–F21 (15 december)** · [Bekijk galerij](M04-Bewijsvoering/27_CORE_OT_regression/README.md)
 
 [Terug naar hoofdindex](M04-EVIDENCE-INDEX.md)

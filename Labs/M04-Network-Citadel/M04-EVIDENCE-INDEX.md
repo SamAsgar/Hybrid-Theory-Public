@@ -1,7 +1,7 @@
 # M04 Network Citadel | Evidence-index
 
-**Periode:** 30 oktober t/m 5 december 2026  
-**Inhoud:** 359 beeldregistraties · 354 aanwezige gesaneerde PNG-afgeleiden (vier dubbele of laagwaardige beelden zijn bij de curatie 3 december 2026 uit publicatie gehaald; hun registratie blijft staan) · 24 fasen (01–22, 24 en 26) · één aanvullende OT-pcap  
+**Periode:** 30 oktober t/m 15 december 2026  
+**Inhoud:** 372 beeldregistraties · 367 aanwezige gesaneerde PNG-afgeleiden (vier dubbele of laagwaardige beelden zijn bij de curatie 3 december 2026 uit publicatie gehaald; hun registratie blijft staan) · 25 fasen (01–22, 24, 26 en 27) · één aanvullende OT-pcap  
 **Status:** vastgelegd bewijs, niet gelijk aan voltooiing van alle acceptatiecriteria.  
 **Repository:** PUBLIC. Alleen gesaneerde afgeleiden; de originelen blijven uitsluitend privé. Zie [saneringsrapport](M04-SANITIZATION-REPORT.md).
 
@@ -35,6 +35,7 @@ De datum is ontleend aan de bestandsnaam. De aanduidingen `CONFIG`, `TROUBLESHOO
 | CORE C3 LAN- en WAN-proeven, 21 november | 38 | [Bekijk beelden](M04-Bewijsvoering/22_CORE_C3_LAN_WAN_OT/README.md) |
 | AC05 P5 agentverbinding en gezondheid, 1 december | 2 | [Bekijk beelden](M04-Bewijsvoering/24_EXT_AC05_P5_agent_health/README.md) |
 | F21 tijdsynchronisatie via pfSense OT, 5 december | 2 | [Bekijk beelden](M04-Bewijsvoering/26_CORE_F21_time_sync/README.md) |
+| OT-regressie, tijdbron en F19–F21, 15 december | 13 | [Bekijk beelden](M04-Bewijsvoering/27_CORE_OT_regression/README.md) |
 
 ## Individueel evidence-register
 
@@ -426,6 +427,24 @@ Fasenummer 23 heeft geen publieke beelden; 25 is niet in gebruik. De nummering v
 |---|---|---|---|
 | M04-20261205-021 | TEST | [Beeld 01](M04-Bewijsvoering/26_CORE_F21_time_sync/01-f21-fuxa01-timesync-via-pfsense.png) | FUXA01: tijdsynchronisatie via pfSense OT |
 | M04-20261205-022 | LOG | [Beeld 02](M04-Bewijsvoering/26_CORE_F21_time_sync/02-f21-pfsense-firewalllog-ntp-pass.png) | pfSense: NTP-passlog van FUXA01 |
+
+### Fase 27 · 15 december
+
+| ID | Type | Beeld | Onderwerp |
+|---|---|---|---|
+| M04-20261215-003 | TEST | [Beeld 01](M04-Bewijsvoering/27_CORE_OT_regression/01-ac05-wazuh-diensten-en-agent-actief.png) | Wazuh-server: diensten en agent FUXA01 actief |
+| M04-20261215-004 | TEST | [Beeld 02](M04-Bewijsvoering/27_CORE_OT_regression/02-ac05-fuxa01-container-tijd-en-netwerk.png) | FUXA01: agent, container, tijd en netwerk |
+| M04-20261215-016 | TEST | [Beeld 03](M04-Bewijsvoering/27_CORE_OT_regression/03-plc01-timesync-via-pfsense.png) | PLC01: tijdsynchronisatie via pfSense OT |
+| M04-20261215-017 | LOG | [Beeld 04](M04-Bewijsvoering/27_CORE_OT_regression/04-plc01-pfsense-firewalllog-ntp-pass.png) | pfSense: NTP-passlog van PLC01 |
+| M04-20261215-018 | TEST | [Beeld 05](M04-Bewijsvoering/27_CORE_OT_regression/05-openplc-dashboard-running.png) | OpenPLC: dashboard Running |
+| M04-20261215-025 | TEST | [Beeld 06](M04-Bewijsvoering/27_CORE_OT_regression/06-fuxa-modbus-verbinding-plc01.png) | FUXA: Modbus-verbinding naar PLC01 |
+| M04-20261215-031 | CONFIG | [Beeld 07](M04-Bewijsvoering/27_CORE_OT_regression/07-pfsense-ot-regels.png) | pfSense: regels op de OT-interface |
+| M04-20261215-037 | TEST | [Beeld 08](M04-Bewijsvoering/27_CORE_OT_regression/08-f19-plc01-http-timeout.png) | F19: HTTP van PLC01 naar internet faalt |
+| M04-20261215-038 | LOG | [Beeld 09](M04-Bewijsvoering/27_CORE_OT_regression/09-f19-pfsense-firewalllog-http-block.png) | pfSense: HTTP-blocks van PLC01 |
+| M04-20261215-039 | TEST | [Beeld 10](M04-Bewijsvoering/27_CORE_OT_regression/10-f20-plc01-dns-timeout.png) | F20: DNS van PLC01 naar internet faalt |
+| M04-20261215-040 | LOG | [Beeld 11](M04-Bewijsvoering/27_CORE_OT_regression/11-f20-pfsense-firewalllog-dns-block.png) | pfSense: DNS-block van PLC01 |
+| M04-20261215-042 | TEST | [Beeld 12](M04-Bewijsvoering/27_CORE_OT_regression/12-f21-fuxa01-netcat-ntp-extern.png) | F21: FUXA01 stuurt UDP/123 naar internet |
+| M04-20261215-043 | LOG | [Beeld 13](M04-Bewijsvoering/27_CORE_OT_regression/13-f21-pfsense-firewalllog-ntp-block.png) | pfSense: NTP-block van FUXA01 |
 
 ## Acceptatie en audittrail
 
