@@ -130,7 +130,7 @@ De [fase-21-reeks](M04-Bewijsvoering/21_CORE_C2_firewall_and_isolation/README.md
 
 [Fase 22 · 38 beelden met beschrijvingen, manifest en OT-pcap](M04-Bewijsvoering/22_CORE_C3_LAN_WAN_OT/README.md)
 
-[Fase 24 · AC05 P5, twee beelden](M04-Bewijsvoering/24_EXT_AC05_P5_agent_health/README.md) · [Fase 26 · F21 tijdsynchronisatie, twee beelden](M04-Bewijsvoering/26_CORE_F21_time_sync/README.md)
+[Fase 24 · AC05 P5, twee beelden](M04-Bewijsvoering/24_EXT_AC05_P5_agent_health/README.md) · [Fase 26 · F21 tijdsynchronisatie, twee beelden](M04-Bewijsvoering/26_CORE_F21_time_sync/README.md) · [Fase 27 · OT-regressie en F19–F21, dertien beelden](M04-Bewijsvoering/27_CORE_OT_regression/README.md)
 
 ## AC05 · vervolg op de vaste SIEM-reservering
 
