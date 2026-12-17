@@ -7,7 +7,7 @@
 **Onderzoeksdatum:** 12 september 2021  
 **Scriptieresultaat:** 73/100 (uit het aangeleverde academische resultatenoverzicht)
 
-> Dit is een compacte, portfolio-gerichte **inhoudsbeschrijving van mijn eigen scriptie**, geen vervanging voor de volledige tekst. De volledige PDF staat inmiddels in deze GitHub-repository; de inhoudelijke privacy-/publicatiecontrole van de geüploade PDF is nog **OPEN**.
+> Dit is een compacte, portfolio-gerichte **inhoudsbeschrijving van mijn eigen scriptie**, geen vervanging voor de volledige tekst. [Lees de volledige scriptie (PDF)](Dissertation_ShamirAsgarali_SystemicRisk_2021_NorthumbriaUniversity.pdf).
 
 ## Onderzoeksvraag
 
@@ -51,13 +51,13 @@ Deze uitkomsten zijn **historische onderzoeksresultaten van een afgebakende data
 
 ## Academische bewijsstukken
 
-**Bestandsaanwezigheid (02-11-2026, geverifieerd via GitHub):**
+**Bestanden:**
 
-- `Dissertation_ShamirAsgarali_SystemicRisk_2021_NorthumbriaUniversity.pdf` — PDF aanwezig.
-- `Northumbria MSc Degree (sanitized).png` — academische afbeelding aanwezig.
-- `Screenshot 2026-11-01 234958.png` — academische afbeelding aanwezig.
+- [Volledige scriptie (PDF)](Dissertation_ShamirAsgarali_SystemicRisk_2021_NorthumbriaUniversity.pdf)
+- [Diploma, gesaneerd (PNG)](Northumbria%20MSc%20Degree%20%28sanitized%29.png)
+- [Studieoverzicht, uittreksel scriptiemodule (PNG)](Screenshot%202026-11-01%20234958.png)
 
-De eerdere lijst met voorbereide `PUBLIC_REDACTED`-bestandsnamen verwees naar **niet-aanwezige bestandsnamen** en is vervangen door de werkelijk geüploade bestanden. **Aanwezig betekent niet aantoonbaar gesaneerd.** De PDF en PNG's moeten nog op pixels, PDF-inhoud, metadata en historische versies worden beoordeeld. Vanwege die openstaande review is hier nog geen afzonderlijke downloadlink toegevoegd.
+Het studentnummer is gesaneerd in de PDF en op het diploma. De grenzen van die controle staan bij de [publicatiecontrole](README.md).
 
 **Bronvermelding:** Asgarali, S. (2021). *The resilience of the European economy during COVID-19, the global financial crisis, and the sovereign debt crisis*. MSc dissertation, Northumbria University.
 
