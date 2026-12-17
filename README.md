@@ -101,3 +101,5 @@ This repository holds four kinds of material:
 ## Portfolio
 
 [Bekijk geselecteerde onderzoeksrapporten](Portfolio/README.md) · [Labs en technische bewijsvoering](Labs/README.md).
+
+**Academisch fundament.** Mijn MSc-scriptie (Northumbria University, 2021) over systemisch risico en volatiliteitsspreiding is de inspiratiebron voor het onderzoek naar afhankelijkheden in dit lab. [Academische referenties](Onderzoek/Academische-Referenties/README.md).
