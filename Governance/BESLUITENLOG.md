@@ -84,3 +84,19 @@ M05-uitvoering **PENDING**, MS01 **NOT ACHIEVED**, exitcriteria **DRAFT**, CAT/A
 4. **OCAP — onafhankelijke audit op eigenaarbevel.** Een onafhankelijke audit vindt uitsluitend plaats op expliciet bevel van Sam, door een ander AI-systeem dan de uitvoerder. De auditor adviseert **PASS**, **CONDITIONAL PASS** of **FAIL** en wijzigt, commit of merget niets zonder afzonderlijke opdracht. Sam beslist over acceptatie en merge. Er zijn geen autonome reviewrondes of procedurele stop-gates.
 
 **Status:** dit besluit is geen publicatieautorisatie en wijzigt geen testverdicts, acceptatiecriteria, live configuratie of repository-instellingen. Eerdere publicatiebesluiten en het open restrisico rond historische publicaties blijven ongewijzigd.
+
+<a name="pub-dec-005"></a>
+
+## PUB-DEC-005 | 25-12-2026 | Synthetische MAC- en IPv6-adressen en internetadressen
+
+**Besluit van Sam (25-12-2026), hier gesaneerd weergegeven.** Dit breidt [PUB-DEC-004](#pub-dec-004) punt 1 uit.
+
+1. **MAC.** Synthetische MAC-adressen komen uit `00:00:5E:00:53:00` t/m `00:00:5E:00:53:FF` (documentatiereeks, RFC 9542). De alias blijft de naam.
+2. **MAC niet gemeten.** Elke interface in een topologie krijgt een eigen synthetische MAC. Is de echte MAC niet vastgelegd, dan staat er "niet gemeten" bij. De echte MAC wordt nergens uit afgeleid.
+3. **IPv6 link-local.** Alleen voor waargenomen adressen. De synthetische waarde is de EUI-64-vorm van de synthetische MAC van dezelfde interface. Een adres dat niet van een MAC is afgeleid, krijgt een eigen waarde zonder `ff:fe`.
+4. **IPv4.** Interne adressen blijven in `10.84.0.0/16`. Internetadressen krijgen een waarde uit `203.0.113.0/24` (RFC 5737).
+5. **Thuisnetwerk.** De labhost en de eigen thuisrouter krijgen een synthetisch adres zonder prefixlengte.
+6. **Historische diagrammen.** De oudere diagramversies krijgen dezelfde adresweergave. Bestandsnaam, peildatum en teststatus blijven gelijk; er wordt niets verwijderd.
+7. **Bewijsbeelden.** Schermafbeeldingen blijven gemaskeerd en ongewijzigd. Synthetische adressen horen er niet in.
+
+**Status:** de vertaling naar werkelijke waarden blijft privaat. Dit besluit wijzigt geen testverdicts, acceptatiecriteria of live configuratie. Bewijsbeelden blijven als categorie **LOCKED**.

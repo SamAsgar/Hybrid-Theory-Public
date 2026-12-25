@@ -1,6 +1,6 @@
 # M07 — Cloud Surface | Bounded Hybrid Cloud
 
-**Mission ID:** M07 · **Mission issue:** [#90](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/90) · **Foundation V1.0:** PLANNED · NOT BASELINED · **Peildatum:** 9 december 2026
+**Mission ID:** M07 · **Mission issue:** [#90](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/90) · **Foundation V1.0:** PLANNED · NOT BASELINED · **Peildatum:** 13 december 2026
 **Publicatievorm:** gesaneerde afgeleide van de canonieke privébron; geen adressen, credentials of interne tooling.
 
 ## Doel
@@ -39,6 +39,10 @@ Alle criteria staan ook als AC-rij in de [mastertestmatrix](../MASTER-TEST-MATRI
 ## Voortgang 7–8 december 2026 · cloud-GPU-bouwsteen (cross-mission M05)
 
 Cloudcompute, netwerk en opslag zijn ingericht. Eén positieve SSH-sleutellogin en één positieve desktoplogin via SSH-tunnel zijn **TESTED (scoped PASS gerapporteerd)**. De desktopdienst is op loopback waargenomen. Wachtwoordbeleid en exclusieve externe toegang blijven open. De browserstart is alleen in het sessielog gerapporteerd. Extern browsen is nog niet beproefd. Automatische afsluiting is geconfigureerd en een gestopte compute-toestand is eenmalig gerapporteerd vóór handmatige start. Werkelijke kosten, teardown, effectieve firewallregels, negatieve toegangsproef, identity, opslag en hybride integratie blijven **PENDING**. Infrastructure as code valt onder V2 en later. Foundation V1.0 blijft **PLANNED · NOT BASELINED**, zonder AC-acceptatie; de criteria hierboven hebben nog geen geregistreerde test. De proeven staan als M07-FORGE-01–04 in de [mastertestmatrix](../MASTER-TEST-MATRIX.csv); de AI-zijde als M05-FORGE-01–04. Architectuur: [diagram A4](../../Architectuur/diagrammen/HT-ARCHITECTUUR-A4-FORGE-CLOUD-AI-PUBLIC-2026-12-09.svg).
+
+## Voortgang 10–13 december 2026 · tweede cloud-AI-omgeving (cross-mission M05)
+
+Een aanvullende cloud-GPU-container is ingericht en later opnieuw opgebouwd. Beheerlogin met sleutel, een negatieve wachtwoordproef en GPU-berekeningen zijn **TESTED (scoped PASS gerapporteerd)**. Persistente opslag en een opstartprocedure zijn voorbereid. Een eerste hersteltest was gedeeltelijk geslaagd; applicatiegegevens konden in een lege map worden teruggezet. Volledige herbouw, toegangsgrenzen, identity, kosten en stopverificatie blijven **PENDING**. Foundation V1.0 blijft **PLANNED · NOT BASELINED**. Logs: [10 december](../../Projectlogboeken/2026-12-10-m05-m07-cloud-ai.md) · [12 december](../../Projectlogboeken/2026-12-12-m05-m07-ai-omgeving.md) · [13 december](../../Projectlogboeken/2026-12-13-m05-m07-ai-evaluatie.md)
 
 ## Bewijs en projectlogs
 

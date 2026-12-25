@@ -9,7 +9,7 @@
 <rect width="1400" height="1120" fill="#0d1117"/>
 <g id="kop">
 <text x="40" y="50" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="27" font-weight="700" fill="#e6edf3" text-anchor="start">Hybrid-Theory  |  Doelarchitectuur HT-C-010</text>
-<text x="40" y="78" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#9da7b4" text-anchor="start">Diagram B · ontwerpbesluit 5 november 2026 · statusnotities 9 december 2026 · publieke weergave · PLANNED tenzij anders vermeld · geen implementatie- of testbewijs</text>
+<text x="40" y="78" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#9da7b4" text-anchor="start">Diagram B · ontwerpbesluit 5 november 2026 · statusnotities 9 december 2026 · publieke weergave met synthetische prefixen · PLANNED tenzij anders vermeld · geen implementatie- of testbewijs</text>
 <rect x="1167" y="32" width="203" height="20" rx="10.0" fill="#0d1117" stroke="#d29922" stroke-width="1"/>
 <text x="1268.5" y="46.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#d29922" text-anchor="middle">GEEN IMPLEMENTATIEBEVEL</text>
 <rect x="1085" y="32" width="74" height="20" rx="10.0" fill="#0d1117" stroke="#8b949e" stroke-width="1"/>
@@ -49,13 +49,14 @@
 <text x="68" y="572" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="400" fill="#e6edf3" text-anchor="start">4. positieve én negatieve tests</text>
 <path d="M66 606 L326 606" fill="none" stroke="#30363d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="68" y="630" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#9da7b4" text-anchor="start">Het huidige LAB-subnet wordt in het</text>
-<text x="68" y="647" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#9da7b4" text-anchor="start">doelontwerp niet hergebruikt. Zone-</text>
-<text x="68" y="664" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#9da7b4" text-anchor="start">adressen staan niet in dit diagram.</text>
+<text x="68" y="647" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#9da7b4" text-anchor="start">doelontwerp niet hergebruikt. Prefixen zijn</text>
+<text x="68" y="664" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#9da7b4" text-anchor="start">synthetisch (10.84.0.0/16).</text>
 </g>
 <g id="zone-it-servers">
 <rect x="400" y="158" width="540" height="98" rx="10" fill="#161b22" stroke="#8b949e" stroke-width="1.2" stroke-dasharray="6 4"/>
 <rect x="400" y="158" width="4" height="98" rx="2" fill="#3fb950"/>
 <text x="418" y="185" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="start">IT-servers</text>
+<text x="500.88" y="185" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="12.5" font-weight="400" fill="#79c0ff" text-anchor="start">10.84.80.0/24</text>
 <rect x="854" y="169" width="74" height="20" rx="10.0" fill="#0d1117" stroke="#8b949e" stroke-width="1"/>
 <text x="891.0" y="183.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#8b949e" text-anchor="middle">PLANNED</text>
 <text x="418" y="210" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="400" fill="#e6edf3" text-anchor="start">Windows Server (AD DS / DNS) · Linux-server met proxy</text>
@@ -66,6 +67,7 @@
 <rect x="400" y="266" width="540" height="98" rx="10" fill="#161b22" stroke="#8b949e" stroke-width="1.2" stroke-dasharray="6 4"/>
 <rect x="400" y="266" width="4" height="98" rx="2" fill="#3fb950"/>
 <text x="418" y="293" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="start">IT-clients</text>
+<text x="495.011" y="293" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="12.5" font-weight="400" fill="#79c0ff" text-anchor="start">10.84.90.0/24</text>
 <rect x="854" y="277" width="74" height="20" rx="10.0" fill="#0d1117" stroke="#8b949e" stroke-width="1"/>
 <text x="891.0" y="291.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#8b949e" text-anchor="middle">PLANNED</text>
 <text x="418" y="318" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="400" fill="#e6edf3" text-anchor="start">Windows 11-domeinclients</text>
@@ -86,6 +88,7 @@
 <rect x="400" y="482" width="540" height="98" rx="10" fill="#161b22" stroke="#8b949e" stroke-width="1.2" stroke-dasharray="6 4"/>
 <rect x="400" y="482" width="4" height="98" rx="2" fill="#a371f7"/>
 <text x="418" y="509" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="start">Security</text>
+<text x="489.191" y="509" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="12.5" font-weight="400" fill="#79c0ff" text-anchor="start">10.84.130.0/24</text>
 <rect x="854" y="493" width="74" height="20" rx="10.0" fill="#0d1117" stroke="#8b949e" stroke-width="1"/>
 <text x="891.0" y="507.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#8b949e" text-anchor="middle">PLANNED</text>
 <text x="418" y="534" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="400" fill="#e6edf3" text-anchor="start">Wazuh SIEM · ontvangt agentverkeer uit alle zones</text>
@@ -96,6 +99,7 @@
 <rect x="400" y="590" width="540" height="98" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
 <rect x="400" y="590" width="4" height="98" rx="2" fill="#d29922"/>
 <text x="418" y="617" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="start">OT</text>
+<text x="450.829" y="617" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="12.5" font-weight="400" fill="#79c0ff" text-anchor="start">10.84.70.0/24</text>
 <rect x="728" y="601" width="200" height="20" rx="10.0" fill="#0d1117" stroke="#58a6ff" stroke-width="1"/>
 <text x="828.0" y="615.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#58a6ff" text-anchor="middle">IMPLEMENTED · validatie open</text>
 <text x="418" y="642" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="400" fill="#e6edf3" text-anchor="start">FUXA01 (HMI) → PLC01 (OpenPLC) · Modbus TCP/502 binnen de zone</text>
@@ -106,6 +110,7 @@
 <rect x="400" y="698" width="540" height="98" rx="10" fill="#161b22" stroke="#8b949e" stroke-width="1.2" stroke-dasharray="6 4"/>
 <rect x="400" y="698" width="4" height="98" rx="2" fill="#a371f7"/>
 <text x="418" y="725" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="start">GNS3</text>
+<text x="470.847" y="725" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="12.5" font-weight="400" fill="#79c0ff" text-anchor="start">10.84.140.0/24</text>
 <rect x="854" y="709" width="74" height="20" rx="10.0" fill="#0d1117" stroke="#8b949e" stroke-width="1"/>
 <text x="891.0" y="723.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#8b949e" text-anchor="middle">PLANNED</text>
 <text x="418" y="750" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="400" fill="#e6edf3" text-anchor="start">netwerksimulatie · geen route naar andere zones</text>
@@ -121,9 +126,11 @@
 <text x="1018" y="164" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#9da7b4" text-anchor="start">Management groups boven de subscriptions</text>
 <rect x="1016" y="180" width="338" height="62" rx="7" fill="#0d1117" stroke="#8b949e" stroke-width="1" stroke-dasharray="5 4"/>
 <text x="1030" y="205" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#e6edf3" text-anchor="start">Subscription · management</text>
+<text x="1219.76" y="205" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="12.5" font-weight="400" fill="#79c0ff" text-anchor="start">10.84.210.0/24</text>
 <text x="1030" y="226" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#9da7b4" text-anchor="start">eigen VNet · Azure Arc en Policy</text>
 <rect x="1016" y="254" width="338" height="62" rx="7" fill="#0d1117" stroke="#8b949e" stroke-width="1" stroke-dasharray="5 4"/>
 <text x="1030" y="279" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#e6edf3" text-anchor="start">Subscription · private cloud</text>
+<text x="1220.51" y="279" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="12.5" font-weight="400" fill="#79c0ff" text-anchor="start">10.84.220.0/24</text>
 <text x="1030" y="300" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#9da7b4" text-anchor="start">eigen VNet · oefenworkloads</text>
 <text x="1018" y="350" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="start">Azure Arc (free-first): eerst de Linux-server;</text>
 <text x="1018" y="367" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="start">Arc heeft zelf geen VNet nodig.</text>
@@ -137,19 +144,22 @@
 <rect x="1284" y="458" width="74" height="20" rx="10.0" fill="#0d1117" stroke="#8b949e" stroke-width="1"/>
 <text x="1321.0" y="472.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#8b949e" text-anchor="middle">PLANNED</text>
 <text x="1018" y="498" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#9da7b4" text-anchor="start">Architectuur B · buiten de labzones</text>
-<rect x="1016" y="514" width="338" height="100" rx="7" fill="#0d1117" stroke="#8b949e" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="1016" y="514" width="338" height="133" rx="7" fill="#0d1117" stroke="#8b949e" stroke-width="1" stroke-dasharray="5 4"/>
 <text x="1030" y="539" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#e6edf3" text-anchor="start">Fysieke recoveryserver</text>
 <text x="1030" y="560" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#9da7b4" text-anchor="start">op het thuisnetwerk, naast de labhost</text>
 <text x="1030" y="582" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#9da7b4" text-anchor="start">IP</text>
+<text x="1030" y="600" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#9da7b4" text-anchor="start">MAC</text>
 <text x="1056" y="582" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="12.5" font-weight="400" fill="#d29922" text-anchor="start">RECOVERY_MACBOOK_IP</text>
-<text x="1030" y="602" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#d29922" text-anchor="start">PENDING_CAPTURE · append-only voor de labhost</text>
-<rect x="1016" y="628" width="338" height="62" rx="7" fill="#0d1117" stroke="#8b949e" stroke-width="1" stroke-dasharray="5 4"/>
-<text x="1030" y="653" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#e6edf3" text-anchor="start">Offsite objectopslag</text>
-<text x="1030" y="674" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#9da7b4" text-anchor="start">onafhankelijk pad, niet via de recoveryserver</text>
-<text x="1018" y="718" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="start">De recoveryserver krijgt geen toegang tot de</text>
-<text x="1018" y="735" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="start">labzones en staat los van wat hij herstelt.</text>
-<text x="1018" y="764" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#d29922" text-anchor="start">AC09 overgedragen (5 dec.) · PENDING</text>
-<text x="1018" y="782" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#9da7b4" text-anchor="start">Geen werkende back-up of hersteltest aangetoond</text>
+<text x="1064" y="600" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="400" fill="#d29922" text-anchor="start" xml:space="preserve"><tspan fill="#79c0ff" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace">00:00:5E:00:53:75</tspan><tspan fill="#9da7b4"> · niet gemeten</tspan></text>
+<text x="1064" y="614" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="11" font-weight="400" fill="#9da7b4" text-anchor="start" xml:space="preserve">(RECOVERY_MACBOOK_MAC)</text>
+<text x="1030" y="634" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#d29922" text-anchor="start">PENDING_CAPTURE · append-only voor de labhost</text>
+<rect x="1016" y="661" width="338" height="62" rx="7" fill="#0d1117" stroke="#8b949e" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="1030" y="686" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#e6edf3" text-anchor="start">Offsite objectopslag</text>
+<text x="1030" y="707" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#9da7b4" text-anchor="start">onafhankelijk pad, niet via de recoveryserver</text>
+<text x="1018" y="742" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="start">De recoveryserver krijgt geen toegang tot de</text>
+<text x="1018" y="759" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="start">labzones en staat los van wat hij herstelt.</text>
+<text x="1018" y="788" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#d29922" text-anchor="start">AC09 overgedragen (5 dec.) · PENDING</text>
+<text x="1018" y="806" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#9da7b4" text-anchor="start">Geen werkende back-up of hersteltest aangetoond</text>
 </g>
 <g id="externe-stromen">
 <path d="M940 207.0 L996 207.0" fill="none" stroke="#8b949e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#ah-x)"/>

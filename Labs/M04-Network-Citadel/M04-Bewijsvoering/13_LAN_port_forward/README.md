@@ -1,5 +1,7 @@
 # LAN-portforwarding | M04 Network Citadel
 
+Synthetische adressen staan alleen in deze tekst, naast de officiële alias. De beelden tonen aliaslabels of maskers ([adresplan](../../../../Architectuur/README.md#12-synthetisch-adresplan-sna)).
+
 **Aantal beelden:** 10  
 **Classificatie:** PUBLIC · Gesaneerde afgeleide (onomkeerbare pixelmaskering) · geen origineel
 
@@ -32,7 +34,7 @@
 ### M04-EV-129 | 2026-11-08 · CONFIG
 
 **Onderwerp:** LAN NAT / portforward eerste poging  
-**Beschrijving:** pfSense: Edit Redirect Entry op LAN, IPv4 TCP, bron MGMT_CLIENT_IP/32 en externe poort 8080; doelvelden op dit moment nog leeg.  
+**Beschrijving:** pfSense: Edit Redirect Entry op LAN, IPv4 TCP, bron MGMT_CLIENT_IP/32 (synthetisch `10.84.30.1`) en externe poort 8080; doelvelden op dit moment nog leeg.  
 **Bewijsgrens:** Onvolledig NAT-formulier: zeker geen operationele port-forward aangetoond.  
 **SHA-256 (gesaneerde publicatie):** `feaf169004e7942c00e1c03e41485bfc881b1fe500cb22a7f4a56f8960dce775`
 

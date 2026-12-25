@@ -43,6 +43,13 @@ De oorspronkelijke logs vormen **historische momentopnamen of later afgeleide ra
 | 6 december | [M05/M07 · AI- en Azure-onderzoek](2026-12-06-m05-m07-ai-en-azure.md) | Onderzoek en voorbereidingswerk; deployment, quota en formele acceptatie open. |
 | 7 december | [M05/M07 · Cloud-GPU-bouwsteen](2026-12-07-m05-m07-cloud-gpu.md) | Infrastructuur ingericht; beheerverbinding en GPU-detectie TESTED (scoped PASS gerapporteerd); driver, kosten en formele acceptatie open. |
 | 8 december | [M05/M07 · Eerste AI-runtime](2026-12-08-m05-m07-ai-runtime.md) | GPU-driver, grafische beheerverbinding, eerste tekstgeneratie en GPU-residentie TESTED (scoped PASS gerapporteerd); benchmark, security, kosten en formele acceptatie open. |
+| 10 december | [M05/M07 · Aanvullende cloud-AI-runtime](2026-12-10-m05-m07-cloud-ai.md) | Twee modellen en GPU-berekeningen scoped TESTED; grafische interface geïnstalleerd, herstel en formele acceptatie open. |
+| 11 december | [M05/M07 · Grafische AI-omgeving](2026-12-11-m05-m07-cloud-ai-webui.md) | Beheerherstel en browsertoegang TESTED; modeltest, herstelautomatisering en formele acceptatie open. |
+| 11 december, vervolg | [M05/M07 · Eerste onderzoeksproeven](2026-12-11-m05-m07-ai-framework.md) | Eerste spreadsheetproeven en optimalisatiekandidaat; live integratie en benchmark open. |
+| 12 december | [M05/M07 · AI-omgeving uitgebreid](2026-12-12-m05-m07-ai-omgeving.md) | Hulpmiddelen en profielen geïmporteerd, eerste proeven gerapporteerd; beveiligingscontrole en volledig herstel open. |
+| 13 december | [M05/M07 · Evaluatie van een aanvullend AI-lab](2026-12-13-m05-m07-ai-evaluatie.md) | Eerste rekenproeven en gedeeltelijk applicatieherstel. Eindbeoordeling open. |
+| 15 december | [M04 · Bediening en netwerkgrenzen](2026-12-15-m04-ot-regressie.md) | Simulatie, interne tijdbron en drie gerichte controles. Acceptatie blijft open. |
+| 16 december | [M04 · IPv6 en beheerbesluiten](2026-12-16-m04-ipv6-bron-en-beheer.md) | IPv6 niet in gebruik, brede regel uitgeschakeld. Acceptatie blijft open. |
 
 **Actueel overzicht:** [roadmap en missies M01–M11](ROADMAP.md) · [Mission Dashboard](../Labs/README.md) · [mastertestmatrix](../Labs/MASTER-TEST-MATRIX.csv). De volledige oorspronkelijke engineeringdiscussie is niet overgenomen; dit overzicht bevat uitsluitend bestaande bestanden.
 

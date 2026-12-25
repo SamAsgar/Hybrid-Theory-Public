@@ -105,3 +105,11 @@ Dit zijn **inhoudelijke raakvlakken**, geen afrondingscriteria en geen bewijs da
 ## M05 × M07 · voortgang 7–8 december 2026
 
 Een aanvullende cloud-GPU-bouwsteen is ingericht. Beheerverbinding, GPU-detectie, een grafische sessie via een versleutelde tunnel, een lokale taalmodelruntime, twee tekstgeneratieproeven en volledige GPU-residentie van het geladen model zijn **TESTED (scoped PASS gerapporteerd)**. Herhaalbare benchmark, effectieve firewallregels, negatieve toegangsproef, kosten, teardown en hybride integratie blijven **PENDING**. Volgend werkpakket: containerplatform met grafische AI-interface. Dit is aanvullende ontwikkelactiviteit buiten de Foundation-doelversie; M05 en M07 Foundation V1.0 blijven **PLANNED · NOT BASELINED**, zonder AC-acceptatie of dubbele AC-telling. [7 december](2026-12-07-m05-m07-cloud-gpu.md) · [8 december](2026-12-08-m05-m07-ai-runtime.md)
+
+## M05 × M07 · voortgang 10–13 december 2026
+
+Naast de bouwsteen van 7–8 december is een tweede cloud-GPU-omgeving ingericht en opnieuw opgebouwd. Twee modellen zijn afzonderlijk getest, de grafische interface is via een beveiligd beheerpad bereikt en een deelherstel van applicatiegegevens is uitgevoerd. De eerste inhoudelijke proeven tonen fouten bij tijdsduur en eenheden. Vergelijkende evaluatie, beveiligingscontrole, volledig herstel en kosten blijven open. M05 en M07 Foundation V1.0 blijven **PLANNED · NOT BASELINED**. Logs: [10 december](2026-12-10-m05-m07-cloud-ai.md) · [11 december](2026-12-11-m05-m07-cloud-ai-webui.md) · [11 december, vervolg](2026-12-11-m05-m07-ai-framework.md) · [12 december](2026-12-12-m05-m07-ai-omgeving.md) · [13 december](2026-12-13-m05-m07-ai-evaluatie.md)
+
+## M04 · voortgang 15–16 december 2026
+
+De bedieningscyclus, de interne tijdbron voor PLC en HMI en de herhaalde blokkadeproeven F19–F21 zijn binnen sessiescope **TESTED / scoped PASS**; de historische registerverdicts (waaronder **DESIGN-CONFIRM** voor F20 en F21) blijven ongewijzigd. IPv6 is in het lab niet routeerbaar; de brede LAN IPv6-allow is uitgeschakeld. Handhaving van IPv6 is niet getest. **AC04, AC05, AC07 en AC09 PENDING.** [15 december](2026-12-15-m04-ot-regressie.md) · [16 december](2026-12-16-m04-ipv6-bron-en-beheer.md)

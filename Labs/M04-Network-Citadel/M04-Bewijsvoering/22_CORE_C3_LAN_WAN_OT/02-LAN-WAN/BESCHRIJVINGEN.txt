@@ -1,6 +1,9 @@
 M04-CORE | Bewijsselectie 21 november 2026 vanaf 18:28 CET
 Hybrid-Theory-Public | Gesaneerde screenshots en gefilterde OT-capture
 
+Synthetische adressen staan alleen in deze tekst, naast de officiële alias.
+De beelden tonen aliaslabels of maskers.
+
 SELECTIE
 
 Peilperiode is 18:28–20:05 Nederlandse tijd (CET, UTC+1). De proefmomenten volgen de tijden uit de terminal,
@@ -17,8 +20,8 @@ RESULTAAT
 
 F24 is TESTED / scoped PASS voor gesimuleerd WAN op VMnet8 naar PLC01
 op TCP/502 en TCP/8080. de beheer-VM gebruikte tijdelijk ens37
-(NET_02_IP), met pfSense WAN (PFSENSE_WAN_IP) als
-next hop voor de tijdelijke route naar PLC01 (PLC01_OT_IP). In de
+(NET_02_IP, synthetisch 10.84.20.140), met pfSense WAN (PFSENSE_WAN_IP, synthetisch 10.84.20.141) als
+next hop voor de tijdelijke route naar PLC01 (PLC01_OT_IP, synthetisch 10.84.70.13). In de
 eindmeting kwamen zes SYN-pakketten binnen op WAN (em1), blokkeerde
 Default deny rule IPv4 (trackeralias WAN_DENY_IPV4) ze en bevatte de
 gelijktijdige gefilterde OT-capture op em3 nul pakketten.
@@ -44,7 +47,7 @@ BESCHRIJVING PER SCREENSHOT
 
 01-lan-ot-capture-eindtellers.png
 De pfSense-shell toont twee gestopte captures op OT (em3) met een filter voor
-beheerbron MGMT_NET_IP, PLC01-doel PLC01_OT_IP en TCP/22 of TCP/44818.
+beheerbron MGMT_NET_IP (synthetisch 10.84.30.16), PLC01-doel PLC01_OT_IP en TCP/22 of TCP/44818.
 Beide tonen nul passende pakketten en nul kernel-drops. Deze eindtellers
 ondersteunen F14/F15 in samenhang met de eerder opgeslagen LAN-bloklogs. De
 ruimere capture met 1772 pakketten erboven is een eerdere sessie. TCP/502 valt
@@ -52,13 +55,13 @@ buiten de getoonde smalle filters.
 
 02-lan-rollback-routecontrole.png
 Cockpit-terminal van de beheer-VM na verwijdering van de tijdelijke LAN-route via
-PFSENSE_MGMT_IP op ens38. Herhaalde verwijdering geeft No such process. De twee
+PFSENSE_MGMT_IP (synthetisch 10.84.30.5) op ens38. Herhaalde verwijdering geeft No such process. De twee
 afzonderlijke route-lookups eindigen in Network is unreachable, gelijk aan de
 uitgangssituatie voor dit doel.
 
 03-pfsense-interfaceoverzicht.png
 Status van pfSense met WAN em1 op PFSENSE_WAN_IP/24, LAN em0 op
-PFSENSE_MGMT_IP/24, LAB em2 op PFSENSE_LAB_GW_IP/24 en OT em3 op PFSENSE_OT_IP/24. Dit
+PFSENSE_MGMT_IP/24, LAB em2 op PFSENSE_LAB_GW_IP/24 (synthetisch 10.84.40.1) en OT em3 op PFSENSE_OT_IP/24 (synthetisch 10.84.70.1). Dit
 bindt het WAN-next-hop-adres en beide capture-interfaces aan de
 F24-opstelling.
 

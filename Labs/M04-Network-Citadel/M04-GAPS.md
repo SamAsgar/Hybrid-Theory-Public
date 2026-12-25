@@ -8,8 +8,8 @@
 2. **AC04 OT-interface:** er is een nulmeting zonder OT-firewallregels. Latere regellijsten en adapterinstellingen zijn zichtbaar, maar een volledige gevalideerde netwerkflow naar PLC/FUXA over het bedoelde pad is niet uit deze selectie alleen vast te stellen.
 3. **AC07 allow/deny:** aparte matrix nodig per bron, bestemming, poort, resultaat, timestamp en pfSense-regel-/logcorrelatie. Screenshot van een rule is onvoldoende.
 4. **NAT / host-beheerpad:** sommige schermen tonen onvolledige pfSense `Edit Redirect Entry`-velden of wijzigingen die nog kunnen wachten op Apply. Ook routekeuze via Wi-Fi in plaats van het Host-only-netwerk komt voor.
-5. **Mislukte verbinding:** `Screenshot 2026-11-11 181110.png` toont expliciet `TcpTestSucceeded=False` voor `PLC01_OT_IP:1881`; dit bewaren als FAIL, niet wegpoetsen.
-6. **Beperkt geslaagde verbinding:** `Screenshot 2026-11-11 185224.png` toont succes naar `PFSENSE_MGMT_IP` via het Host-only-netwerk op poorten `1881` en `8080`, maar is géén zelfstandig bewijs van PLC01 of end-to-end portforward naar het OT-segment.
+5. **Mislukte verbinding:** `Screenshot 2026-11-11 181110.png` toont expliciet `TcpTestSucceeded=False` voor `PLC01_OT_IP:1881` (synthetisch `10.84.70.13`); dit bewaren als FAIL, niet wegpoetsen.
+6. **Beperkt geslaagde verbinding:** `Screenshot 2026-11-11 185224.png` toont succes naar `PFSENSE_MGMT_IP` (synthetisch `10.84.30.5`) via het Host-only-netwerk op poorten `1881` en `8080`, maar is géén zelfstandig bewijs van PLC01 of end-to-end portforward naar het OT-segment.
 7. **AC05 Wazuh:** installatie-/webinterfacebeelden tonen voorbereidende integratie, niet bewezen OT-agent-telemetrie of detectieregels.
 8. **AC06 / AC08:** GNS3-schets is geen bewijs voor 75 VPCS en 3 subnetten, en er is in deze selectie geen bewijs voor een geslaagde Suricata IDS-acceptatietest.
 9. **Snapshotintegriteit:** screenshots van VMware-menus zijn geen definitieve snapshotinventaris. Verifieer namen, datums, herstelbaarheid en vastgelegde rollbackstappen.
@@ -62,3 +62,9 @@ Op 27 november is vanaf één OT-HMI naar één SIEM via IPv4/TCP getest. TCP/15
 ## AC05 P3/P4 · vervolg 27 november
 
 **P3/P4 TESTED / scoped PASS:** één HMI-agent is op de Wazuh-manager geregistreerd en offline vanaf een read-only ISO geïnstalleerd. De pakketstatus is installed; de agentservice is inactive. Sleutelimport, actieve verbinding, eventingestie en FIM blijven **PENDING**. AC05 integraal **PENDING**. De P2-stand hierboven is een historische momentopname. Geen originele nieuwe beelden gepubliceerd of meegeteld in de galerij. [Gesaneerd uitvoeringslog](../../Projectlogboeken/2026-11-27-m04-ac05-p3-p4-offline-agentinstallatie.md).
+
+## M04 · 15–16 december 2026
+
+- **Bevestigd binnen scope:** F19–F21 en de interne tijdbron voor PLC en HMI (15 december). [Sessielog](../../Projectlogboeken/2026-12-15-m04-ot-regressie.md)
+- **Besloten, zonder acceptatie:** toepasselijkheid van F22/F23, de bron voor F13–F15 en de identiteit van CLIENT01 (16 december). [Sessielog](../../Projectlogboeken/2026-12-16-m04-ipv6-bron-en-beheer.md)
+- **Open:** registratie van de gewijzigde IPv6-regel en beide OT-tijdregels, exclusiviteit van de beheer- en dashboardforwards, bewijsreview van P5 en P6, agentpersistentie na reboot, AC01–AC03-bewijsreview, segmentatie binnen OT en de formele acceptatie van AC04, AC05 en AC07. AC09 is **PENDING**.

@@ -2,9 +2,9 @@
 
 **Project:** Hybrid-Theory (publieke repository)  
 **Missie:** M04 Network Citadel  
-**Periode van de evidence:** 30 oktober t/m 21 november 2026  
+**Periode van de evidence:** 30 oktober t/m 15 december 2026  
 **Status:** uitvoering en verificatie deels open (`M04-CORE = IN PROGRESS`)  
-**Evidence:** **261 aanwezige gesaneerde PNG-afgeleiden** in fasen 01–20; 265 geregistreerd. Eén beeld ontbreekt sinds de oorspronkelijke publicatie; drie dubbele of laagwaardige beelden zijn bij de curatie van 3 december 2026 uit publicatie gehaald. Fase 21 voegt 51 gereconstrueerde contextweergaven (*CONTEXT EVIDENCE*) toe (52 geregistreerd) en fase 22 nog eens 38. Fasen 24 en 26 voegen elk twee beelden toe (1 en 5 december). Totaal **354 publieke PNG’s en één OT-pcap**.  
+**Evidence:** **261 aanwezige gesaneerde PNG-afgeleiden** in fasen 01–20; 265 geregistreerd. Eén beeld ontbreekt sinds de oorspronkelijke publicatie; drie dubbele of laagwaardige beelden zijn bij de curatie van 3 december 2026 uit publicatie gehaald. Fase 21 voegt 51 gereconstrueerde contextweergaven (*CONTEXT EVIDENCE*) toe (52 geregistreerd) en fase 22 nog eens 38. Fasen 24 en 26 voegen elk twee beelden toe (1 en 5 december) en fase 27 dertien (15 december). Totaal **367 publieke PNG’s en één OT-pcap**.  
 **Classificatie:** PUBLIC · gesaneerde afgeleiden · de originelen blijven uitsluitend privé
 
 > Dit is een gecontroleerde, gesaneerde migratie van de private M04-bewijsset. Elk beeld is onomkeerbaar pixelgemaskeerd: IP-, MAC- en IPv6-adressen, hostnames, gebruikersnamen, lokale paden, sessiecookies, VM- en segmentnamen en apparaat-ID's zijn verwijderd. Waar een officiële alias bestaat, staat die in de maskering, zoals `PFSENSE_MGMT_IP` of `PLC01_OT_IP`. Overige waarden zijn als `REDACTED_*` gemarkeerd. Zie het [saneringsrapport](M04-SANITIZATION-REPORT.md).
@@ -19,8 +19,8 @@
 |---|---|
 | OT-keten AC01–AC03 | Runtime na correctie van de autostart, HMI-uitlezing en geautoriseerd START/STOP op 19 november binnen scope getest; formele bewijsreview open |
 | Segmentatie AC04/AC07 | 24 historische F-records en 4 registraties van 4–5 december: gerichte blokkades scoped PASS (F09–F19, F24; F13–F15 vanaf een vervangende bron); F01–F08 bestaand getest met reviewvoorbehoud; F20/F21 historische externe blokkades met status DESIGN-CONFIRM; F22/F23 NO-ROUTE-VERIFIED. Aanvullend: positieve tijdproef naar de OT-firewall scoped PASS (F21-POS); geen resolver op de PLC (F20-CFG) en alleen link-local IPv6 (F22-OBS, F23-OBS) OBSERVED, handhaving niet getest. De passregel van 5 december ontbreekt in het firewallregister. De regressie na P2 en integrale acceptatie staan open |
-| Telemetrie AC05 | P1–P4 scoped PASS. Volgens het gedateerde log van 1 december is de agent geauthenticeerd verbonden; de bewijsselectie is op 8 december geïmporteerd (fase 24), intake-review en registratie van P5 blijven PENDING. P6 (FIM van bron tot dashboard) open, zonder uitvoeringsbewijs. De positieve dashboardforwardtest van 1 december wacht afzonderlijk op bewijsreview en opname in de testmatrix |
-| Herstel AC09 | Geïsoleerde herstelproef nog niet uitgevoerd; op 5 december overgedragen aan [M02](../M02-Phoenix-Recovery/README.md), status PENDING |
+| Telemetrie AC05 | P1–P4 scoped PASS. Volgens het gedateerde log van 1 december is de agent geauthenticeerd verbonden; de bewijsselectie is op 8 december geïmporteerd (fase 24), intake-review en registratie van P5 blijven PENDING. P6 (FIM van bron tot dashboard) is volgens het privé bijgehouden sessielog op 1 december uitgevoerd; bewijsreview open, status PENDING. De positieve dashboardforwardtest van 1 december wacht afzonderlijk op bewijsreview en opname in de testmatrix |
+| Herstel AC09 | Op 5 december overgedragen aan [M02](../M02-Phoenix-Recovery/README.md); status **PENDING** |
 
 ### Acceptatiecriteria
 
@@ -60,14 +60,14 @@ Alle criteria staan ook als AC-rij in de [mastertestmatrix](../MASTER-TEST-MATRI
 
 De netwerkarchitectuur en IT/OT-segmentatie van Hybrid-Theory documenteren en verifiëren. Dat omvat VMware VMnet, pfSense, OpenPLC/PLC01, FUXA, Modbus TCP, het beheerpad vanaf de host, firewallregels, NAT/port-forwarding, diagnostiek, logging en regressietests.
 
-**Fasen 01–22, 24 en 26:** [M04-Bewijsvoering](M04-Bewijsvoering/README.md).
+**Fasen 01–22, 24, 26 en 27:** [M04-Bewijsvoering](M04-Bewijsvoering/README.md).
 
 ## 2. Navigatie
 
 - [Mastertestmatrix M01–M11 (CSV; M04-TEST- en AC-rijen)](../MASTER-TEST-MATRIX.csv)
 
-- [Alle 359 beeldregistraties met beschrijving en bewijsgrens](M04-EVIDENCE-INDEX.md)
-- [Galerij: 24 fasen, met 354 publieke PNG's en toelichting](M04-GALERIJ.md)
+- [Alle 372 beeldregistraties met beschrijving en bewijsgrens](M04-EVIDENCE-INDEX.md)
+- [Galerij: 25 fasen, met 367 publieke PNG's en toelichting](M04-GALERIJ.md)
 - [GAP-analyse en openstaande verificaties](M04-GAPS.md)
 - [Saneringsrapport en publicatieverantwoording](M04-SANITIZATION-REPORT.md)
 - [SHA-256-manifest van de gepubliceerde afgeleiden](M04-SHA256SUMS.txt)
@@ -97,15 +97,15 @@ De netwerkarchitectuur en IT/OT-segmentatie van Hybrid-Theory documenteren en ve
 
 ## 5. Concrete troubleshootingvoorbeelden
 
-- `Screenshot 2026-11-11 181110.png`: `TcpTestSucceeded=False` voor `PLC01_OT_IP:1881`. Dit blijft een mislukte bereikbaarheidstest, geen PASS.
-- `Screenshot 2026-11-11 185224.png`: geslaagde verbinding naar `PFSENSE_MGMT_IP` via het Host-only-netwerk op poorten `1881` en `8080`. Deze test alleen bewijst geen PLC01-route en geen OT-port-forward.
+- `Screenshot 2026-11-11 181110.png`: `TcpTestSucceeded=False` voor `PLC01_OT_IP:1881` (synthetisch `10.84.70.13`). Dit blijft een mislukte bereikbaarheidstest, geen PASS.
+- `Screenshot 2026-11-11 185224.png`: geslaagde verbinding naar `PFSENSE_MGMT_IP` (synthetisch `10.84.30.5`) via het Host-only-netwerk op poorten `1881` en `8080`. Deze test alleen bewijst geen PLC01-route en geen OT-port-forward.
 - `M04-EV-206` t/m `M04-EV-210`: de FUXA-connector toont configuratie, statuscode en motortags, maar nog geen reproduceerbare `0→1→0`-overgang van PLC-waarden.
 
 ## 6. Integriteit en herkomst
 
 - De gepubliceerde PNG's zijn **afgeleiden**, geen originelen. Ze zijn uitsluitend gemaakt door pixels te maskeren en opnieuw op te slaan als RGB-PNG zonder metadata (geen EXIF- of tekst-chunks).
 - De SHA-256-waarden in de index, de fase-README's, de CSV en het [manifest](M04-SHA256SUMS.txt) horen bij deze **publieke afgeleiden**. Hashes van de private originelen worden bewust niet gepubliceerd.
-- De oorspronkelijke bestandsnamen (datum en tijd van de opname) en de oorspronkelijke indeling van fasen 01–20 zijn behouden. Latere registraties zijn als fasen 21, 22, 24 en 26 toegevoegd; daardoor blijft de chronologische samenhang met de private bron traceerbaar zonder die bron bloot te geven.
+- De oorspronkelijke bestandsnamen (datum en tijd van de opname) en de oorspronkelijke indeling van fasen 01–20 zijn behouden. Latere registraties zijn als fasen 21, 22, 24, 26 en 27 toegevoegd; daardoor blijft de chronologische samenhang met de private bron traceerbaar zonder die bron bloot te geven.
 - **Hersanering 3 december 2026:** alle publieke PNG's zijn opnieuw afgeleid. Twaalf fase-20-beelden kregen extra maskers op browsertabbladen, adresbalken, firewalllogregels en regelrijen. Elk authentiek screenshot kreeg onderaan een zichtbare strook *SANITIZED EVIDENCE* die geen technische inhoud bedekt. De 51 fase-21-weergaven zijn gereconstrueerde tekstweergaven en dragen in plaats daarvan het label *CONTEXT EVIDENCE*; zij gelden uitsluitend als contextbewijs. Daardoor zijn alle SHA-256-waarden en bestandsgroottes vernieuwd.
 - Maskeringen bevatten alleen aliassen of `REDACTED_*`-labels. Waar een eerdere publieke versie de waarde nog toonde, is een neutraal `REDACTED_*`-masker gebruikt in plaats van een assetalias. De koppeling tussen echte waarden en aliassen blijft privé, zoals het [publicatiebeleid](../../Governance/PUBLICATIEBELEID.md) voorschrijft.
 
@@ -139,3 +139,15 @@ Op 27 november is vanaf één OT-HMI naar één SIEM via IPv4/TCP getest. TCP/15
 ## AC05 P3/P4 · vervolg 27 november
 
 **P3/P4 TESTED / scoped PASS:** één HMI-agent is op de Wazuh-manager geregistreerd en offline vanaf een read-only ISO geïnstalleerd. De pakketstatus is installed; de agentservice is inactive. Sleutelimport, actieve verbinding, eventingestie en FIM blijven **PENDING**. AC05 integraal **PENDING**. De P2-stand hierboven is een historische momentopname. Geen originele nieuwe beelden gepubliceerd of meegeteld in de galerij. [Gesaneerd uitvoeringslog](../../Projectlogboeken/2026-11-27-m04-ac05-p3-p4-offline-agentinstallatie.md).
+
+## M04 · 15 december 2026
+
+HMI en PLC toonden dezelfde START–STOP-cyclus. F19, F20 en F21 blokkeerden op de drie geteste paden. Beide OT-hosts synchroniseerden met de firewall (`10.84.70.1`, `PFSENSE_OT_IP`). **TESTED / scoped PASS** binnen sessiescope; de historische registerverdicts (waaronder **DESIGN-CONFIRM** voor F20 en F21) blijven ongewijzigd. Een nieuwe rebootproef is niet uitgevoerd. AC04, AC05 en AC07 blijven **PENDING**. [Sessielog](../../Projectlogboeken/2026-12-15-m04-ot-regressie.md) · [Fase 27](M04-Bewijsvoering/27_CORE_OT_regression/README.md)
+
+## M04 · 16 december 2026
+
+PLC01, FUXA01 en pfSense hebben geen routeerbaar IPv6. F22 en F23 zijn daarom niet van toepassing als netwerkpad; de geregistreerde status **NO-ROUTE-VERIFIED** blijft gelijk en handhaving is niet getest. De brede LAN IPv6-allow is uitgeschakeld. De eigenaar accepteert de beheer-VM als representatieve bron voor F13–F15; de verdicts veranderen niet. [Sessielog](../../Projectlogboeken/2026-12-16-m04-ipv6-bron-en-beheer.md)
+
+## M04 · herstelproef AC09
+
+**PENDING.**

@@ -1,6 +1,9 @@
 M04-CORE | Bewijsselectie 21 november 2026
 Hybrid-Theory-Public | Gesaneerde screenshots
 
+Synthetische adressen staan alleen in deze tekst, naast de officiële alias.
+De beelden tonen aliaslabels of maskers.
+
 Scope
 Routeonderzoek en controle van de directe LAN→OT-blokkade vanaf de beheer-VM
 naar PLC01. De bundel bevat 13 genummerde PNG-bestanden. Gekleurde vlakken
@@ -28,14 +31,14 @@ capture-invoer en video zijn weggelaten.
 Beschrijving per screenshot
 
 01-beheerhost-route-naar-plc01.png
-Op de beheerhost laat Find-NetRoute voor PLC01 (PLC01_OT_IP) de Wi-Fi-
-standaardroute zien, met bron REDACTED_WIFI_IP en gateway HOME_ROUTER_IP. Dit
+Op de beheerhost laat Find-NetRoute voor PLC01 (PLC01_OT_IP, synthetisch 10.84.70.13) de Wi-Fi-
+standaardroute zien, met bron REDACTED_WIFI_IP (alias LENOVO_HOST_IP, synthetisch 10.84.12.25) en gateway HOME_ROUTER_IP (synthetisch 10.84.12.1). Dit
 verklaart waarom een directe probe vanaf de beheerhost op dat moment niet via het
 bedoelde pfSense-beheerpad zou lopen. Dit is een routecontrole.
 
 02-beheerhost-route-naar-pfsense.png
-Op de beheerhost laat Find-NetRoute voor pfSense LAN (PFSENSE_MGMT_IP) VMware VMnet1
-zien, met bron MGMT_CLIENT_IP in REDACTED_MGMT_SUBNET (/24). Het toont de gekozen
+Op de beheerhost laat Find-NetRoute voor pfSense LAN (PFSENSE_MGMT_IP, synthetisch 10.84.30.5) VMware VMnet1
+zien, met bron MGMT_CLIENT_IP (synthetisch 10.84.30.1) in REDACTED_MGMT_SUBNET (/24). Het toont de gekozen
 interface voor het beheeradres. De routecontrole bevat geen end-to-end
 bevestiging van een portforward.
 
@@ -67,7 +70,7 @@ De eerste VMware-netwerkadapter staat op het LAN-segment REDACTED_LAN_SEGMENT.
 Connected en Connect at power on zijn aangevinkt.
 
 08-beheer-vm-tijdelijke-testroute.png
-de beheer-VM ziet ens33 (LAB_NET_IP/24) en ens38 (MGMT_NET_IP/24). PLC01
+de beheer-VM ziet ens33 (LAB_NET_IP/24, synthetisch 10.84.40.14) en ens38 (MGMT_NET_IP/24, synthetisch 10.84.30.16). PLC01
 heeft aanvankelijk geen route. De ping via ens38 naar pfSense LAN slaagt.
 Daarna wordt een tijdelijke hostroute voor PLC01_OT_IP/32 toegevoegd via
 PFSENSE_MGMT_IP en controleert ip route get de gekozen interface en bron.

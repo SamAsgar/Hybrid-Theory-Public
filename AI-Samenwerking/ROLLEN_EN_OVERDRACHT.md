@@ -7,6 +7,7 @@
 | **Claude** | **Critical Security Auditor & Chaos Engineer (AI)**; gerichte tweede securitybeoordeling waar passend, afhankelijkheden en weerbaarheid; geen formeel onafhankelijke audit — een onafhankelijke audit volgt uitsluitend op expliciet bevel van Sam ([PUB-DEC-004](../Governance/BESLUITENLOG.md#pub-dec-004)) |
 | **Microsoft Copilot** | **Microsoft Specialist & Automation Engineer (AI)**; Windows Server, Active Directory, Entra, Azure, PowerShell |
 | **GitHub Copilot** | **Coding & Automation Assistant (AI)**; scripts, IaC, code-review en testautomatisering |
+| **Gemini** | **Full-Spectrum Engineer (AI)** en vaste back-up van GitHub Copilot sinds 16 december 2026; code, scripts, tests, documentatie en troubleshooting op werkbranches, zonder merge |
 
 ## Technische overdracht
 

@@ -7,7 +7,7 @@ Beleidsdocumenten beschrijven verantwoordelijkheden en eisen. **Goedkeuring van 
 - [Publicatiebeleid — APPROVED 02-11-2026](PUBLICATIEBELEID.md)
 - [Hypervisorbeveiligingsbeleid — APPROVED 02-11-2026](HYPERVISOR_BEVEILIGINGSBELEID.md)
 - [AI-werkafspraken](AI_WERKAFSPRAKEN.md)
-- [Publiek besluitenlog](BESLUITENLOG.md) — laatste besluit: [PUB-DEC-004, SNA, gesaneerde bewijsbeelden en OCAP](BESLUITENLOG.md#pub-dec-004)
+- [Publiek besluitenlog](BESLUITENLOG.md) — laatste besluit: [PUB-DEC-005, synthetische MAC-, IPv6- en internetadressen](BESLUITENLOG.md#pub-dec-005)
 - [Mission Dashboard M01–M11](../Labs/README.md) en [master testmatrix](../Labs/MASTER-TEST-MATRIX.csv)
 - [Hardwarebaseline](HARDWARE_BASELINE.md)
 - [CAT/ACE v0.4 — Audit, Cost & Efficiency (actuele onderzoeksversie)](CAT_ACE_v0.4.md)

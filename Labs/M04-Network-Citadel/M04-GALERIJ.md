@@ -1,6 +1,6 @@
 # M04 | Evidence-galerij per fase
 
-Deze galerij is bewust in **24 pagina's** verdeeld. GitHub hoeft niet alle 354 aanwezige PNG's tegelijk te renderen. De [hoofdindex](M04-EVIDENCE-INDEX.md) bevat 359 beeldregistraties. Voor M04-EV-113 ontbreekt de publieke PNG. Bij de curatie 3 december 2026 zijn vier dubbele of laagwaardige beelden uit publicatie gehaald (M04-EV-208, M04-20261119-042, M04-20261119-054 en M04-20261120-016). Elke fase bevat de gesaneerde screenshots met individuele omschrijvingen, beperkingen en hashes van de gepubliceerde afgeleiden.
+Deze galerij is bewust in **25 pagina's** verdeeld. GitHub hoeft niet alle 367 aanwezige PNG's tegelijk te renderen. De [hoofdindex](M04-EVIDENCE-INDEX.md) bevat 372 beeldregistraties. Voor M04-EV-113 ontbreekt de publieke PNG. Bij de curatie 3 december 2026 zijn vier dubbele of laagwaardige beelden uit publicatie gehaald (M04-EV-208, M04-20261119-042, M04-20261119-054 en M04-20261120-016). Elke fase bevat de gesaneerde screenshots met individuele omschrijvingen, beperkingen en hashes van de gepubliceerde afgeleiden.
 
 - **23× Baseline vóór de OT-migratie:** [Bekijk galerij](M04-Bewijsvoering/01_Pre_migration_baseline/README.md)
 - **3× VM-netwerkconfiguratie:** [Bekijk galerij](M04-Bewijsvoering/02_VM_Network_setup/README.md)

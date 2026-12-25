@@ -1,6 +1,6 @@
 # M04-Bewijsvoering | Network Citadel
 
-Deze map bevat **24 fasen (01–22, 24 en 26)** met gesaneerd publiek bewijsmateriaal van M04. De nummering volgt het private dossier; 23 heeft geen publieke beelden en 25 is niet in gebruik. De PNG-bestanden zijn niet aangepast door deze reorganisatie. Private originelen worden hier niet gepubliceerd.
+Deze map bevat **25 fasen (01–22, 24, 26 en 27)** met gesaneerd publiek bewijsmateriaal van M04. De nummering volgt het private dossier; 23 heeft geen publieke beelden en 25 is niet in gebruik. De PNG-bestanden zijn niet aangepast door deze reorganisatie. Private originelen worden hier niet gepubliceerd.
 
 [Terug naar M04](../README.md) · [Bewijsindex](../M04-EVIDENCE-INDEX.md) · [Galerij](../M04-GALERIJ.md) · [Saneringsrapport](../M04-SANITIZATION-REPORT.md)
 

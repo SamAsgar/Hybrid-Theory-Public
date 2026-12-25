@@ -1,5 +1,7 @@
 # Netwerkdiagnostiek | M04 Network Citadel
 
+Synthetische adressen staan alleen in deze tekst, naast de officiële alias. De beelden tonen aliaslabels of maskers ([adresplan](../../../../Architectuur/README.md#12-synthetisch-adresplan-sna)).
+
 **Aantal beelden:** 8  
 **Classificatie:** PUBLIC · Gesaneerde afgeleide (onomkeerbare pixelmaskering) · geen origineel
 
@@ -10,7 +12,7 @@
 ### M04-EV-169 | 2026-11-09 · TROUBLESHOOT
 
 **Onderwerp:** Firewall Port Test / CLI checks 9 nov  
-**Beschrijving:** pfSense shell, netwerk-/firewalldiagnostiek en poorttest naar FUXA01_OT_IP:1881, inclusief foutopsporing.  
+**Beschrijving:** pfSense shell, netwerk-/firewalldiagnostiek en poorttest naar FUXA01_OT_IP:1881 (synthetisch `10.84.70.24`), inclusief foutopsporing.  
 **Bewijsgrens:** Porttestuitkomsten voor specifieke doelhosts niet verwarren met generieke OT-bereikbaarheid.  
 **SHA-256 (gesaneerde publicatie):** `dea1a199346b93ac9429fd1a666b7ed00281d10db1e26e3ce736e1922ce5a6c0`
 

@@ -11,14 +11,14 @@
 
 ## Interfaces en officiële aliassen
 
-| Interface | Netwerk | Synthetisch IPv4 (SNA) | IP-alias | MAC-alias | Status |
-|---|---|---|---|---|---|
-| WAN | WAN-SIM (VMware NAT) | `10.84.20.141` | `PFSENSE_WAN_IP` | `PFSENSE_WAN_MAC` | **IMPLEMENTED** |
-| LAN / MGMT | Host-only beheernetwerk | `10.84.30.5` | `PFSENSE_MGMT_IP` | `PFSENSE_MGMT_MAC` | **IMPLEMENTED**; webbeheer PASS binnen scope |
-| LAB | Geïsoleerd LAN Segment | `10.84.40.1` | `PFSENSE_LAB_GW_IP` | `PFSENSE_LAB_GW_MAC` | **IMPLEMENTED**; Kea DHCPv4 en gerichte ICMP-tests |
-| OT | Eigen geïsoleerd LAN Segment | `10.84.70.1/24` | `PFSENSE_OT_IP` | `PFSENSE_OT_MAC` | **IMPLEMENTED** (8 nov.), zonder upstream-gateway; integrale isolatie (AC04/AC07) **PENDING** |
+| Interface | Netwerk | Synthetisch IPv4 (SNA) | IP-alias | Synthetische MAC | MAC-alias | Status |
+|---|---|---|---|---|---|---|
+| WAN | WAN-SIM (VMware NAT) | `10.84.20.141` | `PFSENSE_WAN_IP` | `00:00:5E:00:53:83` | `PFSENSE_WAN_MAC` | **IMPLEMENTED** |
+| LAN / MGMT | Host-only beheernetwerk | `10.84.30.5` | `PFSENSE_MGMT_IP` | `00:00:5E:00:53:EB` | `PFSENSE_MGMT_MAC` | **IMPLEMENTED**; webbeheer PASS binnen scope |
+| LAB | Geïsoleerd LAN Segment | `10.84.40.1` | `PFSENSE_LAB_GW_IP` | `00:00:5E:00:53:1D` | `PFSENSE_LAB_GW_MAC` | **IMPLEMENTED**; Kea DHCPv4 en gerichte ICMP-tests |
+| OT | Eigen geïsoleerd LAN Segment | `10.84.70.1/24` | `PFSENSE_OT_IP` | `00:00:5E:00:53:57` | `PFSENSE_OT_MAC` | **IMPLEMENTED** (8 nov.), zonder upstream-gateway; integrale isolatie (AC04/AC07) **PENDING** |
 
-Werkelijke adressen worden niet gepubliceerd. Het actuele overzicht staat in [Architecture, diagram A](README.md).
+Alle adressen in deze tabel zijn synthetisch; werkelijke adressen worden niet gepubliceerd. Het actuele overzicht staat in [Architecture, diagram A](README.md).
 
 ## Aangetoonde tests
 
@@ -63,3 +63,7 @@ Voor LAB en OT zijn gelogde blokkades op specifieke paden bevestigd. IPv6 is all
 ## Stand na de WAN-eindmeting · 21 november
 
 **F24 · scoped PASS voor TCP/502 en TCP/8080.** pfSense ontving zes SYN-pakketten op de gesimuleerde WAN-grens, drie per doelpoort. De IPv4-default-deny blokkeerde ze alle zes. De gelijktijdige, op bron, doel en beide poorten gefilterde OT-capture bevat nul pakketten. De twee bestaande bronbeperkte webforwards vormen het beheerpad. F13–F15 zijn alleen voor de virtuele LAN-bron aangetoond. De brede IPv6-allow en alternatieve paden vragen nog review. [Sessieresultaten](../Projectlogboeken/2026-11-21-m04-core-management-segmentatie.md)
+
+## M04 · 15–16 december 2026
+
+De OT-interface (`10.84.70.1/24`, `PFSENSE_OT_IP`) is de tijdbron voor FUXA01 en PLC01. De brede LAN IPv6-allow is op 16 december uitgeschakeld, niet verwijderd; terugdraaien kan door de regel weer in te schakelen. Dit is geen test van IPv6-handhaving. De registratie van deze wijziging en van beide OT-tijdregels staat open. [Log 15 december](../Projectlogboeken/2026-12-15-m04-ot-regressie.md) · [Log 16 december](../Projectlogboeken/2026-12-16-m04-ipv6-bron-en-beheer.md)

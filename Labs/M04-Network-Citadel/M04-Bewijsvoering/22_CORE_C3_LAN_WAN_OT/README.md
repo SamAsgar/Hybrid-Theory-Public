@@ -1,5 +1,7 @@
 # M04 fase 22 · LAN- en WAN-proeven naar OT
 
+Synthetische adressen staan alleen in deze tekst, naast de officiële alias. De beelden tonen aliaslabels of maskers ([adresplan](../../../../Architectuur/README.md#12-synthetisch-adresplan-sna)).
+
 **21 november 2026 · 38 gesaneerde screenshots en één OT-pcap.** M04-CORE is in uitvoering. Milestone 01 en de integrale acceptatie van AC04/AC07 staan open.
 
 [Missiedossier](../../README.md) · [Galerij per fase](../../M04-GALERIJ.md) · [Daglog](../../../../Projectlogboeken/2026-11-21-m04-core-management-segmentatie.md) · [CSV-manifest](M04-EVIDENCE-PHASE22.csv) · [SHA-256](SHA256SUMS.txt) · [Saneringsrapport](M04-PHASE22-SANITIZATION-REPORT.md)
@@ -20,13 +22,13 @@ De volgnummers links in de galerij volgen de twee aangeleverde reeksen. Deel 1 b
 
 ### M04-20261121-001 · beheerhost route naar plc01
 
-**Deel 1, beeld 01 · F13–F15 · TEST.** Op de beheerhost laat Find-NetRoute voor PLC01 (PLC01_OT_IP) de Wi-Fi-standaardroute zien, met bron REDACTED_WIFI_IP en gateway HOME_ROUTER_IP. Dit verklaart waarom een directe probe vanaf de beheerhost op dat moment niet via het bedoelde pfSense-beheerpad zou lopen. Dit is een routecontrole.
+**Deel 1, beeld 01 · F13–F15 · TEST.** Op de beheerhost laat Find-NetRoute voor PLC01 (PLC01_OT_IP, synthetisch `10.84.70.13`) de Wi-Fi-standaardroute zien, met bron REDACTED_WIFI_IP (alias LENOVO_HOST_IP, synthetisch `10.84.12.25`) en gateway HOME_ROUTER_IP (synthetisch `10.84.12.1`). Dit verklaart waarom een directe probe vanaf de beheerhost op dat moment niet via het bedoelde pfSense-beheerpad zou lopen. Dit is een routecontrole.
 
 ![M04-20261121-001 · beheerhost route naar plc01](01-LAN/01-beheerhost-route-naar-plc01.png)
 
 ### M04-20261121-002 · beheerhost route naar pfsense
 
-**Deel 1, beeld 02 · F13–F15 · TEST.** Op de beheerhost laat Find-NetRoute voor pfSense LAN (PFSENSE_MGMT_IP) VMware VMnet1 zien, met bron MGMT_CLIENT_IP in REDACTED_MGMT_SUBNET (/24). Het toont de gekozen interface voor het beheeradres. De routecontrole bevat geen end-to-end bevestiging van een portforward.
+**Deel 1, beeld 02 · F13–F15 · TEST.** Op de beheerhost laat Find-NetRoute voor pfSense LAN (PFSENSE_MGMT_IP, synthetisch `10.84.30.5`) VMware VMnet1 zien, met bron MGMT_CLIENT_IP (synthetisch `10.84.30.1`) in REDACTED_MGMT_SUBNET (/24). Het toont de gekozen interface voor het beheeradres. De routecontrole bevat geen end-to-end bevestiging van een portforward.
 
 ![M04-20261121-002 · beheerhost route naar pfsense](01-LAN/02-beheerhost-route-naar-pfsense.png)
 
@@ -62,7 +64,7 @@ De volgnummers links in de galerij volgen de twee aangeleverde reeksen. Deel 1 b
 
 ### M04-20261121-008 · beheer vm tijdelijke testroute
 
-**Deel 1, beeld 08 · F13–F15 · TEST.** De beheer-VM ziet ens33 (LAB_NET_IP/24) en ens38 (MGMT_NET_IP/24). PLC01 heeft aanvankelijk geen route. De ping via ens38 naar pfSense LAN slaagt. Daarna wordt een tijdelijke hostroute voor PLC01_OT_IP/32 toegevoegd via PFSENSE_MGMT_IP en controleert ip route get de gekozen interface en bron.
+**Deel 1, beeld 08 · F13–F15 · TEST.** De beheer-VM ziet ens33 (LAB_NET_IP/24, synthetisch `10.84.40.14`) en ens38 (MGMT_NET_IP/24, synthetisch `10.84.30.16`). PLC01 heeft aanvankelijk geen route. De ping via ens38 naar pfSense LAN slaagt. Daarna wordt een tijdelijke hostroute voor PLC01_OT_IP/32 toegevoegd via PFSENSE_MGMT_IP en controleert ip route get de gekozen interface en bron.
 
 ![M04-20261121-008 · beheer vm tijdelijke testroute](01-LAN/08-beheer-vm-tijdelijke-testroute.png)
 
@@ -112,7 +114,7 @@ De volgnummers links in de galerij volgen de twee aangeleverde reeksen. Deel 1 b
 
 ### M04-20261121-016 · pfsense interfaceoverzicht
 
-**Deel 2, beeld 03 · F24 · CONFIG.** Status van pfSense met WAN em1 op PFSENSE_WAN_IP/24, LAN em0 op PFSENSE_MGMT_IP/24, LAB em2 op PFSENSE_LAB_GW_IP/24 en OT em3 op PFSENSE_OT_IP/24. Dit bindt het WAN-next-hop-adres en beide capture-interfaces aan de F24-opstelling.
+**Deel 2, beeld 03 · F24 · CONFIG.** Status van pfSense met WAN em1 op PFSENSE_WAN_IP/24 (synthetisch `10.84.20.141`), LAN em0 op PFSENSE_MGMT_IP/24, LAB em2 op PFSENSE_LAB_GW_IP/24 (synthetisch `10.84.40.1`) en OT em3 op PFSENSE_OT_IP/24 (synthetisch `10.84.70.1`). Dit bindt het WAN-next-hop-adres en beide capture-interfaces aan de F24-opstelling.
 
 ![M04-20261121-016 · pfsense interfaceoverzicht](02-LAN-WAN/03-pfsense-interfaceoverzicht.png)
 
@@ -136,7 +138,7 @@ De volgnummers links in de galerij volgen de twee aangeleverde reeksen. Deel 1 b
 
 ### M04-20261121-020 · f24 wan bron en next hop
 
-**Deel 2, beeld 07 · F24 · TEST.** De beheer-VM heeft op ens37 het IPv4-adres NET_02_IP/24. De routecontrole naar pfSense WAN PFSENSE_WAN_IP kiest direct ens37 en het verwachte bronadres.
+**Deel 2, beeld 07 · F24 · TEST.** De beheer-VM heeft op ens37 het IPv4-adres NET_02_IP/24 (synthetisch `10.84.20.140`). De routecontrole naar pfSense WAN PFSENSE_WAN_IP kiest direct ens37 en het verwachte bronadres.
 
 ![M04-20261121-020 · f24 wan bron en next hop](02-LAN-WAN/07-f24-wan-bron-en-next-hop.png)
 

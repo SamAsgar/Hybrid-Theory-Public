@@ -1,5 +1,7 @@
 # Portforward en regressietests | M04 Network Citadel
 
+Synthetische adressen staan alleen in deze tekst, naast de officiële alias. De beelden tonen aliaslabels of maskers ([adresplan](../../../../Architectuur/README.md#12-synthetisch-adresplan-sna)).
+
 **Aantal beelden:** 27  
 **Classificatie:** PUBLIC · Gesaneerde afgeleide (onomkeerbare pixelmaskering) · geen origineel
 
@@ -11,7 +13,7 @@
 
 **Onderwerp:** Vervolg op port-forward en VMware-netwerk 11 nov  
 **Beschrijving:** PowerShell, VMware netwerkadapterconfiguratie, pfSense NAT/regels en verificatiestappen rond 11 november.  
-**Bewijsgrens:** Mislukte PLC01_OT_IP:1881 test en geslaagde PFSENSE_MGMT_IP-hostpoortchecks zijn verschillende reikwijdten.  
+**Bewijsgrens:** Mislukte test naar PLC01_OT_IP:1881 (synthetisch `10.84.70.13`) en geslaagde hostpoortchecks op PFSENSE_MGMT_IP (synthetisch `10.84.30.5`) zijn verschillende reikwijdten.  
 **SHA-256 (gesaneerde publicatie):** `403b6787fda0a270c4a6322f3bf61085daf23bf653708ed66223e49805abeddf`
 
 ![M04-EV-177 — Vervolg op port-forward en VMware-netwerk 11 nov](<Screenshot 2026-11-11 152248.png>)

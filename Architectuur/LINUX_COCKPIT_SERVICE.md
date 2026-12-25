@@ -8,13 +8,13 @@ Ubuntu levert Linux-systeembeheer, systemd-services, shellbeheer en netwerkdiagn
 
 ## Interfaces en officiële aliassen
 
-| Interface | Netwerk | Synthetisch IPv4 (SNA) | IP-alias | IPv6-alias | MAC-alias |
-|---|---|---|---|---|---|
-| LAB-interface | LAB | `10.84.40.14/24` | `LAB_NET_IP` | `LAB_NET_IPV6_LL` | `LAB_NET_MAC` (PENDING_CAPTURE) |
-| Beheerinterface (Cockpit) | MGMT, host-only | `10.84.30.16/24` | `MGMT_NET_IP` | `MGMT_NET_IPV6_LL` | `MGMT_NET_MAC` (PENDING_CAPTURE) |
-| Tijdelijke update-interface | WAN-SIM (VMware NAT) | `10.84.20.140/24` | `NET_02_IP` | `NET_02_IPV6_LL` | `NET_02_MAC` (PENDING_CAPTURE) |
+| Interface | Netwerk | Synthetisch IPv4 (alias) | Synthetisch IPv6 (alias) | Synthetische MAC (alias) |
+|---|---|---|---|---|
+| LAB-interface | LAB | `10.84.40.14/24` (`LAB_NET_IP`) | `fe80::200:5eff:fe00:53b9` (`LAB_NET_IPV6_LL`) | `00:00:5E:00:53:B9` (`LAB_NET_MAC`), niet gemeten |
+| Beheerinterface (Cockpit) | MGMT, host-only | `10.84.30.16/24` (`MGMT_NET_IP`) | `fe80::200:5eff:fe00:5355` (`MGMT_NET_IPV6_LL`) | `00:00:5E:00:53:55` (`MGMT_NET_MAC`), niet gemeten |
+| Tijdelijke update-interface | WAN-SIM (VMware NAT) | `10.84.20.140/24` (`NET_02_IP`) | `fe80::200:5eff:fe00:5376` (`NET_02_IPV6_LL`) | `00:00:5E:00:53:76` (`NET_02_MAC`), niet gemeten |
 
-De rollen van deze interfaces zijn vastgelegd op 25–30 oktober. Of de beheer- en update-interface na de pfSense-test van 26 oktober weer in hun normale toestand staan, is **NOT VERIFIED**. `LAB_NET_IP` heeft historisch dezelfde waarde als `DC01_LAB_IP` (**TWIJFEL**, gelijktijdig gebruik niet aangetoond). Werkelijke adressen worden niet gepubliceerd.
+De rollen van deze interfaces zijn vastgelegd op 25–30 oktober. Of de beheer- en update-interface na de pfSense-test van 26 oktober weer in hun normale toestand staan, is **NOT VERIFIED**. `LAB_NET_IP` heeft historisch dezelfde waarde als `DC01_LAB_IP` (**TWIJFEL**, gelijktijdig gebruik niet aangetoond). Alle getoonde adressen zijn synthetisch; werkelijke adressen worden niet gepubliceerd. "Niet gemeten" betekent dat de echte MAC niet is vastgelegd.
 
 ## Beheercontroles
 
