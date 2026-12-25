@@ -220,3 +220,13 @@ De historische afbeeldingen van 27 november tonen de **topologie en teststand va
 ## AC05 P3/P4 · actuele tussenstand 27 november
 
 **P3/P4 TESTED / scoped PASS:** één HMI-agent is op de Wazuh-manager geregistreerd en offline vanaf een read-only ISO geïnstalleerd. De pakketstatus is installed; de agentservice is inactive. Sleutelimport, actieve verbinding, eventingestie en FIM blijven **PENDING**. AC05 integraal **PENDING**. [Uitvoeringslog](../Projectlogboeken/2026-11-27-m04-ac05-p3-p4-offline-agentinstallatie.md). De eerdere nul-agentstand is historisch.
+
+## Statusdelta 15–16 december 2026
+
+De diagrammen houden hun peildatum van 9 december. Daarna is het volgende vastgelegd:
+
+- PLC01 gebruikt net als FUXA01 de firewall (`10.84.70.1`, `PFSENSE_OT_IP`) als tijdbron. F19–F21 zijn opnieuw **TESTED / scoped PASS** (15 december).
+- IPv6 is in het lab niet routeerbaar. De brede LAN IPv6-allow is uitgeschakeld (16 december). Handhaving is niet getest.
+- De beheer-VM (`10.84.30.16/24`, `MGMT_NET_IP`) is geaccepteerd als representatieve bron voor F13–F15. De verdicts zijn niet gewijzigd.
+
+AC04, AC05, AC07 en AC09 blijven **PENDING**. [Log 15 december](../Projectlogboeken/2026-12-15-m04-ot-regressie.md) · [Log 16 december](../Projectlogboeken/2026-12-16-m04-ipv6-bron-en-beheer.md)

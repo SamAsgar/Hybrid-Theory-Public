@@ -10,7 +10,7 @@
 | idem | CIS Controls 8.1 · 12.2 | PARTIAL | idem; het netwerkontwerp is niet organisatiebreed beoordeeld. |
 | idem | NIST CSF 2.0 · PR.IR-01 | PARTIAL | idem |
 | idem | IEC 62443-3-3 · SR 5.1 | PARTIAL | idem; de zonegrens is niet volledig getoetst. |
-| Gebeurtenissen van de OT-agent correleren tot in de SIEM | NIST CSF 2.0 · DE.CM-09 | NONE | Transportproef aanwezig. Registratie van agentauthenticatie (P5) staat op PENDING en eventcorrelatie (P6) is nog niet uitgevoerd. |
+| Gebeurtenissen van de OT-agent correleren tot in de SIEM | NIST CSF 2.0 · DE.CM-09 | NONE | Transportproef aanwezig. Registratie van agentauthenticatie (P5) staat op PENDING en eventcorrelatie (P6) staat op PENDING tot de bewijsreview. |
 
 **Mappingschaal:** FULL (requirement volledig gedekt door aangetoonde werking), PARTIAL (deels gedekt, met benoemde gap), NONE (geen dekkend bewijs). Een mapping is een onderzoeksinterpretatie, geen conformiteitsuitspraak.
 

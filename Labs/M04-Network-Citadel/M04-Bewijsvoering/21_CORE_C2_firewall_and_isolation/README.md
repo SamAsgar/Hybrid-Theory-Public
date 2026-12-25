@@ -1,5 +1,7 @@
 # M04 fase 21 — CORE C2 firewall- en isolatietests (20 november 2026)
 
+Synthetische adressen staan alleen in deze tekst, naast de officiële alias. De beelden tonen aliaslabels of maskers ([adresplan](../../../../Architectuur/README.md#12-synthetisch-adresplan-sna)).
+
 **51 gepubliceerde contextweergaven (CONTEXT EVIDENCE)** (52 geregistreerd; één dubbeling is op 3 december 2026 uit publicatie gehaald) · PRIVATE originelen niet opgenomen · **M04-CORE: IN PROGRESS**  
 **Status:** F09–F12 en F16–F19 **TESTED / scoped PASS**; F13–F15 **PENDING / DESIGN-CONFIRM**; F20/F21 **DESIGN-CONFIRM**; F22/F23 **NO-ROUTE-VERIFIED**; F24 **CONFIG REVIEWED / SAFE LIVE TEST PENDING**; integrale AC04/AC07-matrix **PENDING**.
 
@@ -194,7 +196,7 @@ Een screenshot, een firewallregel en een connectiviteitstime-out zijn ieder afzo
 **Bewijsklasse:** CONTEXT EVIDENCE (gereconstrueerde weergave, geen authentieke screenshot)  
 **Tijd en test-ID:** 21:21:39 CET (bijlagetijd, indicatie) · —  
 **Beschrijving:** Lenovo PowerShell vergelijkt directe TCP/8080-toegang tot PLC01 met toegang via het pfSense-portforward.  
-**Bewijsgrens:** De directe TCP/8080-poging naar `PLC01_OT_IP` mislukt; via het host-only segment en de bronbeperkte beheerforward slaagt TCP/8080. Geen authenticatie- of TLS-PASS; F13–F15 open.  
+**Bewijsgrens:** De directe TCP/8080-poging naar `PLC01_OT_IP` (synthetisch `10.84.70.13`) mislukt; via het host-only segment en de bronbeperkte beheerforward slaagt TCP/8080. Geen authenticatie- of TLS-PASS; F13–F15 open.  
 **SHA-256 (alleen publiek gesaneerde afgeleide):** `c35c144afb6d9f08ab3a3cb329b810ed0f5d2286a14be777a90f3e28600040dd`
 
 ![M04-20261120-014 | TEST](<14-212139-M04-C2.png>)

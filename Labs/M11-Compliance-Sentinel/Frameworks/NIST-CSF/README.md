@@ -8,12 +8,12 @@ NIST · M04 pilot. De casus betreft geselecteerde requirements voor de gesimulee
 
 ## Current Assurance Status
 
-Review open · hertest vereist. Voor DE.CM-09 is P6 nog niet uitgevoerd. De beschreven technische implementatie heeft afgebakende waarnemingen. Onafhankelijke controlverificatie en beoordeling van de volledige requirements staan open.
+Review open · hertest vereist. Voor DE.CM-09 staat de bewijsreview van P6 open. De beschreven technische implementatie heeft afgebakende waarnemingen. Onafhankelijke controlverificatie en beoordeling van de volledige requirements staan open.
 
 | Control | Requirement | Mapping | Onderbouwing en gap |
 | --- | --- | --- | --- |
 | privé (niet publiek) | PR.IR-01 | PARTIAL | Bescherming tegen ongeautoriseerde logische toegang. De historische WAN-proef dekt twee bestemmingspoorten. Overige zones en actuele werking vereisen beoordeling. |
-| privé (niet publiek) | DE.CM-09 | NONE | Transportproef aanwezig. Registratie van agentauthenticatie (P5) staat op PENDING; end-to-end eventcorrelatie (P6) is nog niet uitgevoerd. |
+| privé (niet publiek) | DE.CM-09 | NONE | Transportproef aanwezig. Registratie van agentauthenticatie (P5) staat op PENDING; end-to-end eventcorrelatie (P6) staat op PENDING tot de bewijsreview. |
 
 ## Bewijsgrens
 
@@ -27,14 +27,14 @@ De bronverdicts hieronder volgen de publieke [mastertestmatrix](../../../MASTER-
 | M04-F24 | AC04; AC07 | TESTED / SCOPED PASS (twee geteste bestemmingspoorten) | Gesimuleerd WAN-verkeer naar de PLC werd op beide geteste poorten geblokkeerd; de gelijktijdige gefilterde OT-capture telde geen treffers. | Scope en onafhankelijke review beoordelen |
 | M04-AC05-P2 (OT→SIEM, toegestane verbinding) | AC05 | PASS | Gerichte OT→SIEM-verbindingsproef geslaagd met bijpassend firewallevent. | Scope en onafhankelijke review beoordelen |
 | M04-AC05-P5 | AC05 | PENDING | Registratie in de mastertestmatrix staat op PENDING; zie het daar genoemde gedateerde projectlog. | Registratie en review door M04 |
-| M04-AC05-P6 | AC05 | PENDING | Gecontroleerd FIM-event van bron tot dashboard nog niet uitgevoerd. | NOT RUN |
+| M04-AC05-P6 | AC05 | PENDING | Volgens het privé bijgehouden sessielog op 1 december uitgevoerd; bewijsreview open. | NOT RUN |
 
 ## Mission Contributions
 
 | Missie | Onderbouwde bijdrage | Control | Status |
 | --- | --- | --- | --- |
 | M04 | Handhaaf toegestane zonegrenzen voor OT-verkeer | privé (niet publiek) | Review open · hertest vereist |
-| M04 | Correlatie van gebeurtenissen van de OT-agent tot in de SIEM | privé (niet publiek) | Review open · P5 PENDING · P6 niet uitgevoerd |
+| M04 | Correlatie van gebeurtenissen van de OT-agent tot in de SIEM | privé (niet publiek) | Review open · P5 PENDING · P6 PENDING |
 
 ## Risks, Findings & Remediation
 
@@ -42,7 +42,7 @@ De gekoppelde risicorecords en de remediatiecampagne zijn privé (niet publiek).
 
 ## Next Actions
 
-Herbeoordeel de getroffen isolatieproeven na de AC05-firewallwijziging. M04 heeft afzonderlijk akkoord en bewijs nodig voor de registratie van P5-agentauthenticatie en voor P6-eventcorrelatie.
+Herbeoordeel de getroffen isolatieproeven na de AC05-firewallwijziging. Review de intake van P5 en P6 en bind het bewijs. Toon agentpersistentie na reboot aan.
 
 ## Evidence & Traceability
 

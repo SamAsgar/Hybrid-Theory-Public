@@ -1,5 +1,7 @@
 # M04 fase 27 · OT-regressie, tijdbron en negatieve proeven F19–F21
 
+Synthetische adressen staan alleen in deze tekst, naast de officiële alias. De beelden tonen aliaslabels of maskers ([adresplan](../../../../Architectuur/README.md#12-synthetisch-adresplan-sna)).
+
 **14–15 december 2026 · dertien gesaneerde screenshots.** Selectie uit de private reeks van 40 screenshots en 3 video-opnamen (AC05-gezondheid, PLC01-nulmeting, NTP voor PLC01, OpenPLC- en FUXA-terugkoppeling, pfSense-regels en de negatieve proeven F19–F21).
 
 [Missiedossier](../../README.md) · [Galerij per fase](../../M04-GALERIJ.md) · [CSV-manifest](M04-EVIDENCE-PHASE27.csv) · [SHA-256](SHA256SUMS.txt) · [Saneringsrapport](M04-PHASE27-SANITIZATION-REPORT.md)
@@ -12,13 +14,13 @@
 
 ### M04-20261215-003 · Wazuh-server: diensten en agent FUXA01 actief
 
-**Beeld 01 · M04-AC05 · TEST.** De vier Wazuh-diensten (manager, indexer, dashboard, filebeat) melden active. De agentlijst toont agent 002 (OT-FUXA-AGENT) op FUXA01_OT_IP als Active. Schijf en netwerkinterface zijn ter context opgevraagd. Dit is een gezondheidsmoment (OBSERVED): geen nieuw event, geen FIM-test en geen rebootproef.
+**Beeld 01 · M04-AC05 · TEST.** De vier Wazuh-diensten (manager, indexer, dashboard, filebeat) melden active. De agentlijst toont agent 002 (OT-FUXA-AGENT) op FUXA01_OT_IP (synthetisch `10.84.70.24`) als Active. Schijf en netwerkinterface zijn ter context opgevraagd. Dit is een gezondheidsmoment (OBSERVED): geen nieuw event, geen FIM-test en geen rebootproef.
 
 ![M04-20261215-003 · Wazuh-server: diensten en agent FUXA01 actief](01-ac05-wazuh-diensten-en-agent-actief.png)
 
 ### M04-20261215-004 · FUXA01: agent, container, tijd en netwerk
 
-**Beeld 02 · M04-AC05 · TEST.** Op FUXA01 melden de opgevraagde diensten active en is de Wazuh-agent enabled. De FUXA-container draait (poort 1881). De klok is gesynchroniseerd via PFSENSE_OT_IP; de standaardroute loopt via dezelfde gateway. Gezondheidsmoment (OBSERVED): het begin van de opdrachtlijst valt buiten beeld, geen rebootproef.
+**Beeld 02 · M04-AC05 · TEST.** Op FUXA01 melden de opgevraagde diensten active en is de Wazuh-agent enabled. De FUXA-container draait (poort 1881). De klok is gesynchroniseerd via PFSENSE_OT_IP (synthetisch `10.84.70.1`); de standaardroute loopt via dezelfde gateway. Gezondheidsmoment (OBSERVED): het begin van de opdrachtlijst valt buiten beeld, geen rebootproef.
 
 ![M04-20261215-004 · FUXA01: agent, container, tijd en netwerk](02-ac05-fuxa01-container-tijd-en-netwerk.png)
 
@@ -30,7 +32,7 @@
 
 ### M04-20261215-017 · pfSense: NTP-passlog van PLC01
 
-**Beeld 04 · M04-NTP-PLC01 · LOG.** Het OT-firewalllog is gefilterd op PLC01_OT_IP, PFSENSE_OT_IP en UDP/123. Het toont vijf groene passregels via de PLC01-NTP-regel. Het log toont toegelaten aanvragen; de synchronisatie zelf blijkt uit beeld 03.
+**Beeld 04 · M04-NTP-PLC01 · LOG.** Het OT-firewalllog is gefilterd op PLC01_OT_IP (synthetisch `10.84.70.13`), PFSENSE_OT_IP en UDP/123. Het toont vijf groene passregels via de PLC01-NTP-regel. Het log toont toegelaten aanvragen; de synchronisatie zelf blijkt uit beeld 03.
 
 ![M04-20261215-017 · pfSense: NTP-passlog van PLC01](04-plc01-pfsense-firewalllog-ntp-pass.png)
 

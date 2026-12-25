@@ -1,5 +1,7 @@
 # FUXA-vervolgcontrole 15 november | M04 Network Citadel
 
+Synthetische adressen staan alleen in deze tekst, naast de officiële alias. De beelden tonen aliaslabels of maskers ([adresplan](../../../../Architectuur/README.md#12-synthetisch-adresplan-sna)).
+
 **Aantal beelden:** 7  
 **Classificatie:** PUBLIC · Gesaneerde afgeleide (onomkeerbare pixelmaskering) · geen origineel
 
@@ -32,7 +34,7 @@
 ### M04-EV-206 | 2026-11-15 · CONFIG
 
 **Onderwerp:** FUXA: PLC01-MOTOR connector/topologie  
-**Beschrijving:** FUXA toont de verbinding tussen FUXA Server en PLC01-MOTOR. De PLC-connector vermeldt PLC01_OT_IP:502, Modbus-TCP en Slave ID 1; de statusindicator is groen. Dit documenteert de ingestelde OT-endpointconfiguratie en zichtbare verbindingsindicator.  
+**Beschrijving:** FUXA toont de verbinding tussen FUXA Server en PLC01-MOTOR. De PLC-connector vermeldt PLC01_OT_IP:502 (synthetisch `10.84.70.13`), Modbus-TCP en Slave ID 1; de statusindicator is groen. Dit documenteert de ingestelde OT-endpointconfiguratie en zichtbare verbindingsindicator.  
 **Bewijsgrens:** Een groene FUXA-indicator toont de UI-status, maar bewijst op zichzelf geen geslaagde live registeruitlezing of volledige AC02-regressietest.  
 **SHA-256 (gesaneerde publicatie):** `d3c699d39c9b8afedf66298604a68ad9fe4c787e7547b742956a2a5ed36f7290`
 

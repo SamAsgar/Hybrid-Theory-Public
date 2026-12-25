@@ -1,6 +1,6 @@
 # M05 — AI Cadence | Bounded AI Collaboration & Local Log Analysis
 
-**Mission ID:** M05 · **Mission issue:** [#88](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/88) · **Foundation V1.0:** PLANNED · NOT BASELINED · **Peildatum:** 9 december 2026
+**Mission ID:** M05 · **Mission issue:** [#88](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/88) · **Foundation V1.0:** PLANNED · NOT BASELINED · **Peildatum:** 13 december 2026
 **Publicatievorm:** gesaneerde afgeleide van de canonieke privébron; geen adressen, credentials of interne tooling.
 
 ## Doel
@@ -38,6 +38,10 @@ Alle criteria staan ook als AC-rij in de [mastertestmatrix](../MASTER-TEST-MATRI
 ## Voortgang 7–8 december 2026 · cloud-GPU-bouwsteen (cross-mission M07)
 
 Op de FORGE-VM is een lokale taalmodelruntime geïnstalleerd en beproefd. Het openbare sessielog beschrijft twee geslaagde tekstgeneratieproeven. De gepubliceerde beeldselectie toont de eerste proef. Volledige GPU-residentie met geheugenreserve is later als **TESTED (scoped PASS)** gerapporteerd in het sessielog. Een opname van die controle, een gecontroleerde benchmark en agent- of tooltoegangsproeven ontbreken. De bouwsteen vervangt M05-AC00 (lokale capaciteitsmeting) niet. Foundation V1.0 blijft **PLANNED · NOT BASELINED**; de criteria hierboven hebben nog geen geregistreerde test. De proeven staan als M05-FORGE-01–04 in de [mastertestmatrix](../MASTER-TEST-MATRIX.csv); de cloudzijde als M07-FORGE-01–04, zonder dubbele telling. Architectuur: [diagram A4](../../Architectuur/diagrammen/HT-ARCHITECTUUR-A4-FORGE-CLOUD-AI-PUBLIC-2026-12-09.svg). Volgend werkpakket: containerplatform met grafische AI-interface, daarna gecontroleerde tooltoegang.
+
+## Voortgang 10–13 december 2026 · tweede cloud-AI-omgeving (cross-mission M07)
+
+Twee open-weight modellen zijn afzonderlijk op een cloud-GPU getest en draaiden volledig in GPU-geheugen (TESTED, scoped PASS gerapporteerd). De grafische interface is via een beveiligd beheerpad bereikt. Gespecialiseerde hulpmiddelen en profielen zijn geïmporteerd. De eerste oefeningen tonen fouten bij tijdsduur en eenheden, onjuiste zelfrapportage en niet-opgegeven aannames. Daarom wordt ieder antwoord met een vooraf berekende referentie vergeleken. De volledige evaluatie, een herhaalbare benchmark en M05-AC00 staan open. Foundation V1.0 blijft **PLANNED · NOT BASELINED**. Logs: [10 december](../../Projectlogboeken/2026-12-10-m05-m07-cloud-ai.md) · [11 december](../../Projectlogboeken/2026-12-11-m05-m07-cloud-ai-webui.md) · [11 december, vervolg](../../Projectlogboeken/2026-12-11-m05-m07-ai-framework.md) · [12 december](../../Projectlogboeken/2026-12-12-m05-m07-ai-omgeving.md) · [13 december](../../Projectlogboeken/2026-12-13-m05-m07-ai-evaluatie.md)
 
 ## Bewijs en projectlogs
 
