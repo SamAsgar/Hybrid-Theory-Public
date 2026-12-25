@@ -45,6 +45,12 @@ Elf missies bestrijken de onderliggende systemen, herstel, identiteit, netwerkbe
 | [M10 · When Shit Hits the Fan](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/93) | Gepland: één omkeerbare crisis als integratietest van detectie en herstel. |
 | [M11 · Compliance Sentinel](https://github.com/SamAsgar/Hybrid-Theory-Public/issues/46) | Beoordeelt het bewijs van de andere missies. Vier frameworkpilots op M04 staan op review open; de eerste casus (M05-MINI-01) is IN PROGRESS. [Educatief dossier](Labs/M11-Compliance-Sentinel/Assessment-Labs/C04_Network_Segmentation_OT/M05-MINI-01_ISO27001_Control_Assessment/README.md). |
 
+### Road to V1.0: hoe de missies samenhangen
+
+[![Missiematrix van elf bij elf met harde en zachte afhankelijkheden tussen de missies](Onderzoek/Road-to-V1/matrices/HT-ROAD-TO-V1-MISSIEMATRIX.svg)](Onderzoek/Road-to-V1/README.md)
+
+Lees van links naar boven: de missie links levert iets dat de missie bovenaan nodig heeft. [Het plan met alle matrices](Onderzoek/Road-to-V1/README.md) · [Volledige PDF](Onderzoek/Road-to-V1/HT-ROAD-TO-V1-PUBLIC.pdf)
+
 [Mission Dashboard](Labs/README.md) · [Mastertestmatrix](Labs/MASTER-TEST-MATRIX.csv) (56 acceptatiecriteria, waarvan 22 KO, en 52 technische testrecords) · [Roadmap](Projectlogboeken/ROADMAP.md)
 
 ## Technology Stack
