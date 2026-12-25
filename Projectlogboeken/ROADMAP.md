@@ -112,4 +112,4 @@ Naast de bouwsteen van 7–8 december is een tweede cloud-GPU-omgeving ingericht
 
 ## M04 · voortgang 15–16 december 2026
 
-De bedieningscyclus, de interne tijdbron voor PLC en HMI en de blokkades F19–F21 zijn opnieuw **TESTED / scoped PASS**. IPv6 is in het lab niet routeerbaar; de brede LAN IPv6-allow is uitgeschakeld. Handhaving van IPv6 is niet getest. **AC04, AC05, AC07 en AC09 PENDING.** [15 december](2026-12-15-m04-ot-regressie.md) · [16 december](2026-12-16-m04-ipv6-bron-en-beheer.md)
+De bedieningscyclus, de interne tijdbron voor PLC en HMI en de herhaalde blokkadeproeven F19–F21 zijn binnen sessiescope **TESTED / scoped PASS**; de historische registerverdicts (waaronder **DESIGN-CONFIRM** voor F20 en F21) blijven ongewijzigd. IPv6 is in het lab niet routeerbaar; de brede LAN IPv6-allow is uitgeschakeld. Handhaving van IPv6 is niet getest. **AC04, AC05, AC07 en AC09 PENDING.** [15 december](2026-12-15-m04-ot-regressie.md) · [16 december](2026-12-16-m04-ipv6-bron-en-beheer.md)

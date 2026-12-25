@@ -142,7 +142,7 @@ Op 27 november is vanaf één OT-HMI naar één SIEM via IPv4/TCP getest. TCP/15
 
 ## M04 · 15 december 2026
 
-HMI en PLC toonden dezelfde START–STOP-cyclus. F19, F20 en F21 blokkeerden op de drie geteste paden. Beide OT-hosts synchroniseerden met de firewall (`10.84.70.1`, `PFSENSE_OT_IP`). **TESTED / scoped PASS.** Een nieuwe rebootproef is niet uitgevoerd. AC04, AC05 en AC07 blijven **PENDING**. [Sessielog](../../Projectlogboeken/2026-12-15-m04-ot-regressie.md) · [Fase 27](M04-Bewijsvoering/27_CORE_OT_regression/README.md)
+HMI en PLC toonden dezelfde START–STOP-cyclus. F19, F20 en F21 blokkeerden op de drie geteste paden. Beide OT-hosts synchroniseerden met de firewall (`10.84.70.1`, `PFSENSE_OT_IP`). **TESTED / scoped PASS** binnen sessiescope; de historische registerverdicts (waaronder **DESIGN-CONFIRM** voor F20 en F21) blijven ongewijzigd. Een nieuwe rebootproef is niet uitgevoerd. AC04, AC05 en AC07 blijven **PENDING**. [Sessielog](../../Projectlogboeken/2026-12-15-m04-ot-regressie.md) · [Fase 27](M04-Bewijsvoering/27_CORE_OT_regression/README.md)
 
 ## M04 · 16 december 2026
 

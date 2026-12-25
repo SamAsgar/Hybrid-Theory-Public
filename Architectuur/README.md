@@ -225,7 +225,7 @@ De historische afbeeldingen van 27 november tonen de **topologie en teststand va
 
 De diagrammen houden hun peildatum van 9 december. Daarna is het volgende vastgelegd:
 
-- PLC01 gebruikt net als FUXA01 de firewall (`10.84.70.1`, `PFSENSE_OT_IP`) als tijdbron. F19–F21 zijn opnieuw **TESTED / scoped PASS** (15 december).
+- PLC01 gebruikt net als FUXA01 de firewall (`10.84.70.1`, `PFSENSE_OT_IP`) als tijdbron. De gerichte blokkadeproeven F19–F21 zijn op 15 december herhaald en binnen sessiescope **TESTED / scoped PASS**; de historische registerverdicts (waaronder **DESIGN-CONFIRM** voor F20 en F21) blijven ongewijzigd.
 - IPv6 is in het lab niet routeerbaar. De brede LAN IPv6-allow is uitgeschakeld (16 december). Handhaving is niet getest.
 - De beheer-VM (`10.84.30.16/24`, `MGMT_NET_IP`) is geaccepteerd als representatieve bron voor F13–F15. De verdicts zijn niet gewijzigd.
 

@@ -1,6 +1,6 @@
 # Netwerkontwerp en beveiligingsgrenzen | Hybrid-Theory
 
-**Bijgewerkt:** 9 december 2026 · **Classificatie:** gesaneerde architectuurpublicatie · **Bronnen:** [publieke mastertestmatrix](../Labs/MASTER-TEST-MATRIX.csv), gedateerde sessielogs en HT-C-010.
+**Bijgewerkt:** 25 december 2026 (adresweergave en actualisatie 15–16 december); tabellen en diagrammen stand 9 december 2026 · **Classificatie:** gesaneerde architectuurpublicatie · **Bronnen:** [publieke mastertestmatrix](../Labs/MASTER-TEST-MATRIX.csv), gedateerde sessielogs en HT-C-010.
 
 Dit document heeft twee lagen die niet door elkaar mogen lopen: de **geobserveerde situatie** (§1) en de **doelarchitectuur HT-C-010** (§2–§3). Adressen staan als synthetisch adres met de officiële alias erbij: intern uit `10.84.0.0/16`, internetadressen uit `203.0.113.0/24`; de [componenttabel](README.md#11-componenten-zones-en-officiële-aliassen) en het [synthetische adresplan](README.md#12-synthetisch-adresplan-sna) staan in Architecture.
 
@@ -115,4 +115,4 @@ De fysieke VMware-host krijgt geen permanente directe OT-route. Het beperkte web
 
 ## Actualisatie 15–16 december 2026
 
-F19, F20 en F21 zijn herhaald en opnieuw geblokkeerd (**TESTED / scoped PASS**). De brede LAN IPv6-allow die in de eerdere secties als open punt staat, is op 16 december uitgeschakeld en niet verwijderd. F22 en F23 zijn niet van toepassing als netwerkpad zolang er geen routeerbaar IPv6 is. Segmentatie binnen OT is nog niet beoordeeld. Integrale AC04/AC07: **PENDING**. [Log 15 december](../Projectlogboeken/2026-12-15-m04-ot-regressie.md) · [Log 16 december](../Projectlogboeken/2026-12-16-m04-ipv6-bron-en-beheer.md)
+F19, F20 en F21 zijn op 15 december herhaald en opnieuw geblokkeerd (**TESTED / scoped PASS** binnen sessiescope; de historische registerverdicts, waaronder **DESIGN-CONFIRM** voor F20 en F21, blijven ongewijzigd). De brede LAN IPv6-allow die in de eerdere secties als open punt staat, is op 16 december uitgeschakeld en niet verwijderd. F22 en F23 zijn niet van toepassing als netwerkpad zolang er geen routeerbaar IPv6 is. Segmentatie binnen OT is nog niet beoordeeld. Integrale AC04/AC07: **PENDING**. [Log 15 december](../Projectlogboeken/2026-12-15-m04-ot-regressie.md) · [Log 16 december](../Projectlogboeken/2026-12-16-m04-ipv6-bron-en-beheer.md)
