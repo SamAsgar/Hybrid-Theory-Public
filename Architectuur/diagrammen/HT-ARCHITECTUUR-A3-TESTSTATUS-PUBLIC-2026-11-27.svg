@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1356" viewBox="0 0 1000 1356" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1378" viewBox="0 0 1000 1378" role="img" aria-labelledby="t d">
 <title id="t">Hybrid-Theory — Diagram A3: teststatus, acceptatie en legenda (stand 27 november 2026)</title>
 <desc id="d">Deel 3 van 3 van diagram A. Tabel met verkeersstromen en gescopeerde teststatus van 20, 21 en 27 november (F09–F24, AC05-P2), missie- en acceptatiestatus (M04-CORE IN PROGRESS; AC01–AC03 historisch scoped PASS; AC04, AC05 en AC07 PENDING; AC06 en AC08 PLANNED) en legenda. Synthetische adressen (10.84.0.0/16), geen werkelijke adressen, geen testbewijs.</desc>
 <defs>
@@ -7,7 +7,7 @@
 <marker id="ah-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#d29922"/></marker>
 <marker id="ah-x" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8b949e"/></marker>
 </defs>
-<rect x="0" y="0" width="1000" height="1356" rx="0" fill="#0d1117" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="1000" height="1378" rx="0" fill="#0d1117" stroke="none" stroke-width="0"/>
 <g id="kop">
 <text x="24" y="44" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#e6edf3" text-anchor="start">Hybrid-Theory  |  Diagram A3 — Teststatus, acceptatie en legenda</text>
 <text x="24" y="70" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#9da7b4" text-anchor="start">Stand 27 november 2026 · bronpeildatum 30 november · synthetische adressen (10.84.0.0/16) en officiële aliassen · illustratie, geen testbewijs</text>
@@ -150,7 +150,7 @@
 <rect x="384" y="1133" width="76.35" height="20" rx="10" fill="#0d1117" stroke="#8b949e" stroke-width="1"/>
 <text x="422.2" y="1147.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#8b949e" text-anchor="middle">PLANNED</text>
 <text x="510" y="1148" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#e6edf3" text-anchor="start">ontwerp, niet operationeel</text>
-<text x="384" y="1174" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13.5" font-weight="400" fill="#79c0ff" text-anchor="start">ALIAS</text>
+<text x="384" y="1174" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="11" font-weight="400" fill="#79c0ff" text-anchor="start">10.84.x.x</text>
 <text x="510" y="1174" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#e6edf3" text-anchor="start">synthetisch adres (10.84.0.0/16)</text>
 <text x="384" y="1200" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13.5" font-weight="400" fill="#d29922" text-anchor="start">ALIAS</text>
 <text x="510" y="1200" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#e6edf3" text-anchor="start">PENDING_CAPTURE</text>
@@ -161,4 +161,5 @@
 </g>
 <text x="24" y="1316" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#9da7b4" text-anchor="start">Architectuurillustratie op basis van gedateerde sessielogs; geen live-meting en geen primaire evidence.</text>
 <text x="24" y="1336" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#9da7b4" text-anchor="start">Lijnstijlen per stroom: diagram A2. Topologie: diagram A1. Doelarchitectuur: diagram B.</text>
+<text x="24" y="1366" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#9da7b4">Adresweergave in december 2026 omgezet naar synthetische waarden.</text>
 </svg>
