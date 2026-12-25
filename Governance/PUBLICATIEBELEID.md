@@ -28,11 +28,11 @@
 - Een **schone, onafhankelijke Git-geschiedenis** zonder historische gevoelige commits.
 - Expliciet eigenaar-PASS vóór wijziging naar PUBLIC; daarna controle als anonieme bezoeker.
 
-## Uitgangspunten publieke afleiding (stand 3 december 2026)
+## Uitgangspunten publieke afleiding (stand 25 december 2026)
 
 1. **Private bron is canoniek.** Deze repository is een selectieve, gesaneerde afleiding. Bij verschil geldt de private engineeringbron; publieke tekst wordt aangepast, niet andersom.
-2. **Synthetische adressen (SNA).** Architectuurdocumentatie gebruikt synthetische adressen uit `10.84.0.0/16`. Deze waarden zijn niet de werkelijke labadressering. Volledig fictieve educatieve casussen mogen eigen, duidelijk gemarkeerde voorbeeldadressen gebruiken.
-3. **Bewijsbeelden.** Alleen geselecteerde, gesaneerde afgeleide kopieën met technische meerwaarde. Gevoelige waarden worden onomkeerbaar gemaskeerd of vervangen door een aliaslabel; in bewijsbeelden staan geen synthetische IP-adressen. Gewijzigde beelden worden zichtbaar gemarkeerd als **`SANITIZED EVIDENCE`**. Bewijsbeelden blijven als categorie **LOCKED** tot een afzonderlijk eigenaarbesluit ([PUB-DEC-004](BESLUITENLOG.md#pub-dec-004)).
+2. **Synthetische adressen (SNA).** Architectuurdocumentatie gebruikt geregistreerde synthetische waarden: intern IPv4 uit `10.84.0.0/16`, internetadressen uit `203.0.113.0/24`, MAC-adressen uit `00:00:5E:00:53:00` t/m `00:00:5E:00:53:FF` en de daarvan afgeleide IPv6 link-local adressen ([PUB-DEC-005](BESLUITENLOG.md#pub-dec-005)). Een MAC met de vermelding "niet gemeten" hoort bij een interface waarvan de echte MAC niet is vastgelegd. Deze waarden zijn niet de werkelijke labadressering. Volledig fictieve educatieve casussen mogen eigen, duidelijk gemarkeerde voorbeeldadressen gebruiken.
+3. **Bewijsbeelden.** Alleen geselecteerde, gesaneerde afgeleide kopieën met technische meerwaarde. Gevoelige waarden worden onomkeerbaar gemaskeerd of vervangen door een aliaslabel; in bewijsbeelden staan geen synthetische adressen. Gewijzigde beelden worden zichtbaar gemarkeerd als **`SANITIZED EVIDENCE`**. Bewijsbeelden blijven als categorie **LOCKED** tot een afzonderlijk eigenaarbesluit ([PUB-DEC-004](BESLUITENLOG.md#pub-dec-004)).
 4. **Logs en issues.** Projectlogs en mission-issues zijn nieuwe, gesaneerde samenvattingen, geen kopieën. Comments, bijlagen en interne verwijzingen worden niet overgenomen.
 5. **Geen tooling of interne werkwijze.** Interne scripts, workflows, audittooling, interne registers en AI-sessieverwijzingen blijven buiten deze repository.
 6. **Status letterlijk.** Status, verdict en scope worden ongewijzigd uit de bron overgenomen. Er worden geen voortgangspercentages, fictieve tests of statuspromoties gepubliceerd.

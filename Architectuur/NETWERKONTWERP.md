@@ -2,7 +2,7 @@
 
 **Bijgewerkt:** 9 december 2026 · **Classificatie:** gesaneerde architectuurpublicatie · **Bronnen:** [publieke mastertestmatrix](../Labs/MASTER-TEST-MATRIX.csv), gedateerde sessielogs en HT-C-010.
 
-Dit document heeft twee lagen die niet door elkaar mogen lopen: de **geobserveerde situatie** (§1) en de **doelarchitectuur HT-C-010** (§2–§3). Adressen staan als synthetisch adres uit `10.84.0.0/16` met de officiële alias erbij; de [componenttabel](README.md#11-componenten-zones-en-officiële-aliassen) en het [synthetische adresplan](README.md#12-synthetisch-adresplan-sna) staan in Architecture.
+Dit document heeft twee lagen die niet door elkaar mogen lopen: de **geobserveerde situatie** (§1) en de **doelarchitectuur HT-C-010** (§2–§3). Adressen staan als synthetisch adres met de officiële alias erbij: intern uit `10.84.0.0/16`, internetadressen uit `203.0.113.0/24`; de [componenttabel](README.md#11-componenten-zones-en-officiële-aliassen) en het [synthetische adresplan](README.md#12-synthetisch-adresplan-sna) staan in Architecture.
 
 ## 1. Geobserveerde infrastructuur (afgebakend bewijs)
 
@@ -15,12 +15,12 @@ Dit document heeft twee lagen die niet door elkaar mogen lopen: de **geobserveer
 | Windows/Identity | Windows Server en Windows 11 | AD DS/forest, DNS/SRV, domain join, testlogin en GPO **PASS binnen scope** |
 | GNS3 | VPCS, switch, Wireshark | ARP/ICMP/capture **PASS** in een losstaande simulatie |
 | FUXA01 en PLC01 | Ubuntu/Docker met FUXA (SCADA/HMI) en OpenPLC-runtime, beide in de OT-zone (`10.84.70.24/24`, `FUXA01_OT_IP`; `10.84.70.13/24`, `PLC01_OT_IP`) | Na correctie is OpenPLC bij een tweede PLC01-reboot automatisch opgestart; FUXA herverbond en START→STOP met PLC-readback is op 19 nov. **TESTED / scoped PASS**. Onafhankelijke evidence-review en formele AC01–AC03-acceptatie **PENDING**. *Historisch:* baseline AC01–AC03 **PASS binnen scope** op de eerdere NAT-topologie (6 nov.). [Log 15 nov.](../Projectlogboeken/2026-11-15-m04-ot-modbus-applicatievalidatie.md) |
-| Wazuh | SIEM-manager/indexer/dashboard in het LAB, met vaste adresreservering sinds 27 november | Start, dashboardlogin en P1–P4 gericht getest. In de P5-sessie was één HMI-agent geauthenticeerd verbonden. Registratie, rebootpersistentie en P6 blijven open |
+| Wazuh | SIEM-manager/indexer/dashboard in het LAB (`10.84.40.26/24`, `WAZUH_CURRENT_IP`), met vaste adresreservering sinds 27 november | Start, dashboardlogin en P1–P4 gericht getest. In de P5-sessie was één HMI-agent geauthenticeerd verbonden. Registratie, rebootpersistentie en P6 blijven open |
 | Recovery | M02 Phoenix Recovery | **PLANNED**. De geïsoleerde AC09-herstelproef is op 5 december aan M02 overgedragen en blijft **PENDING** |
-| Azure · FORGE | Afzonderlijke cloud-GPU-bouwsteen met lokaal gebonden desktopdienst en AI-runtime | Positieve SSH-sleutellogin en desktoplogin via SSH-tunnel **TESTED** binnen scope. Effectieve toegang, negatieve proeven en integrale bereikbaarheid naar de labzones staan open. [A4](diagrammen/HT-ARCHITECTUUR-A4-FORGE-CLOUD-AI-PUBLIC-2026-12-09.svg) |
+| Azure · FORGE | Afzonderlijke cloud-GPU-bouwsteen (`10.84.160.11`, `FORGE_PRIVATE_IP`; `203.0.113.158`, `FORGE_PUBLIC_IP`) met lokaal gebonden desktopdienst en AI-runtime | Positieve SSH-sleutellogin en desktoplogin via SSH-tunnel **TESTED** binnen scope. Effectieve toegang, negatieve proeven en integrale bereikbaarheid naar de labzones staan open. [A4](diagrammen/HT-ARCHITECTUUR-A4-FORGE-CLOUD-AI-PUBLIC-2026-12-09.svg) |
 | Azure · HT-C-010 | Arc/Entra/VNets | **PLANNED** |
 
-Deze gegevens komen uit gedateerde sessielogs en zijn **geen nieuwe live-meting**. pfSense heeft vier interfaces: WAN, LAN/MGMT, LAB en OT. Werkelijke adressen en hun vertaling worden niet gepubliceerd; de getoonde adressen zijn synthetisch ([PUB-DEC-004](../Governance/BESLUITENLOG.md#pub-dec-004)).
+Deze gegevens komen uit gedateerde sessielogs en zijn **geen nieuwe live-meting**. pfSense heeft vier interfaces: WAN, LAN/MGMT, LAB en OT. Werkelijke adressen en hun vertaling worden niet gepubliceerd; de getoonde adressen zijn synthetisch ([PUB-DEC-004](../Governance/BESLUITENLOG.md#pub-dec-004) en [PUB-DEC-005](../Governance/BESLUITENLOG.md#pub-dec-005)). De MAC- en IPv6-waarden per interface staan in de [componenttabel](README.md#11-componenten-zones-en-officiële-aliassen).
 
 ### 1.1 Huidige verkeersstromen (stand 9 december 2026)
 
@@ -74,12 +74,12 @@ De HT-C-010-baseline gebruikt **twee** voorgestelde subscriptions, elk met een e
 
 ## 4. Openstaande punten en publicatiebeperkingen
 
-- **TWIJFEL:** `LAB_NET_IP` (Ubuntu) en `DC01_LAB_IP` (Windows Server) zijn op verschillende meetdatums met dezelfde waarde vastgelegd; gelijktijdig conflict niet aangetoond. De waarde blijft privé.
-- **TWIJFEL:** `GNS3_PC1_IP` in de zelfstandige GNS3-test heeft dezelfde waarde als `PFSENSE_LAB_GW_IP`. De netwerken zijn gescheiden; een daadwerkelijke botsing is daarmee niet bewezen en ontstaat pas bij koppeling.
+- **TWIJFEL:** `LAB_NET_IP` (Ubuntu) en `DC01_LAB_IP` (Windows Server) zijn op verschillende meetdatums met dezelfde waarde vastgelegd (synthetisch `10.84.40.14/24`); gelijktijdig conflict niet aangetoond. De werkelijke waarde blijft privé.
+- **TWIJFEL:** `GNS3_PC1_IP` in de zelfstandige GNS3-test heeft dezelfde waarde als `PFSENSE_LAB_GW_IP` (synthetisch `10.84.40.1`). De netwerken zijn gescheiden; een daadwerkelijke botsing is daarmee niet bewezen en ontstaat pas bij koppeling.
 - **OPEN:** Wazuh-agentingestie, formele AC01–AC03-evidence-review, de overgedragen herstelproef, integrale OT-segmentatietests (AC04/AC07) en de effectieve Azure-toegang.
 - **DOEL / GEEN AUTO-MIGRATIE:** nieuwe zones, routes, firewallregels of cloudresources vereisen expliciete scope, autorisatie, kostencontrole en relevante positieve/negatieve tests.
 
-**Publicatie:** geen fysieke hostnamen, privérouteradressen, werkelijke IP-/MAC-adressen of private vertalingen; alleen synthetische adressen uit `10.84.0.0/16` en de officiële aliasnamen. Deze gesaneerde illustraties zijn geen audit- of compliancebewijs. Zie [Architecture](README.md) en [publicatiebeleid](../Governance/PUBLICATIEBELEID.md).
+**Publicatie:** geen fysieke hostnamen, privérouteradressen, werkelijke IP-/MAC-adressen of private vertalingen; alleen geregistreerde synthetische adressen en de officiële aliasnamen. Deze gesaneerde illustraties zijn geen audit- of compliancebewijs. Zie [Architecture](README.md) en [publicatiebeleid](../Governance/PUBLICATIEBELEID.md).
 ## 5. M04-harmonisatie 19–20 november 2026
 
 De op 19 november gedocumenteerde reboottest van PLC01 begon met **FAIL** (runtime aanwezig, motorprogramma gestopt). Na correctie van RUN-autostart volgden een geslaagde tweede reboot, FUXA-herverbinding en HMI START→STOP met PLC-statusreadback (**TESTED / scoped PASS**). Dit verandert de historische 15-november-baseline niet met terugwerkende kracht.

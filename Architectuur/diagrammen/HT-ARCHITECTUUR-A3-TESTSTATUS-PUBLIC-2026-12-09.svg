@@ -74,8 +74,8 @@
 <text x="743.6" y="539" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">proef</text>
 <path d="M32 549 L968 549" stroke="#21262d" stroke-width="1" fill="none"/>
 <text x="38" y="565" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="12" font-weight="700" fill="#e6edf3">M04-F21-POS</text>
-<text x="206" y="565" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3">FUXA01 → PFSENSE_OT_IP · NTP (positief)</text>
-<text x="206" y="581" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">UDP/123 · 5 dec.</text>
+<text x="206" y="565" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3">FUXA01 → 10.84.70.1/24 (PFSENSE_OT_IP) · NTP</text>
+<text x="206" y="581" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">UDP/123 · positieve proef 5 dec.</text>
 <text x="537.2" y="565" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#3fb950">PASS (TESTED / scoped)</text>
 <text x="743.6" y="565" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">synchronized yes; één client en</text>
 <text x="743.6" y="581" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#9da7b4">meetmoment</text>
