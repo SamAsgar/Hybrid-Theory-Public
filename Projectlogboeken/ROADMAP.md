@@ -2,6 +2,10 @@
 
 **Werkstatus per 02-11-2026, M04 bijgewerkt op 20-11-2026.** Fasen 0–7 zijn technische werkpakketten; **Lab 01 t/m Lab 05** zijn de beoordelings- en uitvoeringsdomeinen. Zij zijn niet één-op-één gelijk en hoeven niet numeriek te worden uitgevoerd. Zie [statuslegenda](../Governance/STATUSLEGENDA.md).
 
+## Road to V1.0 (25 december 2026)
+
+Het plan richting V1.0 staat in [Road to V1.0](../Onderzoek/Road-to-V1/README.md), met [de volledige PDF](../Onderzoek/Road-to-V1/HT-ROAD-TO-V1-PUBLIC.pdf), de missiematrix, de golven en de componentmatrix. De onderstaande tabellen blijven als eerdere stand bewaard.
+
 ## Missies M01–M11 · Foundation V1.0 (stand 3 december 2026)
 
 Op 3 december 2026 heeft de Project Owner de missienummering formeel vastgesteld. Tien technische missies hebben elk één Foundation V1.0; M11 is de assurancemissie. Alle foundations staan in het Mission Progress Log op **PLANNED · NOT BASELINED**: de eigenaar stelt baseline b1 per missie afzonderlijk vast. Er worden geen voortgangspercentages gepubliceerd.

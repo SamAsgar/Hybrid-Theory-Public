@@ -100,3 +100,13 @@ M05-uitvoering **PENDING**, MS01 **NOT ACHIEVED**, exitcriteria **DRAFT**, CAT/A
 7. **Bewijsbeelden.** Schermafbeeldingen blijven gemaskeerd en ongewijzigd. Synthetische adressen horen er niet in.
 
 **Status:** de vertaling naar werkelijke waarden blijft privaat. Dit besluit wijzigt geen testverdicts, acceptatiecriteria of live configuratie. Bewijsbeelden blijven als categorie **LOCKED**.
+
+<a name="pub-dec-006"></a>
+
+## PUB-DEC-006 | 25-12-2026 | Publieke editie van Road to V1.0
+
+**Besluit van Sam (25-12-2026), hier gesaneerd weergegeven.** Het plan richting V1.0 wordt vóór de vrijgave van V1.0 gepubliceerd in een eigen, gesaneerde editie.
+
+1. **Inhoud.** De [publieke editie](../Onderzoek/Road-to-V1/README.md) bevat de missies, chapters, criteria, matrices, geheugenprofielen en planning.
+2. **Weggelaten.** Interne besluitnotities, ticketnummers, persoonlijke kosten, accountgegevens, details over noodtoegang en actuele open bevindingen.
+3. **Status.** Het plan bewijst geen uitgevoerde test. Testverdicts, acceptatiecriteria in de mastertestmatrix en missiestatussen veranderen niet.

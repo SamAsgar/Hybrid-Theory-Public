@@ -22,6 +22,12 @@ Bewijsbestanden tonen uitsluitend de daarin beschreven observaties; ze bewijzen 
 
 **Totaal:** 56 acceptatiecriteria (22 KO) en 52 geregistreerde tests (M04 44, M05 4, M07 4) in één [mastertestmatrix](MASTER-TEST-MATRIX.csv). Geen criterium is formeel geaccepteerd; geen missie heeft een vastgestelde baseline of Milestone 01.
 
+### Samenhang tussen de missies
+
+[![Missiematrix van elf bij elf met harde en zachte afhankelijkheden tussen de missies](../Onderzoek/Road-to-V1/matrices/HT-ROAD-TO-V1-MISSIEMATRIX.svg)](../Onderzoek/Road-to-V1/README.md)
+
+[Road to V1.0](../Onderzoek/Road-to-V1/README.md) bevat ook de planning in golven en de componentmatrix. Het is een plan en wijzigt geen enkele teststatus.
+
 ### Mastertestmatrix
 
 [`MASTER-TEST-MATRIX.csv`](MASTER-TEST-MATRIX.csv) is de enige publieke testmatrix. GitHub toont haar als doorzoekbare tabel.
